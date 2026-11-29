@@ -1376,7 +1376,7 @@ index 57a71c6..e9c9a6f 100644
      bool one_hit_kill;       // whatever else takes damage loses all its life at once
 diff --git a/runtime/ui/ap_client.mm b/runtime/ui/ap_client.mm
 new file mode 100644
-index 0000000..6720af8
+index 0000000..aa19bc5
 --- /dev/null
 +++ b/runtime/ui/ap_client.mm
 @@ -0,0 +1,1445 @@
@@ -1458,7 +1458,7 @@ index 0000000..6720af8
 +using json = nlohmann::json;
 +namespace {
 +
-+const char *const GAME = "Breath of the Wild Savage Wind";
++const char *const GAME = "Breath of the Wild Savage Wind";  // (not EIdras's "Breath of the Wild": both in one seed clashed)
 +const int64_t LOC_BASE = 7400000000LL;
 +uint32_t crc(const std::string &s) { return (uint32_t)crc32(0, (const Bytef *)s.data(), (uInt)s.size()); }
 +

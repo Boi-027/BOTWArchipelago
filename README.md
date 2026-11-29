@@ -199,7 +199,7 @@ map icons) is read from your own dump when it opens.
 
 ## Play
 
-1. Generate a seed with a YAML for **Breath of the Wild** (see [Options](#options)) and host it.
+1. Generate a seed with a YAML for **Breath of the Wild Savage Wind** (see [Options](#options)) and host it.
 2. Start a **new game**.
 3. **Options &rsaquo; Archipelago** (title screen, or pause menu &rsaquo; System &rsaquo; Options): enter the server,
    slot name and password, turn on the links you want, and press **Connect**.
@@ -236,8 +236,8 @@ With the defaults a seed has **2,648** checks; with everything on, **3,339**.
 
 ```yaml
 name: Link
-game: Breath of the Wild
-Breath of the Wild:
+game: Breath of the Wild Savage Wind
+Breath of the Wild Savage Wind:
   dlc: true
   shop_sanity: true
   region_lock: true

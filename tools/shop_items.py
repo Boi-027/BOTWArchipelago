@@ -27,6 +27,11 @@ from ap_item import LANGS, NAME, msbt_add, put, rstb_grow  # noqa: E402
 from shops import field_units, shop_slots  # noqa: E402
 
 SIDECAR = "ap_shops.txt"
+# merchants whose list keeps its goods: Tarrey Town's armor shop (Npc_AncientAssistant003) dresses its mannequins from
+# its list, and an Archipelago Item there crashed the game as the shop came near (even one built from the armor's own
+# actor). Their slots are still checks: buying the good there sets the slot's flag (runtime/ap_event.c, a good bought
+# while talking to the merchant), as on the mannequins of other shops
+KEEP_LIST = {"Npc_AncientAssistant003"}
 
 
 def ap_name(slot, good=""):
@@ -70,6 +75,8 @@ def build(ex, out):
         if s["kind"] == "shop":
             by_npc.setdefault(s["npc"], []).append(s)
     for npc, ss in sorted(by_npc.items()):
+        if npc in KEEP_LIST:
+            continue
         rel = f"Actor/Pack/{npc}.sbactorpack"
         raw = src(rel)
         files = nin.sarc(raw)

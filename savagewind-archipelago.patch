@@ -1376,10 +1376,10 @@ index 57a71c6..e9c9a6f 100644
      bool one_hit_kill;       // whatever else takes damage loses all its life at once
 diff --git a/runtime/ui/ap_client.mm b/runtime/ui/ap_client.mm
 new file mode 100644
-index 0000000..008bb1b
+index 0000000..6720af8
 --- /dev/null
 +++ b/runtime/ui/ap_client.mm
-@@ -0,0 +1,1421 @@
+@@ -0,0 +1,1445 @@
 +// Archipelago, natively: the multiworld client inside Savage Wind. Options > Archipelago (game_options.mm) holds the
 +// server, slot, password and links (settings.h ap_*); Connect starts this. One thread reads the websocket (WinHTTP:
 +// TLS for wss:// with nothing to ship), one does the game side twice a second while Link is in the world:
@@ -1879,6 +1879,18 @@ index 0000000..008bb1b
 +        if (col && col + 1 + w.size() > width) out += "\n" + std::string(indent), col = strlen(indent);
 +        else if (col) out += ' ', col++;
 +        out += w, col += w.size();
++    }
++    return out;
++}
++
++// This slot's checks a hint points at and not found yet: location -> what is there (the map marks them; g_lock held)
++std::map<int64_t, std::string> hinted_here() {
++    std::map<int64_t, std::string> out;
++    for (const json &h : g_hints) {
++        if (h.value("finding_player", -1) != g_slot || h.value("found", false)) continue;
++        int to = h.value("receiving_player", -1);
++        std::string item = item_name(h.value("item", (int64_t)0), to);
++        out[h.value("location", (int64_t)0)] = to == g_slot ? item : player(to) + "'s " + item;
 +    }
 +    return out;
 +}
@@ -2571,13 +2583,20 @@ index 0000000..008bb1b
 +    // out of logic dimmed under the rest; within each, the commonest under the rest: Korok seeds, chests, shops, others,
 +    // quests, shrines, towers
 +    static const uint8_t ORDER[] = {1, 2, 3, 6, 4, 0, 5};
-+    for (int in : {0, 1})
++    std::map<int64_t, std::string> hinted = hinted_here();  // (a hint's check: on top of the rest, bigger, a gold ring)
++    for (int pass : {0, 1, 2, 3})
 +        for (uint8_t kind : ORDER)
 +            for (size_t i = 0; i < state.size(); i++) {
 +                const MapPoint &p = MAP_POINTS[i];
-+                if (state[i] != in || p.kind != kind) continue;
++                int in = pass & 1;
++                bool hint = hinted.count(LOC_BASE + p.hash);
++                if (state[i] != in || p.kind != kind || hint != (pass >= 2)) continue;
 +                float sx = mx + (float)((p.x - cx) * k) * ppl, sy = my + (float)((p.z - cz) * k) * ppl;
-+                float h = in ? half : half * 0.8f;
++                float h = (in ? half : half * 0.8f) * (hint ? 1.3f : 1);
++                if (hint) {
++                    dl->AddCircleFilled(ImVec2(sx, sy), h * 1.15f, IM_COL32(255, 200, 60, in ? 110 : 70), 24);
++                    dl->AddCircle(ImVec2(sx, sy), h * 1.15f, IM_COL32(255, 215, 90, in ? 255 : 170), 24, 2.5f * ppl);
++                }
 +                if (icons) {
 +                    dl->AddImage(icons, ImVec2(sx - h, sy - h), ImVec2(sx + h, sy + h), ImVec2(kind / 7.f, 0),
 +                                 ImVec2((kind + 1) / 7.f, 1), in ? IM_COL32_WHITE : IM_COL32(175, 175, 175, 140));
@@ -2610,6 +2629,8 @@ index 0000000..008bb1b
 +        for (const MapPoint &q : MAP_POINTS) if (LOC_BASE + q.hash == id) { p = &q; break; }
 +        if (!lines.empty()) lines.push_back({"", small * 0.5f, 0});
 +        lines.push_back({loc_name(id, g_slot), fs, IM_COL32(245, 240, 225, 255)});
++        if (auto hi = hinted.find(id); hi != hinted.end())
++            lines.push_back({"Hinted: " + hi->second, small, IM_COL32(255, 215, 90, 255)});
 +        if (!g_missing.count(id)) lines.push_back({"Done", small, IM_COL32(170, 170, 160, 255)});
 +        else if (std::string need = p ? needs_text(lg, *p) : ""; need.empty())
 +            lines.push_back({"In logic: you can get it now", small, IM_COL32(140, 225, 120, 255)});
@@ -2663,6 +2684,7 @@ index 0000000..008bb1b
 +    std::lock_guard<std::mutex> l(g_lock);
 +    if (!g_connected) return;
 +    Logic lg = logic_now();
++    std::map<int64_t, std::string> hinted = hinted_here();
 +    static const uint8_t ORDER[] = {1, 2, 3, 6, 4, 0, 5};
 +    for (uint8_t kind : ORDER)
 +        for (const MapPoint &p : MAP_POINTS) {
@@ -2673,6 +2695,8 @@ index 0000000..008bb1b
 +            if (lx * lx + ly * ly > 86.f * 86.f) continue;
 +            if (!g_missing.count(LOC_BASE + p.hash) || !lg.ok(p)) continue;
 +            float sx = cx + lx * m.ps * ppl, sy = cy - ly * m.ps * ppl;
++            if (hinted.count(LOC_BASE + p.hash))
++                dl->AddCircle(ImVec2(sx, sy), half * 1.1f, IM_COL32(255, 215, 90, 255), 20, 2 * ppl);
 +            if (icons)
 +                dl->AddImage(icons, ImVec2(sx - half, sy - half), ImVec2(sx + half, sy + half), ImVec2(kind / 7.f, 0),
 +                             ImVec2((kind + 1) / 7.f, 1));

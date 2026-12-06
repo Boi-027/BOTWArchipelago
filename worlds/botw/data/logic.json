@@ -203,6 +203,12 @@
 ],
 "any": []
 },
+"Chest - Castle Town Prison #1": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Central Square #2": {
 "all": [
 "Cryonis",
@@ -275,6 +281,24 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Deya Village Ruins #4": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Deya Village Ruins #5": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Deya Village Ruins #7": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -362,13 +386,15 @@
 },
 "Chest - Divine Beast Vah Naboris #2": {
 "all": [
-"Gerudo Set"
+"Gerudo Set",
+"Magnesis"
 ],
 "any": []
 },
 "Chest - Divine Beast Vah Naboris #3": {
 "all": [
-"Gerudo Set"
+"Gerudo Set",
+"Magnesis"
 ],
 "any": []
 },
@@ -406,6 +432,7 @@
 },
 "Chest - Divine Beast Vah Ruta #13": {
 "all": [
+"Magnesis",
 "Zora Armor"
 ],
 "any": []
@@ -500,6 +527,24 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Dragon Bone Mire #1": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Dragon Bone Mire #2": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Dragon Bone Mire #3": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -614,12 +659,36 @@
 ],
 "any": []
 },
+"Chest - East Akkala Stable": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - East Gerudo Ruins #1": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - East Gerudo Ruins #2": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - East Gerudo Ruins #3": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - East Gerudo Ruins #4": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -638,6 +707,12 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - East Reservoir Lake #1": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -668,12 +743,24 @@
 ],
 "any": []
 },
+"Chest - East Reservoir Lake #9": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - East Sokkala Bridge #1": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - East Sokkala Bridge #11": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -773,6 +860,12 @@
 ],
 "any": []
 },
+"Chest - Eventide Island #11": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Eventide Island #2": {
 "all": [
 "Cryonis",
@@ -815,6 +908,12 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Exchange Ruins #3": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -1031,6 +1130,12 @@
 ],
 "any": []
 },
+"Chest - Floria Bridge #62": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Floria Bridge #63": {
 "all": [
 "Cryonis",
@@ -1064,6 +1169,12 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Floria Bridge #75": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -1103,12 +1214,24 @@
 ],
 "any": []
 },
+"Chest - Floria Bridge #86": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Foothill Stable #2": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Footrace Check-In #3": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -1220,6 +1343,12 @@
 ],
 "any": []
 },
+"Chest - Gerudo Canyon Pass #4": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Gerudo Canyon Pass #5": {
 "all": [
 "Cryonis",
@@ -1235,6 +1364,60 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Gerudo Canyon Pass #9": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Gerudo Canyon Stable #11": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Gerudo Canyon Stable #2": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Gerudo Canyon Stable #4": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Gerudo Canyon Stable #6": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Gerudo Canyon Stable #7": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Gerudo Canyon Stable #8": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Gerudo Canyon Stable #9": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Gerudo Desert Gateway #1": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -1285,13 +1468,50 @@
 },
 "Chest - Gerudo Town #10": {
 "all": [
-"Gerudo Set"
+"Gerudo Set",
+"Magnesis"
 ],
 "any": []
 },
 "Chest - Gerudo Town #11": {
 "all": [
 "Gerudo Set"
+],
+"any": []
+},
+"Chest - Gerudo Town #12": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Gerudo Town #13": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Gerudo Town #2": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Gerudo Town #5": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Gerudo Town #6": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Gerudo Town #7": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -1307,12 +1527,48 @@
 ],
 "any": []
 },
+"Chest - Gleeok Bridge #1": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Gleeok Bridge #2": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Goflam's Secret Hot Spring #1": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Goflam's Secret Hot Spring #2": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Goflam's Secret Hot Spring #3": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Goflam's Secret Hot Spring #4": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Goflam's Secret Hot Spring #5": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -1350,12 +1606,24 @@
 ],
 "any": []
 },
+"Chest - Great Fairy Fountain #10": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Great Fairy Fountain #11": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Great Fairy Fountain #12": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -1470,6 +1738,12 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Hateno Tower #9": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -1770,6 +2044,12 @@
 ],
 "any": []
 },
+"Chest - Jeddo Bridge #7": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Jeddo Bridge #8": {
 "all": [
 "Cryonis",
@@ -1815,6 +2095,12 @@
 ],
 "any": []
 },
+"Chest - Kakariko Village #2": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Kara Kara Bazaar #1": {
 "all": [
 "Cryonis",
@@ -1824,12 +2110,30 @@
 ],
 "any": []
 },
+"Chest - Kara Kara Bazaar #2": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Kara Kara Bazaar #4": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Kara Kara Bazaar #5": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Kara Kara Bazaar #6": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -1881,6 +2185,24 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Lake Tower #6": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Lakeside Stable #1": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Lakeside Stable #2": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -2155,6 +2477,24 @@
 ],
 "any": []
 },
+"Chest - Lurelin Village #6": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Lurelin Village #8": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Lurelin Village #9": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Luto's Crossing #1": {
 "all": [
 "Cryonis",
@@ -2182,12 +2522,24 @@
 ],
 "any": []
 },
+"Chest - Luto's Crossing #6": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Mabe Village Ruins #1": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Mabe Village Ruins #2": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -2245,12 +2597,24 @@
 ],
 "any": []
 },
+"Chest - Maw of Death Mountain #1": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Military Training Camp #1": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Military Training Camp #6": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -2296,6 +2660,18 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Mounted Archery Camp #11": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Mounted Archery Camp #12": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -2380,12 +2756,66 @@
 ],
 "any": []
 },
+"Chest - Northern Icehouse #10": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Northern Icehouse #12": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Northern Icehouse #13": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Northern Icehouse #14": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Northern Icehouse #3": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Northern Icehouse #4": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Northern Icehouse #5": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Northern Icehouse #6": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Northern Icehouse #7": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Northern Icehouse #8": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -2434,12 +2864,24 @@
 ],
 "any": []
 },
+"Chest - Outpost Ruins #5": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Outpost Ruins #7": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Outskirt Stable": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -2563,6 +3005,12 @@
 ],
 "any": []
 },
+"Chest - Pondo's Lodge": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Proxim Bridge #1": {
 "all": [
 "Cryonis",
@@ -2606,6 +3054,18 @@
 "any": []
 },
 "Chest - Proxim Bridge #8": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Rauru Settlement Ruins #2": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Rebonae Bridge #2": {
 "all": [
 "Magnesis"
 ],
@@ -2726,12 +3186,24 @@
 ],
 "any": []
 },
+"Chest - Sage Temple Ruins #1": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Sage Temple Ruins #3": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Sanidin Park Ruins #3": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -2762,6 +3234,12 @@
 ],
 "any": []
 },
+"Chest - Selmie's Spot #10": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Selmie's Spot #14": {
 "all": [
 "Cryonis",
@@ -2771,12 +3249,54 @@
 ],
 "any": []
 },
+"Chest - Selmie's Spot #15": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Selmie's Spot #16": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Selmie's Spot #17": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Selmie's Spot #18": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Selmie's Spot #3": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Selmie's Spot #5": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Serenne Stable #1": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Serenne Stable #2": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -2819,6 +3339,24 @@
 ],
 "any": []
 },
+"Chest - Snowfield Stable #3": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Snowfield Stable #4": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Snowfield Stable #5": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Sokkala Bridge #2": {
 "all": [
 "Cryonis",
@@ -2843,6 +3381,12 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - South Akkala Stable #1": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -2928,6 +3472,12 @@
 "Chest - Southern Mine #7": {
 "all": [
 "Flamebreaker Set"
+],
+"any": []
+},
+"Chest - Spring of Courage #3": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3027,6 +3577,36 @@
 ],
 "any": []
 },
+"Chest - Statue of the Eighth Heroine #13": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #14": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #15": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #16": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #17": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Statue of the Eighth Heroine #18": {
 "all": [
 "Cryonis",
@@ -3036,12 +3616,42 @@
 ],
 "any": []
 },
+"Chest - Statue of the Eighth Heroine #19": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #21": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #22": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #23": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Statue of the Eighth Heroine #24": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #25": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3063,12 +3673,30 @@
 ],
 "any": []
 },
+"Chest - Statue of the Eighth Heroine #28": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Statue of the Eighth Heroine #29": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #3": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #30": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3081,12 +3709,114 @@
 ],
 "any": []
 },
+"Chest - Statue of the Eighth Heroine #32": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #33": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #34": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Statue of the Eighth Heroine #35": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #36": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #37": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #38": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #39": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #4": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #40": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #41": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #42": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #43": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #5": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #6": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #7": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #8": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Statue of the Eighth Heroine #9": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3105,6 +3835,24 @@
 ],
 "any": []
 },
+"Chest - Sturnida Secret Hot Spring #10": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Sturnida Secret Hot Spring #3": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Sturnida Secret Hot Spring #4": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Sturnida Secret Hot Spring #8": {
 "all": [
 "Cryonis",
@@ -3120,6 +3868,18 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Tabantha Bridge Stable #3": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Tabantha Bridge Stable #4": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3168,12 +3928,24 @@
 ],
 "any": []
 },
+"Chest - Tabantha Village Ruins #10": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Tabantha Village Ruins #2": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Tabantha Village Ruins #3": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3195,6 +3967,12 @@
 ],
 "any": []
 },
+"Chest - Tabantha Village Ruins #9": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Tanagar Canyon Course #1": {
 "all": [
 "Cryonis",
@@ -3210,6 +3988,12 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Tarrey Town #1": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3237,6 +4021,12 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Wasteland Tower #4": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3345,12 +4135,30 @@
 ],
 "any": []
 },
+"Chest - Wetland Stable #2": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Woodland Stable #4": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Woodland Stable #6": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Woodland Tower #6": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3363,12 +4171,114 @@
 ],
 "any": []
 },
+"Chest - Yiga Clan Hideout #1": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #10": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #11": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #12": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #13": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #14": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #15": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #16": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #17": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #19": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #20": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #21": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #22": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #23": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #25": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Yiga Clan Hideout #26": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #27": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #28": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3381,12 +4291,30 @@
 ],
 "any": []
 },
+"Chest - Yiga Clan Hideout #3": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Yiga Clan Hideout #30": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #31": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #33": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3405,6 +4333,18 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #37": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #38": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3435,12 +4375,42 @@
 ],
 "any": []
 },
+"Chest - Yiga Clan Hideout #43": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #44": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Yiga Clan Hideout #46": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #47": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #48": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #49": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3453,12 +4423,24 @@
 ],
 "any": []
 },
+"Chest - Yiga Clan Hideout #50": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Yiga Clan Hideout #51": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #52": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3471,12 +4453,66 @@
 ],
 "any": []
 },
+"Chest - Yiga Clan Hideout #54": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #55": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Yiga Clan Hideout #56": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #58": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #59": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #6": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #60": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #61": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #62": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #63": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -3498,12 +4534,72 @@
 ],
 "any": []
 },
+"Chest - Yiga Clan Hideout #67": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #68": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #69": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #7": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #70": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #71": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #73": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #74": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Chest - Yiga Clan Hideout #75": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #76": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Chest - Yiga Clan Hideout #77": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -4224,6 +5320,12 @@
 ],
 "any": []
 },
+"Korok Seed - Aquame Bridge #2": {
+"all": [
+"Progressive Stasis"
+],
+"any": []
+},
 "Korok Seed - Aquame Bridge #4": {
 "all": [
 "Magnesis"
@@ -4238,7 +5340,8 @@
 },
 "Korok Seed - Boneyard Bridge #1": {
 "all": [
-"Cryonis"
+"Cryonis",
+"Progressive Stasis"
 ],
 "any": []
 },
@@ -4262,8 +5365,15 @@
 ],
 "any": []
 },
+"Korok Seed - Bridge of Hylia #11": {
+"all": [
+"Cryonis"
+],
+"any": []
+},
 "Korok Seed - Bridge of Hylia #12": {
 "all": [
+"Cryonis",
 "Magnesis"
 ],
 "any": []
@@ -4280,9 +5390,21 @@
 ],
 "any": []
 },
+"Korok Seed - Bridge of Hylia #5": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Korok Seed - Carok Bridge #10": {
 "all": [
 "Progressive Remote Bomb"
+],
+"any": []
+},
+"Korok Seed - Carok Bridge #3": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -4295,6 +5417,12 @@
 "Korok Seed - Carok Bridge #5": {
 "all": [
 "Progressive Stasis"
+],
+"any": []
+},
+"Korok Seed - Castle Town Prison #3": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -4312,6 +5440,7 @@
 },
 "Korok Seed - Deya Village Ruins #1": {
 "all": [
+"Cryonis",
 "Magnesis"
 ],
 "any": []
@@ -4342,6 +5471,7 @@
 },
 "Korok Seed - Digdogg Suspension Bridge #7": {
 "all": [
+"Cryonis",
 "Magnesis"
 ],
 "any": []
@@ -4413,7 +5543,8 @@
 },
 "Korok Seed - Divine Beast Vah Naboris #9": {
 "all": [
-"Gerudo Set"
+"Gerudo Set",
+"Magnesis"
 ],
 "any": []
 },
@@ -4451,6 +5582,7 @@
 },
 "Korok Seed - Divine Beast Vah Ruta #2": {
 "all": [
+"Progressive Remote Bomb",
 "Zora Armor"
 ],
 "any": []
@@ -4505,6 +5637,12 @@
 ],
 "any": []
 },
+"Korok Seed - Dueling Peaks Tower #6": {
+"all": [
+"Cryonis"
+],
+"any": []
+},
 "Korok Seed - East Akkala Stable #7": {
 "all": [
 "Magnesis"
@@ -4549,6 +5687,7 @@
 },
 "Korok Seed - East Reservoir Lake #5": {
 "all": [
+"Cryonis",
 "Magnesis"
 ],
 "any": []
@@ -4574,6 +5713,12 @@
 "Korok Seed - Eldin Great Skeleton #1": {
 "all": [
 "Magnesis"
+],
+"any": []
+},
+"Korok Seed - Eldin Great Skeleton #3": {
+"all": [
+"Progressive Stasis"
 ],
 "any": []
 },
@@ -4644,8 +5789,15 @@
 ],
 "any": []
 },
+"Korok Seed - Floria Bridge #4": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Korok Seed - Floria Bridge #9": {
 "all": [
+"Cryonis",
 "Magnesis"
 ],
 "any": []
@@ -4689,6 +5841,12 @@
 "Korok Seed - Fort Hateno #3": {
 "all": [
 "Magnesis"
+],
+"any": []
+},
+"Korok Seed - Fort Hateno #4": {
+"all": [
+"Progressive Stasis"
 ],
 "any": []
 },
@@ -4800,6 +5958,24 @@
 ],
 "any": []
 },
+"Korok Seed - Great Fairy Fountain #4": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
+"Korok Seed - Great Plateau #12": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Korok Seed - Great Plateau #13": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Korok Seed - Great Plateau #2": {
 "all": [
 "Magnesis"
@@ -4869,7 +6045,8 @@
 },
 "Korok Seed - Hateno Ancient Tech Lab #1": {
 "all": [
-"Cryonis"
+"Cryonis",
+"Magnesis"
 ],
 "any": []
 },
@@ -4879,7 +6056,31 @@
 ],
 "any": []
 },
+"Korok Seed - Hateno Tower #10": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Korok Seed - Hateno Tower #11": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Korok Seed - Hateno Tower #15": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Korok Seed - Hateno Tower #2": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Korok Seed - Hateno Tower #5": {
 "all": [
 "Magnesis"
 ],
@@ -4894,6 +6095,18 @@
 "Korok Seed - Hebra Great Skeleton #2": {
 "all": [
 "Cryonis"
+],
+"any": []
+},
+"Korok Seed - Hebra Trailhead Lodge #4": {
+"all": [
+"Cryonis"
+],
+"any": []
+},
+"Korok Seed - Highland Stable #1": {
+"all": [
+"Progressive Stasis"
 ],
 "any": []
 },
@@ -4921,6 +6134,12 @@
 ],
 "any": []
 },
+"Korok Seed - Horse God Bridge #9": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Korok Seed - Horwell Bridge": {
 "all": [
 "Magnesis"
@@ -4942,6 +6161,12 @@
 "Korok Seed - Jeddo Bridge #7": {
 "all": [
 "Progressive Remote Bomb"
+],
+"any": []
+},
+"Korok Seed - Kakariko Bridge #3": {
+"all": [
+"Cryonis"
 ],
 "any": []
 },
@@ -4969,6 +6194,12 @@
 ],
 "any": []
 },
+"Korok Seed - Kolomo Garrison Ruins #3": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Korok Seed - Lake Tower #1": {
 "all": [
 "Magnesis"
@@ -4977,6 +6208,7 @@
 },
 "Korok Seed - Lake Tower #5": {
 "all": [
+"Cryonis",
 "Magnesis"
 ],
 "any": []
@@ -4993,9 +6225,27 @@
 ],
 "any": []
 },
+"Korok Seed - Lakeside Stable #3": {
+"all": [
+"Cryonis"
+],
+"any": []
+},
 "Korok Seed - Lanayru Promenade #4": {
 "all": [
 "Progressive Stasis"
+],
+"any": []
+},
+"Korok Seed - Lanayru Road - East Gate #1": {
+"all": [
+"Cryonis"
+],
+"any": []
+},
+"Korok Seed - Lanayru Road - East Gate #2": {
+"all": [
+"Cryonis"
 ],
 "any": []
 },
@@ -5023,8 +6273,22 @@
 ],
 "any": []
 },
+"Korok Seed - Little Twin Bridge #8": {
+"all": [
+"Cryonis",
+"Progressive Stasis"
+],
+"any": []
+},
+"Korok Seed - Lurelin Village #3": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Korok Seed - Lurelin Village #8": {
 "all": [
+"Magnesis",
 "Progressive Stasis"
 ],
 "any": []
@@ -5083,6 +6347,12 @@
 ],
 "any": []
 },
+"Korok Seed - Moat Bridge #2": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Korok Seed - Mounted Archery Camp #1": {
 "all": [
 "Progressive Remote Bomb"
@@ -5104,6 +6374,18 @@
 "Korok Seed - Mounted Archery Camp #7": {
 "all": [
 "Progressive Remote Bomb"
+],
+"any": []
+},
+"Korok Seed - North Lomei Labyrinth #4": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Korok Seed - Oren Bridge #1": {
+"all": [
+"Cryonis"
 ],
 "any": []
 },
@@ -5131,6 +6413,18 @@
 ],
 "any": []
 },
+"Korok Seed - Palmorae Ruins #4": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Korok Seed - Princess Zelda's Study #1": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Korok Seed - Proxim Bridge #2": {
 "all": [
 "Magnesis"
@@ -5149,6 +6443,12 @@
 ],
 "any": []
 },
+"Korok Seed - Royal Ancient Lab Ruins #3": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Korok Seed - Sage Temple Ruins #1": {
 "all": [
 "Magnesis"
@@ -5163,7 +6463,8 @@
 },
 "Korok Seed - Sanidin Park Ruins #3": {
 "all": [
-"Magnesis"
+"Magnesis",
+"Progressive Stasis"
 ],
 "any": []
 },
@@ -5206,6 +6507,31 @@
 ],
 "any": []
 },
+"Korok Seed - Selmie's Spot #10": {
+"all": [
+"Cryonis"
+],
+"any": []
+},
+"Korok Seed - Selmie's Spot #12": {
+"all": [
+"Cryonis"
+],
+"any": []
+},
+"Korok Seed - Selmie's Spot #14": {
+"all": [
+"Cryonis"
+],
+"any": []
+},
+"Korok Seed - Selmie's Spot #15": {
+"all": [
+"Progressive Remote Bomb",
+"Progressive Stasis"
+],
+"any": []
+},
 "Korok Seed - Selmie's Spot #2": {
 "all": [
 "Cryonis"
@@ -5226,7 +6552,14 @@
 },
 "Korok Seed - Shrine of Resurrection #1": {
 "all": [
+"Cryonis",
 "Magnesis"
+],
+"any": []
+},
+"Korok Seed - Snowfield Stable #1": {
+"all": [
+"Cryonis"
 ],
 "any": []
 },
@@ -5242,9 +6575,33 @@
 ],
 "any": []
 },
+"Korok Seed - South Lomei Labyrinth #1": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
 "Korok Seed - South Lomei Labyrinth #13": {
 "all": [
 "Progressive Remote Bomb"
+],
+"any": []
+},
+"Korok Seed - South Lomei Labyrinth #14": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
+"Korok Seed - South Lomei Labyrinth #3": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Korok Seed - South Lomei Labyrinth #5": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -5292,6 +6649,12 @@
 ],
 "any": []
 },
+"Korok Seed - Spring of Courage #14": {
+"all": [
+"Cryonis"
+],
+"any": []
+},
 "Korok Seed - Spring of Courage #4": {
 "all": [
 "Magnesis"
@@ -5306,6 +6669,7 @@
 },
 "Korok Seed - Spring of Courage #7": {
 "all": [
+"Magnesis",
 "Progressive Stasis"
 ],
 "any": []
@@ -5370,6 +6734,12 @@
 ],
 "any": []
 },
+"Korok Seed - Spring of Wisdom #6": {
+"all": [
+"Progressive Stasis"
+],
+"any": []
+},
 "Korok Seed - Spring of Wisdom #7": {
 "all": [
 "Progressive Stasis"
@@ -5385,6 +6755,12 @@
 "Korok Seed - Statue of the Eighth Heroine #1": {
 "all": [
 "Cryonis"
+],
+"any": []
+},
+"Korok Seed - Statue of the Eighth Heroine #10": {
+"all": [
+"Progressive Stasis"
 ],
 "any": []
 },
@@ -5448,10 +6824,22 @@
 ],
 "any": []
 },
+"Korok Seed - Temple of Time #3": {
+"all": [
+"Cryonis"
+],
+"any": []
+},
 "Korok Seed - Thims Bridge #2": {
 "all": [
 "Cryonis",
 "Magnesis"
+],
+"any": []
+},
+"Korok Seed - Thims Bridge #5": {
+"all": [
+"Cryonis"
 ],
 "any": []
 },
@@ -5464,6 +6852,12 @@
 "Korok Seed - Thundra Plateau #1": {
 "all": [
 "Progressive Remote Bomb"
+],
+"any": []
+},
+"Korok Seed - Wasteland Tower #1": {
+"all": [
+"Magnesis"
 ],
 "any": []
 },
@@ -5498,6 +6892,12 @@
 "any": []
 },
 "Korok Seed - Yiga Clan Hideout #8": {
+"all": [
+"Magnesis"
+],
+"any": []
+},
+"Korok Seed - Zonai Ruins #4": {
 "all": [
 "Magnesis"
 ],

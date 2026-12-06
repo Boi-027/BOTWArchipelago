@@ -1,7 +1,6 @@
 """Breath of the Wild x Archipelago - the launcher. Point it at a normal Savage Wind folder (with your game files set up
 by Savage Wind) and it does the rest: puts the Archipelago build of Savage Wind in place (the stock exe is kept),
-builds the overlay from your own game files, turns it on, installs the apworld into Archipelago and, if you like, a
-PopTracker pack - then fills in your server and slot and starts the game. Savage Wind updates go through it too: its
+builds the overlay from your own game files, turns it on, installs the apworld into Archipelago - then fills in your server and slot and starts the game. Savage Wind updates go through it too: its
 own updater, then the Archipelago build of the new version (from this project's releases).
 
 Run from source:  botw_ap/.venv/Scripts/python launcher/launcher.py
@@ -20,7 +19,7 @@ import time
 import traceback
 import urllib.request
 
-VERSION = "0.6.0"
+VERSION = "0.7.0"
 REPO = "https://github.com/Boi-027/BOTWArchipelago"
 RELEASES_API = "https://api.github.com/repos/Boi-027/BOTWArchipelago/releases?per_page=30"
 
@@ -286,12 +285,6 @@ def status(cfg):
             ("todo", "Installed into Archipelago's custom_worlds on Set up.")
     else:
         out["apworld"] = ("off", "Optional: choose Archipelago's folder to install the world.")
-    pt = cfg.get("poptracker", "")
-    if pt and os.path.isdir(pt):
-        out["poptracker"] = ("ok", "Pack installed.") if os.path.exists(os.path.join(pt, "packs", "BotW_AP.zip")) and \
-            have == VERSION else ("todo", "A tracker pack is made from your game files on Set up.")
-    else:
-        out["poptracker"] = ("off", "Optional: choose PopTracker's folder for a map tracker.")
     return out
 
 
@@ -338,7 +331,8 @@ def build_overlay(sw, log, step):
     tools = [("title_overlay.py", [romfs, out, VERSION]), ("ap_item.py", [romfs, out, logo]),
              ("strip_rewards.py", [ex, out]), ("shop_sanity.py", [ex, out]), ("rune_items.py", [romfs, out]),
              ("quest_rewards.py", [ex, out]), ("give_trigger.py", [ex, out]), ("quest_log.py", [ex, out]),
-             ("map_icons.py", [ex, out]), ("logo_overlay.py", [romfs, out])]  # (tools/build_overlay.py's order)
+             ("map_icons.py", [ex, out]), ("logo_overlay.py", [romfs, out]),
+             ("korok_pictures.py", [sw])]  # (tools/build_overlay.py's order; the pictures: kept across rebuilds)
     for i, (name, args) in enumerate(tools):
         step(i / len(tools))
         run_tool(name, args, log)
@@ -385,14 +379,6 @@ def setup(cfg, log, step=lambda key, f: None):
             os.remove(old)
             log("Removed the old botw.apworld")
     step("apworld", 1)
-    if st["poptracker"][0] == "todo":
-        step("poptracker", 0.05)
-        log("Making the PopTracker pack")
-        out = os.path.join(sw, "ap_poptracker")
-        run_tool("poptracker.py", [os.path.join(sw, "extracted"), out], log)
-        os.makedirs(os.path.join(cfg["poptracker"], "packs"), exist_ok=True)
-        shutil.copy2(os.path.join(out, "BotW_AP.zip"), os.path.join(cfg["poptracker"], "packs", "BotW_AP.zip"))
-    step("poptracker", 1)
     log("All set.")
 
 

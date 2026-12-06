@@ -120,6 +120,14 @@ def main(eidras, mapgenie, ex):
         if l["category"] in ("Divine Beast", "Divine Beast Chest"):
             need |= set(ALL_RUNES)
         by_name[l["name"]] = (need, alt)
+    # buried chests (the game's own IsInGround): Magnesis raises them
+    for name in buried_chests(ex, {l["flag"]: l["name"] for l in locs}):
+        if name in by_name:
+            by_name[name] = (by_name[name][0] | {"Magnesis"}, by_name[name][1])
+    zd = os.path.join(HERE, "korok_needs_zd.json")  # (Zelda Dungeon's Korok how-tos, read for runes: added, never removed)
+    for name, runes in (json.load(open(zd, encoding="utf8")) if os.path.exists(zd) else {}).items():
+        if name in by_name:
+            by_name[name] = (by_name[name][0] | set(runes), by_name[name][1])
     for l in locs:  # (a shrine's chests: its own needs too)
         if l["category"] == "Shrine Chest":
             base = l["name"].split(" Chest")[0]
@@ -130,6 +138,23 @@ def main(eidras, mapgenie, ex):
             out[name] = {"all": sorted(need), "any": sorted(alt - need)}
     json.dump(out, open(os.path.join(data, "logic.json"), "w", encoding="utf8"), indent=0, sort_keys=True)
     print(f"{len(out)} checks with needs; {stats}; Gerudo Town at {town[0]:.0f}, {town[1]:.0f}")
+
+
+def buried_chests(ex, name_of):
+    """the overworld chests the game places in the ground (IsInGround), by our location name"""
+    import glob
+    import nin
+    out = set()
+    for root in (os.path.join(ex, "aoc1", "Map", "MainField"), os.path.join(ex, "romfs", "Map", "MainField")):
+        for p in glob.glob(os.path.join(root, "*", "*_Static.smubin")) + glob.glob(os.path.join(root, "*", "*_Dynamic.smubin")):
+            raw = open(p, "rb").read()
+            b = nin.byml(nin.yaz0(raw) if raw[:4] == b"Yaz0" else raw)
+            for o in b.get("Objs", []) if isinstance(b, dict) else []:
+                if o.get("UnitConfigName", "").startswith("TBox") and (o.get("!Parameters") or {}).get("IsInGround"):
+                    n = name_of.get(f"MainField_{o['UnitConfigName']}_{o['HashId']}")
+                    if n:
+                        out.add(n)
+    return out
 
 
 def fit(p, k):

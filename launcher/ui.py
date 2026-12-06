@@ -1,5 +1,5 @@
 """The launcher's window: the Sheikah Slate's map of Hyrule. Each setup step is a landmark where it really is - the four
-Divine Beasts (the steps Play needs), the Master Sword (the optional Archipelago world and PopTracker pack) and, last,
+Divine Beasts (the steps Play needs), the Master Sword (the optional Archipelago world) and, last,
 the Shrine of Resurrection (ready: wake up and Play). A beast still to do glows with Ganon's malice and fills with
 Sheikah blue while its step runs; once all four are free, the malice leaves Hyrule Castle. Click a landmark to see its
 step; the panel on the right holds the connection and the one big button (Choose / Set up / Play).
@@ -42,7 +42,7 @@ ZOOM, SLACK = 0.22, 200  # (close-up scale; how far past Hyrule's edge a close-u
 PAD = 60  # (the kept map's margin past Hyrule's edge, in its pixels)
 COL = 728  # (the right column: logo, panel)
 SIDE_HIDE = W - COL + 70  # (how far it slides out)
-STEP_LM = {"exe": "rudania", "overlay": "medoh", "flags": "naboris", "apworld": "sword", "poptracker": "sword"}
+STEP_LM = {"exe": "rudania", "overlay": "medoh", "flags": "naboris", "apworld": "sword"}
 PANEL = (COL, 178, 1094, 640)
 PILL = (34, 652, 700, 708)  # (the message window)
 CASTLE = (-254, -950)  # (the keep: the map marker sits on Castle Town, south of it)
@@ -55,7 +55,7 @@ LANDMARKS = (
      ("overlay",)),
     ("naboris", (-2111, 2627), ("Nt_IconSinJuNewMapL_03^s", "Nt_IconSinJuNewLineL_03^s"), "Vah Naboris",
      "Launch options", ("flags",)),
-    ("sword", (250, -2210), ("Nt_PauseIconL_00^s", None), "Master Sword", "World & tracker", ("apworld", "poptracker")),
+    ("sword", (250, -2210), ("Nt_PauseIconL_00^s", None), "Master Sword", "Archipelago world", ("apworld",)),
     ("sor", (-1102, 1880), ("Nt_MapStartPointNewL_00^t", None), "Shrine of Resurrection", "Play", ()),
 )
 BEASTS = ("ruta", "rudania", "medoh", "naboris")
@@ -223,7 +223,6 @@ class App(tk.Tk):
             cfg = {}
         cfg.setdefault("sw", L.guess_sw())
         cfg.setdefault("archipelago", L.default_archipelago())
-        cfg.setdefault("poptracker", "")
         return cfg
 
     def save_cfg(self):
@@ -671,12 +670,9 @@ class App(tk.Tk):
                                "Free the Divine Beasts first: " + ", ".join(left) + ". Press Set up.", y)
             for s in lm[5]:
                 st, text = self.st.get(s, ("off", "Waiting for the Savage Wind folder."))
-                if lm[0] == "sword":
-                    y = self.lines({"apworld": "Archipelago world", "poptracker": "PopTracker pack"}[s], y, 18, CREAM) + 2
                 y = self.lines(text, y) + 4
                 folder = {"sw": ("sw", "Savage Wind folder", "Your Savage Wind folder (with savagewind.exe)"),
-                          "apworld": ("archipelago", "Archipelago folder", "Your Archipelago folder"),
-                          "poptracker": ("poptracker", "PopTracker folder", "Your PopTracker folder")}.get(s)
+                          "apworld": ("archipelago", "Archipelago folder", "Your Archipelago folder")}.get(s)
                 if folder:
                     k, label, hint = folder
                     y = self.lines(self.short(self.cfg.get(k) or "Not chosen"), y, 14, DIM, 60)

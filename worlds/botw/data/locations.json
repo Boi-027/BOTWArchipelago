@@ -30946,19 +30946,6 @@
 "region": 9
 },
 {
-"name": "Tah Muhl Shrine Chest #2",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Wood_3853713592",
-"hash": 3919438304,
-"dlc": false,
-"pos": [
--20,
--10
-],
-"plateau": false,
-"region": 9
-},
-{
 "name": "Tah Muhl Shrine Chest #3",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Wood_1061208573",
@@ -30983,6 +30970,23 @@
 ],
 "plateau": false,
 "region": 9
+},
+{
+"name": "Tah Muhl Shrine Chest #2",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Wood_3853713592",
+"hash": 3919438304,
+"dlc": false,
+"pos": [
+-20,
+-10
+],
+"plateau": false,
+"region": 9,
+"small_key": {
+"key": "Dungeon000_SmallKey00",
+"door": "CDungeon_ShutterKey_1336221908"
+}
 },
 {
 "name": "Jee Noh Shrine Chest",
@@ -31190,7 +31194,11 @@
 59
 ],
 "plateau": false,
-"region": 3
+"region": 3,
+"small_key": {
+"key": "Dungeon010_SmallKey00",
+"door": "CDungeon_ShutterKey_48098650"
+}
 },
 {
 "name": "Monya Toma Shrine Chest",
@@ -31206,19 +31214,6 @@
 "region": 4
 },
 {
-"name": "Voo Lota Shrine Chest #1",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Stone_2875625519",
-"hash": 170265204,
-"dlc": false,
-"pos": [
-48,
--64
-],
-"plateau": false,
-"region": 1
-},
-{
 "name": "Voo Lota Shrine Chest #2",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Stone_2260374746",
@@ -31230,6 +31225,23 @@
 ],
 "plateau": false,
 "region": 1
+},
+{
+"name": "Voo Lota Shrine Chest #1",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Stone_2875625519",
+"hash": 170265204,
+"dlc": false,
+"pos": [
+48,
+-64
+],
+"plateau": false,
+"region": 1,
+"small_key": {
+"key": "Dungeon012_SmallKey00",
+"door": "CDungeon_ShutterKey_1627093465"
+}
 },
 {
 "name": "Katosa Aug Shrine Chest",
@@ -31294,7 +31306,11 @@
 -47
 ],
 "plateau": false,
-"region": 7
+"region": 7,
+"small_key": {
+"key": "Dungeon015_SmallKey00",
+"door": "CDungeon_ShutterKey_3727694420"
+}
 },
 {
 "name": "Rucco Maag Shrine Chest #1",
@@ -31359,7 +31375,11 @@
 11
 ],
 "plateau": false,
-"region": 0
+"region": 0,
+"small_key": {
+"key": "Dungeon018_SmallKey00",
+"door": "CDungeon_ShutterKey_1366654233"
+}
 },
 {
 "name": "Dow Na'eh Shrine Chest #1",
@@ -31518,19 +31538,6 @@
 "region": 9
 },
 {
-"name": "Shae Mo'sah Shrine Chest #1",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Stone_1306359972",
-"hash": 952125791,
-"dlc": false,
-"pos": [
--23,
-13
-],
-"plateau": false,
-"region": 9
-},
-{
 "name": "Shae Mo'sah Shrine Chest #2",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Stone_1749408352",
@@ -31570,17 +31577,21 @@
 "region": 9
 },
 {
-"name": "Rota Ooh Shrine Chest #1",
+"name": "Shae Mo'sah Shrine Chest #1",
 "category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Stone_3566506040",
-"hash": 90741812,
+"flag": "CDungeon_TBox_Dungeon_Stone_1306359972",
+"hash": 952125791,
 "dlc": false,
 "pos": [
--10,
--13
+-23,
+13
 ],
 "plateau": false,
-"region": 5
+"region": 9,
+"small_key": {
+"key": "Dungeon026_SmallKey00",
+"door": "CDungeon_ShutterKey_3210151054"
+}
 },
 {
 "name": "Rota Ooh Shrine Chest #2",
@@ -31594,6 +31605,23 @@
 ],
 "plateau": false,
 "region": 5
+},
+{
+"name": "Rota Ooh Shrine Chest #1",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Stone_3566506040",
+"hash": 90741812,
+"dlc": false,
+"pos": [
+-10,
+-13
+],
+"plateau": false,
+"region": 5,
+"small_key": {
+"key": "Dungeon027_SmallKey00",
+"door": "CDungeon_ShutterKey_2648027468"
+}
 },
 {
 "name": "Shora Hah Shrine Chest #1",
@@ -31817,19 +31845,6 @@
 "region": 11
 },
 {
-"name": "Kah Yah Shrine Chest #1",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Stone_1223731997",
-"hash": 2765726,
-"dlc": false,
-"pos": [
--26,
-18
-],
-"plateau": false,
-"region": 13
-},
-{
 "name": "Kah Yah Shrine Chest #2",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Stone_445242426",
@@ -31841,6 +31856,23 @@
 ],
 "plateau": false,
 "region": 13
+},
+{
+"name": "Kah Yah Shrine Chest #1",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Stone_1223731997",
+"hash": 2765726,
+"dlc": false,
+"pos": [
+-26,
+18
+],
+"plateau": false,
+"region": 13,
+"small_key": {
+"key": "Dungeon034_SmallKey00",
+"door": "CDungeon_ShutterKey_4003336557"
+}
 },
 {
 "name": "Akh Va'quot Shrine Chest #1",
@@ -32415,19 +32447,6 @@
 "region": 14
 },
 {
-"name": "Kah Okeo Shrine Chest #1",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Stone_2150412173",
-"hash": 2426507731,
-"dlc": false,
-"pos": [
--43,
-2
-],
-"plateau": false,
-"region": 1
-},
-{
 "name": "Kah Okeo Shrine Chest #2",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Stone_3055684308",
@@ -32493,6 +32512,23 @@
 "region": 1
 },
 {
+"name": "Kah Okeo Shrine Chest #1",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Stone_2150412173",
+"hash": 2426507731,
+"dlc": false,
+"pos": [
+-43,
+2
+],
+"plateau": false,
+"region": 1,
+"small_key": {
+"key": "Dungeon059_SmallKey00",
+"door": "CDungeon_ShutterKey_476606135"
+}
+},
+{
 "name": "Daqo Chisay Shrine Chest",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Iron_32387787",
@@ -32506,19 +32542,6 @@
 "region": 3
 },
 {
-"name": "Shoda Sah Shrine Chest #1",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Wood_3647020470",
-"hash": 551935468,
-"dlc": false,
-"pos": [
--27,
--24
-],
-"plateau": false,
-"region": 13
-},
-{
 "name": "Shoda Sah Shrine Chest #2",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Wood_3299660229",
@@ -32530,6 +32553,23 @@
 ],
 "plateau": false,
 "region": 13
+},
+{
+"name": "Shoda Sah Shrine Chest #1",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Wood_3647020470",
+"hash": 551935468,
+"dlc": false,
+"pos": [
+-27,
+-24
+],
+"plateau": false,
+"region": 13,
+"small_key": {
+"key": "Dungeon061_SmallKey00",
+"door": "CDungeon_ShutterKey_968152827"
+}
 },
 {
 "name": "Sha Gehma Shrine Chest #1",
@@ -32555,7 +32595,11 @@
 0
 ],
 "plateau": false,
-"region": 0
+"region": 0,
+"small_key": {
+"key": "Dungeon062_SmallKey00",
+"door": "CDungeon_ShutterKey_1183819034"
+}
 },
 {
 "name": "Kema Zoos Shrine Chest",
@@ -32633,7 +32677,11 @@
 3
 ],
 "plateau": false,
-"region": 9
+"region": 9,
+"small_key": {
+"key": "Dungeon067_SmallKey00",
+"door": "CDungeon_ShutterKey_2271520545"
+}
 },
 {
 "name": "Ya Naga Shrine Chest",
@@ -33559,19 +33607,6 @@
 "region": 3
 },
 {
-"name": "Ruvo Korbah Shrine Chest #1",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Stone_2691561845",
-"hash": 2739834819,
-"dlc": true,
-"pos": [
--24,
-10
-],
-"plateau": true,
-"region": 6
-},
-{
 "name": "Ruvo Korbah Shrine Chest #2",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Stone_3155326400",
@@ -33596,6 +33631,23 @@
 ],
 "plateau": true,
 "region": 6
+},
+{
+"name": "Ruvo Korbah Shrine Chest #1",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Stone_2691561845",
+"hash": 2739834819,
+"dlc": true,
+"pos": [
+-24,
+10
+],
+"plateau": true,
+"region": 6,
+"small_key": {
+"key": "Dungeon135_SmallKey00",
+"door": "CDungeon_ShutterKey_3935156699"
+}
 },
 {
 "name": "Owa Daim Shrine Terminal",

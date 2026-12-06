@@ -85,16 +85,3 @@ It is your game's files: never share it.
 - The room's progress for this slot is kept in `ap/` next to `savagewind.exe`.
 
 The Launcher's *Breath of the Wild Client* is only for stock Savage Wind (no patch); don't run it with the patched game.
-
-## PopTracker
-`tools/poptracker.py` makes a PopTracker pack from your own game files (the game's map and icons: for your machine
-only, never share it):
-
-```
-botw_ap/.venv/Scripts/python -I tools/poptracker.py "<your Savage Wind folder>/extracted" botw_ap/poptracker
-```
-
-Put `botw_ap/poptracker/BotW_AP.zip` in PopTracker's `packs` folder. It has the Hyrule map with the regions drawn on
-it and every check where it is, a Regions panel (the regions as shapes, with the checks that have no one place), the
-region maps laid out like Hyrule, the world's logic, and Archipelago autotracking: connect with the AP button and it
-follows your items, checks and options.

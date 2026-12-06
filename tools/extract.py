@@ -143,6 +143,9 @@ for d, nm in shrine_name.items():
                 if o["UnitConfigName"].startswith("TBox_"):
                     x, _, z = o["Translate"]
                     hard = {"master_mode": True} if (o.get("!Parameters") or {}).get("IsHardModeActor") else {}
+                    if (o.get("!Parameters") or {}).get("DropActor") == "KeySmall":  # (the key to its one locked door)
+                        door = next(q for q in nin.byml(v)["Objs"] if q["UnitConfigName"] == "ShutterKey")
+                        hard["small_key"] = {"key": f"{d}_SmallKey00", "door": f"CDungeon_ShutterKey_{door['HashId']}"}
                     items.append((f"{nm} Chest", "Shrine Chest", f"CDungeon_{o['UnitConfigName']}_{o['HashId']}", x, z,
                                   {"dlc": dlc, **hard}))
     numbered(items)

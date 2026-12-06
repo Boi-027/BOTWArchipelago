@@ -73,16 +73,25 @@ SHRINE_RUNE = {"Dungeon041": "remote_bomb", "Dungeon038": "magnesis", "Dungeon00
 RUNE_FREE = {"MapTower_07", "FirstTower_Finish"}
 # a beast freed is its "Cleared" check done (the tracker sees it checked); beyond Paraglider + runes, as the world has it
 BEASTS = ["Vah Ruta", "Vah Medoh", "Vah Rudania", "Vah Naboris"]
-NEEDS = {
-    "Dagah Keek Shrine": (["Vah Ruta"], True), "The Ceremonial Song": (["Vah Ruta"], True),
-    "Frog Catching": (["Vah Ruta"], False), "The Giant of Ralis Pond": (["Vah Ruta"], False),
-    "Diving is Beauty!": ([], True), "Mah Eliya Shrine": ([], True),
-    "Bareeda Naag Shrine": (["Vah Medoh"], False), "Voo Lota Shrine": (["Vah Medoh"], False),
-    "Recital at Warbler's Nest": (["Vah Medoh"], False), "Shop - Teba": (["Vah Medoh"], False),
-    "The Jewel Trade": (["Vah Rudania"], False),
-    "Raqa Zunzo Shrine": (["Vah Naboris"], False), "The Undefeated Champ": (["Vah Naboris"], False),
-    "Free the Divine Beasts": (BEASTS, False), "Shop - Kilton": (BEASTS, False), "A Gift from the Monks": (BEASTS, True),
-}
+
+
+def world_needs():
+    """worlds/botw/needs.py: the world's own rules (no Archipelago imports)"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("botw_needs", os.path.join(WORLD, "needs.py"))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m.needs
+
+
+def small_keys():
+    """worlds/botw/items.py SMALL_KEYS: shrine -> its dungeon number, in order"""
+    src = open(os.path.join(WORLD, "items.py"), encoding="utf8").read()
+    src = src.replace("from BaseClasses import Item, ItemClassification as IC", "")
+    ns = {"IC": type("IC", (), {k: k for k in ("progression", "useful", "filler", "trap", "progression_skip_balancing")}),
+          "Item": object}
+    exec(compile(src, "items.py", "exec"), ns)
+    return ns["SMALL_KEYS"]
 
 
 def item_ids():
@@ -328,11 +337,12 @@ def rule(l):
         r["pull"] = True
     elif l["flag"] == "OldKorok_Help_Finish":
         r["maracas"] = True
-    name = l["name"].split(" Chest")[0] if l["category"] == "Shrine Chest" else l["name"]
-    beasts, zora = next((v for k, v in NEEDS.items() if name == k or name.startswith(k + " ")), ([], False))
+    want_w = world_needs()(l)  # (the rest - the Camera, Thunder Helm...: tools/map_points.py)
+    beasts = [n[:-6] for n in want_w if n.endswith(" Freed")]
     if beasts:
         r["freed"] = sorted(set(r.get("freed", []) + beasts))
-    items = {"zora_armor"} if zora else set()
+    r["world"] = [n for n in want_w if not n.endswith(" Freed")]
+    items = {"zora_armor"} if "Zora Armor" in want_w else set()
     shrine = l.get("dungeon") or SHRINE_DUNGEON.get(l["name"].split(" Chest")[0])
     if l["category"] != "Rune Terminal" and l["flag"] not in RUNE_FREE and l.get("plateau") and shrine in SHRINE_RUNE:
         items.add(SHRINE_RUNE[shrine])
@@ -694,7 +704,7 @@ def main(ex, out_dir):
     }
     json.dump(layout, open(os.path.join(pack, "layouts", "tracker.json"), "w"), indent=1)
     json.dump({"name": "Breath of the Wild Archipelago (Savage Wind)", "game_name": "Breath of the Wild Savage Wind",
-               "package_uid": "botw_ap_savagewind", "package_version": "0.6.0", "platform": "switch",
+               "package_uid": "botw_ap_savagewind", "package_version": "0.7.0", "platform": "switch",
                "variants": {"standard": {"display_name": "Map Tracker", "flags": ["ap"]}}},
               open(os.path.join(pack, "manifest.json"), "w"), indent=1)
     z = os.path.join(out_dir, "BotW_AP.zip")

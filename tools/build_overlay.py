@@ -19,14 +19,15 @@ ap = sys.argv[2] if len(sys.argv) > 2 else r"C:\ProgramData\Archipelago"
 ex, out = os.path.join(sw, "extracted"), os.path.join(sw, "ap_overlay")
 if os.path.isdir(out):
     shutil.rmtree(out)  # (only ever our own output)
-for script, args in (("title_overlay.py", [os.path.join(ex, "romfs"), out, "0.6.0"]),
+for script, args in (("title_overlay.py", [os.path.join(ex, "romfs"), out, "0.7.0"]),
                      ("ap_item.py", [os.path.join(ex, "romfs"), out, os.path.join(ap, "data", "icon.png")]),
                      ("strip_rewards.py", [ex, out])):
     subprocess.run([sys.executable, "-I", os.path.join(here, script)] + args, check=True)
 venv = os.path.join(here, "..", ".venv", "Scripts", "python.exe")
 for script, args in (("shop_sanity.py", [ex, out]), ("rune_items.py", [os.path.join(ex, "romfs"), out]),
                      ("quest_rewards.py", [ex, out]), ("give_trigger.py", [ex, out]), ("quest_log.py", [ex, out]),
-                     ("map_icons.py", [ex, out]), ("logo_overlay.py", [os.path.join(ex, "romfs"), out])):  # (last: it adds to Bootup.pack too)
+                     ("map_icons.py", [ex, out]), ("logo_overlay.py", [os.path.join(ex, "romfs"), out]),
+                     ("korok_pictures.py", [sw])):  # (logo_overlay: it adds to Bootup.pack too; the pictures: outside it)
     subprocess.run([venv if os.path.exists(venv) else sys.executable, "-I", os.path.join(here, script)] + args,
                    check=True)
 print("overlay ready:", out)

@@ -19,11 +19,13 @@ KIND_OF = {"Shrine": "Shrine", "Shrine Chest": "Shrine", "Shrine Quest": "Quest"
            "Side Quest": "Quest", "Main Quest": "Quest", "Memory": "Quest", "Divine Beast": "Quest",
            "Tower": "Tower", "Minigame": "Other", "Rune Upgrade": "Other"}
 # a rule's yes/no needs, as bits (ap_client.mm NEED_*)
-NEED_BITS = ["glider", "trial", "powers", "pull", "maracas"]
+NEED_BITS = ["glider", "trial", "powers", "pull", "maracas", "camera", "sensor2"]
 # the items a check's own needs name (tools/poptracker.py codes; ap_client.mm LG_ITEMS, same order): masks of these
 ITEM_CODES = ["remote_bomb", "magnesis", "stasis", "cryonis", "flamebreaker", "gerudo_set", "zora_armor"]
 ITEM_NAMES = ["Progressive Remote Bomb", "Magnesis", "Progressive Stasis", "Cryonis", "Flamebreaker Set", "Gerudo Set",
-              "Zora Armor"]
+              "Zora Armor", "Thunder Helm", "Progressive Master Sword"]
+ITEM_CODES += ["thunder_helm", "master_sword"]
+SMALL_KEY_BIT = len(ITEM_NAMES)  # (then the small keys, worlds/botw/items.py SMALL_KEYS order: ap_client.mm LG_KEYS_BIT)
 
 
 def main(out_root):
@@ -32,6 +34,7 @@ def main(out_root):
     poptracker.SHRINE_DUNGEON.update({l["name"]: l["dungeon"] for l in locs if l["category"] == "Shrine"})
     shrine_pos = {l["name"]: l["pos"] for l in locs if l["category"] == "Shrine" and l.get("pos")}
     beasts = poptracker.BEASTS
+    keys = list(poptracker.small_keys())
 
     def where(l):  # (as tools/poptracker.py: a shrine's or Divine Beast's insides are maps of their own)
         if l.get("spot"):
@@ -45,9 +48,20 @@ def main(out_root):
         if not (p := where(l)):
             continue
         r = poptracker.rule(l)
+        for n in r["world"]:  # (the world's needs.py: items beyond the runes and the climate, and the Camera)
+            if n == "Camera":
+                r["camera"] = True
+            elif n in ITEM_NAMES:
+                r.setdefault("items", []).append(ITEM_CODES[ITEM_NAMES.index(n)])
+        if l["name"] == "Sunshroom Sensing":  # (both Sheikah Sensor copies: worlds/botw/__init__.py)
+            r["sensor2"] = True
+        shrine = l["name"].split(" Chest")[0]
+        if shrine[:-7] in keys and "small_key" not in l and (l["category"] in ("Shrine", "Shrine Chest")):
+            r.setdefault("items", []).append(f"key{keys.index(shrine[:-7])}")
         need = sum(1 << i for i, k in enumerate(NEED_BITS) if r.get(k))
         freed = sum(1 << beasts.index(b) for b in r.get("freed", []))
-        mask = lambda codes: sum(1 << ITEM_CODES.index(c) for c in codes)
+        mask = lambda codes: sum(1 << (SMALL_KEY_BIT + int(c[3:]) if c.startswith("key") else ITEM_CODES.index(c))
+                                 for c in set(codes))
         rows.append(f"{{0x{l['hash']:08x}u, {p[0]}, {p[1]}, {KINDS.index(KIND_OF.get(l['category'], 'Other'))}, "
                     f"{r['reg']}, {need}, {r.get('seeds', 0)}, {mask(r.get('items', []))}, {mask(r.get('any', []))}, "
                     f"{freed}}},\n")
@@ -71,6 +85,9 @@ const int64_t LG_PARAGLIDER = {one("Paraglider")}, LG_MARACAS = {one("Hestu's Ma
               LG_HELM = {one("Thunder Helm")}, LG_ZORA = {one("Zora Armor")};
 const int64_t LG_RUNES[4] = {{{", ".join(one(n) for n in ["Progressive Remote Bomb", "Magnesis", "Progressive Stasis", "Cryonis"])}}};
 const int64_t LG_ITEMS[{len(ITEM_NAMES)}] = {{{", ".join(one(n) for n in ITEM_NAMES)}}};  // (the items masks' bits)
+const int LG_KEYS_BIT = {SMALL_KEY_BIT};  // (items masks: the small keys from here; only with randomize_small_keys)
+const int64_t LG_KEYS[{len(keys)}] = {{{", ".join(one(f"Small Key ({k} Shrine)") for k in keys)}}};
+const int64_t LG_SENSOR = {one("Progressive Sheikah Sensor")};
 const int64_t LG_POWERS[4] = {{{", ".join(one(n) for n in powers)}}};
 const int64_t LG_MAPS[{len(names)}] = {{{maps}}};  // (each region's map; 0: the Great Plateau's, none)
 const int LG_PLATEAU = {regions["plateau"]};

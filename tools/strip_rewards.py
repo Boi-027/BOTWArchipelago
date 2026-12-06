@@ -22,6 +22,7 @@ def edit_map(raw, hearts=False):
     m = byml.read(d)
     n = 0
     for o in m.get("Objs", []):
+        # (a shrine's small key too: an item of its own, or given back by the client - worlds/botw randomize_small_keys)
         if o.get("UnitConfigName", "").startswith("TBox") and isinstance(o.get("!Parameters"), dict):
             o["!Parameters"]["DropActor"] = NAME
             n += 1

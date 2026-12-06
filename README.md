@@ -8,7 +8,7 @@
 <img src="docs/images/title.jpg" alt="The title screen, with ARCHIPELAGO under the logo" width="720">
 
 ![Archipelago 0.6.8+](https://img.shields.io/badge/Archipelago-0.6.8%2B-6d8be8)
-![Savage Wind 0.6.0-alpha.6](https://img.shields.io/badge/Savage%20Wind-0.6.0--alpha.6%2B-c9a227)
+![Savage Wind 0.7.0-beta.1](https://img.shields.io/badge/Savage%20Wind-0.7.0--beta.1%2B-c9a227)
 ![Game version 1.9.0](https://img.shields.io/badge/BotW-1.9.0-3f8f5f)
 ![Checks](https://img.shields.io/badge/checks-up%20to%203%2C339-b5523b)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
@@ -29,7 +29,6 @@ sets everything up for you.
 - [Install by hand](#install-by-hand)
 - [Play](#play)
 - [Options](#options)
-- [PopTracker](#poptracker)
 - [Building from source](#building-from-source)
 - [Notes](#notes)
 
@@ -53,10 +52,12 @@ talk to everyone, or ask for a hint with `!hint <item>`. **Esc** closes it.
 Open the map while connected and every check you still have to get has an icon on it: shrines, Korok seeds, chests,
 shops, quests, towers and minigames. The ones in logic, that you can get now, are bright; the rest are dimmed under
 them and light up as the items they need come (the paraglider, the runes, a region's map with the region lock...).
-A check's icon goes away as soon as it is sent. Point the mouse at an icon to see the check and what it still needs
-("Needs: Magnesis", "441 Korok Seeds (120 so far)"); click it to keep that up, click elsewhere to let it go. The icons
-are made from your own game files at **Set up** (`tools/map_icons.py`); without them the tracker shows coloured dots.
-The checks in logic show on the minimap too, around Link as you play.
+A check's icon goes away as soon as it is sent. Point at an icon, with the mouse or the controller's map cursor, to
+see the check and what it still needs ("Needs: Magnesis", "the Camera", "441 Korok Seeds (120 so far)"); click it to
+keep that up, click elsewhere to let it go. Korok Seeds show a **picture of where the seed is**, too. The map reads
+the very same rules as the randomizer, so what it calls in logic is what the seed expects. The icons are made from
+your own game files at **Set up** (`tools/map_icons.py`); without them the tracker shows coloured dots. The checks in
+logic show on the minimap too, around Link as you play.
 
 <img src="docs/images/map-tracker.jpg" alt="The map without Magnesis, its checks dimmed; with all four runes, bright; and a check's details: what it needs" width="100%">
 
@@ -104,7 +105,8 @@ you've slain comes back. A **Thief Trap** goes through your pouch and takes a we
 <img src="docs/images/traps-bloodmoon.jpg" alt="The Blood Moon Trap's banner, the red moon rising, its scene, and the Thief Trap" width="100%">
 
 ### Everything that was vanilla is in the pool
-The Paraglider (you leave the plateau when it arrives), the Thunder Helm, Hestu's Maracas, the Gerudo Set, Master
+The runes and the Paraglider (you leave the plateau when it arrives; or keep them where the game gives them),
+the small keys of the 13 shrines with a locked door (optional), the Thunder Helm, Hestu's Maracas, the Gerudo Set, Master
 Cycle Zero (with the DLC), the
 **Progressive Master Sword** (4 with the DLC: the sword, then each Trial of the Sword's power), Hestu's Weapon / Bow /
 Shield Slots, the minigame prizes, horse gear and more.
@@ -121,13 +123,14 @@ on the title and loading screens.
 | | |
 |---|---|
 | **Game** | Your own dump of *Breath of the Wild* **1.9.0** for Switch (the Champions' Ballad is optional) |
-| **Savage Wind Recomp** | The normal release (**0.6.0-alpha.6** or newer), with your game files set up in it. Each new Savage Wind release gets its Archipelago build automatically, usually within a day |
+| **Savage Wind Recomp** | The normal release (**0.7.0-beta.1** or newer), with your game files set up in it. Each new Savage Wind release gets its Archipelago build automatically, usually within a day |
 | **Archipelago** | **0.6.8** or later, to generate seeds and host |
 | **Python** | Only to install by hand: 3.12 with `oead`, `evfl` and `Pillow` |
 
 > [!IMPORTANT]
-> This repository contains **no Nintendo files**. The overlay (changed game files) and the PopTracker pack are built
-> on your machine from your own dump. They are yours alone: never share them.
+> This repository contains **no Nintendo files**. The overlay (changed game files) is built on your machine from your
+> own dump: it is yours alone, never share it. The Korok pictures are [Zelda Dungeon](https://www.zeldadungeon.net)'s
+> screenshots: the launcher fetches them onto your machine at **Set up** (about 35 MB, once), they're not shipped here.
 
 ---
 
@@ -142,14 +145,12 @@ see its step.
 
 1. Download **`BotW.AP.Launcher.exe`** from the [latest release](../../releases/latest).
 2. Start it, click **Vah Ruta** and choose your **Savage Wind folder** (the one with `savagewind.exe`). Click the
-   **Master Sword** to choose your **Archipelago** and **PopTracker** folders too, if you want the world and a map
-   tracker installed.
+   **Master Sword** to choose your **Archipelago** folder too, if you want the world installed.
 3. Press **Set up**. The map flies to each Divine Beast in turn, and it fills with Sheikah blue while its part runs:
    - **Vah Rudania** puts the Archipelago build of Savage Wind in place (your original stays as `savagewind.stock.exe`),
-   - **Vah Medoh** builds the overlay from your own game files (a minute or two),
+   - **Vah Medoh** builds the overlay from your own game files and fetches the Korok pictures (a few minutes),
    - **Vah Naboris** turns it on in `launch-flags.txt`,
-   - the **Master Sword** installs `botwsw.apworld` into Archipelago and, if you chose PopTracker, a tracker pack made
-     from your game files.
+   - the **Master Sword** installs `botwsw.apworld` into Archipelago.
 4. When all four beasts are free, the **Shrine of Resurrection** lights up. Fill in the server, slot name
    and password, pick your links and press **Play**.
 5. Once you're in-game go to Options -> Archipelago -> Connect
@@ -173,7 +174,7 @@ map icons) is read from your own dump when it opens.
 ## Install by hand
 
 1. **Savage Wind with the patch.** In a [Savage Wind](https://github.com/Revivedx/SavageWindRecomp) checkout at the
-   tag of the release you play (made against `v0.6.0-alpha.6`; `--3way` carries it to newer ones), from an MSYS2
+   tag of the release you play (made against `v0.7.0-beta.1`; `--3way` carries it to newer ones), from an MSYS2
    UCRT64 shell (Savage Wind's own build tools, plus `pacman -S mingw-w64-ucrt-x86_64-nlohmann-json` for the client):
    ```sh
    git apply --3way savagewind-archipelago.patch
@@ -190,6 +191,7 @@ map icons) is read from your own dump when it opens.
    .venv/Scripts/python -m pip install oead evfl Pillow
    python -I tools/build_overlay.py "<your Savage Wind folder>"
    ```
+   (it also fetches the Korok pictures into `<your Savage Wind folder>/ap_pictures`)
    and add this line to `launch-flags.txt` next to `savagewind.exe`:
    ```
    SAVAGEWIND_ROMFS_OVERLAY=<your Savage Wind folder>/ap_overlay
@@ -230,6 +232,8 @@ The full guide is in [`worlds/botw/docs/setup_en.md`](worlds/botw/docs/setup_en.
 | `master_mode` | off | The 117 chests that only exist in Master Mode are checks |
 | `shop_sanity` | off | Every shop slot in Hyrule is a check (about 500) |
 | `region_lock` | off | Hyrule opens region by region with 14 Map items |
+| `randomize_small_keys` | off | The small keys of the 13 shrines with a locked door are items; off: their chest gives the key |
+| `randomize_runes_paraglider` | on | The runes and the Paraglider are items; off: each plateau shrine gives its rune and the old man the Paraglider |
 | `trap_percentage` | 5 | Share of filler that is a trap |
 
 With the defaults a seed has **2,648** checks; with everything on, **3,339**.
@@ -245,33 +249,12 @@ Breath of the Wild Savage Wind:
 
 ---
 
-## PopTracker
-
-The game's own map already shows what is in logic ([Map tracker](#map-tracker)); PopTracker is for a second screen,
-with your items and the regions beside the map.
-
-<img src="docs/images/poptracker.jpg" alt="The PopTracker pack" width="100%">
-
-`tools/poptracker.py` builds a [PopTracker](https://github.com/black-sliver/PopTracker) pack from your own game files:
-the game's Hyrule map with the regions drawn on it and every check where it is (quests where whoever gives them
-stands, memories, minigames, Hestu, each Divine Beast with its chests), a Regions panel that is Hyrule in pieces,
-in colour once you have a region's Map (click one and the map zooms onto it), the world's logic, and Archipelago
-autotracking of your items, checks and options.
-
-```sh
-.venv/Scripts/python -I tools/poptracker.py "<your Savage Wind folder>/extracted" poptracker
-```
-
-Put `poptracker/BotW_AP.zip` in PopTracker's `packs` folder and connect with the **AP** button.
-
----
-
 ## Building from source
 
 | Path | What it is |
 |---|---|
 | [`worlds/botw/`](worlds/botw) | The Archipelago world: items, options, logic, location data |
-| [`tools/`](tools) | Builds the location data and the overlay from your own game files, and the PopTracker pack |
+| [`tools/`](tools) | Builds the location data, the logic and the overlay from your own game files |
 | [`savagewind-archipelago.patch`](savagewind-archipelago.patch) | Savage Wind changes: the built-in client, item scenes, shops, region lock |
 | [`.github/workflows/savagewind-ap.yml`](.github/workflows/savagewind-ap.yml) | Builds the patched `savagewind.exe` for every new Savage Wind release, for the launcher's update |
 | [`launcher/`](launcher) | The launcher: setup logic, its window, and the PyInstaller build |
@@ -295,9 +278,12 @@ To build the launcher, put your patched `savagewind.exe` (with a `savagewind.exe
 ## Notes
 
 - Logic is open-world, like the game: off the Great Plateau you need the Paraglider; each check then needs what it
-  really takes, from [EIdras's logic](https://github.com/EIdras/BOTW-Archipelago) and every check's how-to on the
-  map (a rune, bombs, the Flamebreaker Set on Death Mountain, the Gerudo Set to get into Gerudo Town...). Each plateau
-  shrine needs its own rune.
+  really takes (a rune, bombs, the Flamebreaker Set on Death Mountain, the Gerudo Set to get into Gerudo Town...),
+  from [EIdras's logic](https://github.com/EIdras/BOTW-Archipelago), [Zelda Dungeon](https://www.zeldadungeon.net)'s
+  how-to for every Korok Seed and wiki page for every quest, [Zelda Maps](https://zeldamaps.com/?game=BotW) and the
+  game's own data (buried chests need Magnesis). Each plateau shrine needs its own rune.
+- The Camera comes back at Locked Mementos whatever that check holds; memories, photo quests and the shrines they
+  raise (Kah Yah, Shoqa Tatone) wait on it. Vah Naboris needs the Thunder Helm.
 - Filler is spread over about 250 materials, weapons, rupees and arrows, so no one item piles up.
 - A weapon that arrives with a full pouch waits, and lands as soon as you free a slot.
 - What waits on a Divine Beast in the game waits on it in logic too: the Champions' Ballad on all four, Dagah Keek and

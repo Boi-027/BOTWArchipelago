@@ -5,7 +5,8 @@ from BaseClasses import ItemClassification as IC, Location, Region, Tutorial
 from worlds.AutoWorld import WebWorld, World
 from worlds.LauncherComponents import Component, Type, components, launch_subprocess
 
-from .items import CHAMPION_POWERS, DLC_PROGRESSIVE, FILLER, GAME, ITEM_IDS, ITEMS, MAPS, RUNES, TRAPS, BotWItem
+from .items import (CHAMPION_POWERS, DLC_PROGRESSIVE, FILLER, GAME, ITEM_IDS, ITEMS, MAPS, RUNES, SMALL_KEYS, TRAPS,
+                    BotWItem)
 from .options import BotWOptions
 
 LOC_BASE = 7_400_000_000
@@ -29,28 +30,14 @@ HESTU_SEEDS = 441  # (every trade: tools/extract.py has each one's)
 # rest of Hyrule all four (puzzles, chests underwater or under rocks, Korok Seeds...). Free: the terminals, the tower
 SHRINE_RUNE = {"Dungeon041": "Progressive Remote Bomb", "Dungeon038": "Magnesis", "Dungeon009": "Progressive Stasis",
                "Dungeon065": "Cryonis"}
+# randomize_runes_paraglider off: each where the base game gives it (the first copy of a progressive rune; its "+" stays
+# in the pool)
+VANILLA_RUNES = {"Ja Baij Shrine Terminal": "Progressive Remote Bomb", "Oman Au Shrine Terminal": "Magnesis",
+                 "Owa Daim Shrine Terminal": "Progressive Stasis", "Keh Namut Shrine Terminal": "Cryonis",
+                 "The Isolated Plateau": "Paraglider"}
 RUNE_FREE = {"MapTower_07", "FirstTower_Finish"}  # (Great Plateau Tower; Follow the Sheikah Slate)
 SHRINE_DUNGEON = {l["name"]: l["dungeon"] for l in LOCATIONS if l["category"] == "Shrine"}
-# freeing a Divine Beast is a game state, not an item: an event on its "Cleared" check, which what comes after needs
-BEAST_FREED = {f"{b} Cleared": f"{b} Freed" for b in ("Vah Ruta", "Vah Medoh", "Vah Rudania", "Vah Naboris")}
-ALL_FREED = list(BEAST_FREED.values())
-# what the game asks for beyond Paraglider + runes (a shrine's chests share its shrine's needs; shops by prefix)
-NEEDS = {
-    "Dagah Keek Shrine": ["Vah Ruta Freed", "Zora Armor"], "The Ceremonial Song": ["Vah Ruta Freed", "Zora Armor"],
-    "Frog Catching": ["Vah Ruta Freed"], "The Giant of Ralis Pond": ["Vah Ruta Freed"],
-    "Diving is Beauty!": ["Zora Armor"], "Mah Eliya Shrine": ["Zora Armor"],
-    "Bareeda Naag Shrine": ["Vah Medoh Freed"], "Voo Lota Shrine": ["Vah Medoh Freed"],
-    "Recital at Warbler's Nest": ["Vah Medoh Freed"], "Shop - Teba": ["Vah Medoh Freed"],
-    "The Jewel Trade": ["Vah Rudania Freed"],
-    "Raqa Zunzo Shrine": ["Vah Naboris Freed"], "The Undefeated Champ": ["Vah Naboris Freed"],
-    "Free the Divine Beasts": ALL_FREED, "Shop - Kilton": ALL_FREED,  # (his stock grows with each beast)
-    "A Gift from the Monks": ALL_FREED + ["Zora Armor"],  # (every shrine: the beasts' and Dagah Keek's too)
-}
-
-
-def needs(l):
-    name = l["name"].split(" Chest")[0] if l["category"] == "Shrine Chest" else l["name"]
-    return next((v for k, v in NEEDS.items() if name == k or name.startswith(k + " ")), [])
+from .needs import ALL_FREED, BEAST_FREED, CAMERA, needs  # noqa: E402  (tools/map_points.py reads it too)
 
 
 def launch_client(*args):
@@ -88,7 +75,8 @@ class BotWWorld(World):
         o = self.options
         return [l for l in LOCATIONS
                 if (o.dlc or not l["dlc"]) and (o.master_mode or not l.get("master_mode"))
-                and getattr(o, CATEGORY_OPTION.get(l["category"], ""), True)]
+                and getattr(o, CATEGORY_OPTION.get(l["category"], ""), True)
+                and (o.randomize_small_keys or "small_key" not in l)]
 
     def create_item(self, name: str) -> BotWItem:
         return BotWItem(name, ITEMS[name][0], ITEM_IDS[name], self.player)
@@ -134,8 +122,15 @@ class BotWWorld(World):
             elif l["flag"] == "Get_MasterSword_Finish":  # (The Hero's Sword: pulling it)
                 hearts = o.master_sword_hearts.value
                 loc.access_rule = lambda s: s.has("Heart Container", p, hearts)
+            elif l["name"] == "Sunshroom Sensing":  # (Symin asks once the Sheikah Sensor + is in: both copies)
+                loc.access_rule = lambda s: s.has("Progressive Sheikah Sensor", p, 2)
             elif l["flag"] == "OldKorok_Help_Finish":  # (The Priceless Maracas)
                 loc.access_rule = lambda s: s.has("Hestu's Maracas", p)
+            shrine_name = l["name"].split(" Chest")[0]
+            if o.randomize_small_keys and shrine_name[:-7] in SMALL_KEYS and "small_key" not in l:
+                # (past its locked door: the shrine's end and its other chests - some may be before it, needing less)
+                rule = loc.access_rule
+                loc.access_rule = lambda s, r=rule, k=f"Small Key ({shrine_name})": s.has(k, p) and r(s)
             if needs(l):
                 rule = loc.access_rule
                 loc.access_rule = lambda s, r=rule, n=needs(l): s.has_all(n, p) and r(s)
@@ -164,6 +159,11 @@ class BotWWorld(World):
                 ev.access_rule = loc.access_rule
                 ev.place_locked_item(BotWItem(BEAST_FREED[l["name"]], IC.progression, None, p))
                 area.locations.append(ev)
+        lm = next(l for l in LOCATIONS if l["name"] == "Locked Mementos")
+        cam = BotWLocation(p, "Camera (event)", None, home(lm))  # (Hateno's tech lab: off the plateau)
+        cam.access_rule = lambda s: s.has("Paraglider", p)
+        cam.place_locked_item(BotWItem(CAMERA, IC.progression, None, p))
+        home(lm).locations.append(cam)
         goal = BotWLocation(p, "Defeat Calamity Ganon", None, goal_area)
         need, sword = o.required_champion_powers.value, bool(o.goal_needs_master_sword)
         beasts = bool(o.goal_needs_divine_beasts)  # (the "Freed" events: the beasts' Cleared checks, as hard to reach)
@@ -190,6 +190,18 @@ class BotWWorld(World):
                 continue
             if copies and (name not in ("Travel Medallion", "Master Cycle Zero") or self.options.dlc):
                 pool += [self.create_item(name) for _ in range(copies)]
+        if not self.options.randomize_runes_paraglider:  # (where the base game gives them; shuffled: the pool)
+            active = {l["name"] for l in self.active_locations()}
+            for loc, item in VANILLA_RUNES.items():
+                pool.remove(next(i for i in pool if i.name == item))
+                if loc in active:
+                    self.get_location(loc).place_locked_item(self.create_item(item))
+                    slots -= 1
+                else:  # (that check is off: Link starts with it)
+                    self.multiworld.push_precollected(self.create_item(item))
+        if self.options.randomize_small_keys:
+            pool += [self.create_item(f"Small Key ({s} Shrine)") for s in SMALL_KEYS
+                     if self.options.dlc or s != "Ruvo Korbah"]
         if self.options.hestu:
             pool += [self.create_item("Korok Seed") for _ in range(HESTU_SEEDS)]
         if len(pool) > slots:  # tiny settings: keep progression first, drop the rest
@@ -217,8 +229,11 @@ class BotWWorld(World):
                 # (the options, for trackers: tools/poptracker.py)
                 "options": {k: getattr(self.options, k).value for k in (
                     "koroks", "chests", "shrine_chests", "divine_beast_chests", "towers", "memories", "quests",
-                    "minigames", "hestu", "dlc", "master_mode", "shop_sanity", "region_lock")},
+                    "minigames", "hestu", "dlc", "master_mode", "shop_sanity", "region_lock", "randomize_small_keys", "randomize_runes_paraglider")},
                 # checks that are a count the game keeps reaching a number, not a flag going on: id -> [name, number]
                 "counters": {str(LOC_IDS[l["name"]]): [l["flag"], l["min"]] for l in LOCATIONS if "min" in l},
                 "master_sword": ITEM_IDS["Progressive Master Sword"],
+                # (small keys not randomized: the client gives the key once its chest is open, until the door used it)
+                "key_chests": [] if self.options.randomize_small_keys else
+                [[l["flag"], l["small_key"]["key"], l["small_key"]["door"]] for l in LOCATIONS if "small_key" in l],
                 "traps": {n: next(a for a in ITEMS[n][1] if a.startswith("!trap")).split()[1] for n in TRAPS}}

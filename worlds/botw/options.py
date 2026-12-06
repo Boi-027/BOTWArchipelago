@@ -100,6 +100,19 @@ class MasterMode(Toggle):
     display_name = "Master Mode"
 
 
+class RandomizeSmallKeys(Toggle):
+    """The small keys of the 13 shrines with a locked door are items in the multiworld, and the chests that held them
+    are checks. Off: opening that chest gives the key, as in the base game."""
+    display_name = "Randomize Small Keys"
+
+
+class RandomizeRunesParaglider(DefaultOnToggle):
+    """Remote Bombs, Magnesis, Stasis, Cryonis and the Paraglider are items in the multiworld. Off: each Great Plateau
+    shrine's terminal gives its rune and the old man the Paraglider, as in the base game (the rune upgrades and the
+    Sheikah Sensor stay in the multiworld)."""
+    display_name = "Randomize Runes and Paraglider"
+
+
 class TrapPercentage(Range):
     """Share of the filler that is traps, each announced by the game's own banner: Thunderstorm, Blizzard, Downpour (that
     weather for 2 minutes), Midnight (jumps to night), No Warping, No Saving, Hunger (the game's own prohibitions, 90
@@ -132,4 +145,6 @@ class BotWOptions(PerGameCommonOptions):
     master_mode: MasterMode
     shop_sanity: ShopSanity
     region_lock: RegionLock
+    randomize_small_keys: RandomizeSmallKeys
+    randomize_runes_paraglider: RandomizeRunesParaglider
     trap_percentage: TrapPercentage

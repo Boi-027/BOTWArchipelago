@@ -106,7 +106,7 @@ ITEMS = {
         "@1 !demo 25", "@1 !set IsGet_Obj_RemoteBomb 1", "@2 !demo 26", "@2 !set IsGet_Obj_RemoteBombLv2 1"], 2, 0),
     "Progressive Stasis": (IC.progression, [
         "@1 !demo 27", "@1 !set IsGet_Obj_StopTimer 1", "@2 !demo 28", "@2 !set IsGet_Obj_StopTimerLv2 1"], 2, 0),
-    "Progressive Sheikah Sensor": (IC.useful, [
+    "Progressive Sheikah Sensor": (IC.progression, [
         "@1 !set IsStart_Obj_SheikSensor 1", "@1 !demo 29", "@1 !set IsGet_Obj_SheikSensor 1",
         "@2 !demo 30", "@2 !set IsGet_Obj_SheikSensorLv2 1"], 2, 0),
     "Magnesis": (IC.progression, ["!demo 31", "!set IsGet_Obj_Magnetglove 1"], 1, 0),
@@ -391,6 +391,14 @@ ITEMS = {
     "Dragonbone Boko Shield": (IC.filler, ["Weapon_Shield_006 1"], None, 1),
     "Lynel Shield": (IC.filler, ["Weapon_Shield_016 1"], None, 1),
 }
+
+# the 13 shrines whose locked door needs the small key in one of their chests (randomize_small_keys): the key Link
+# holds there is a saved flag of that shrine's (worlds/botw/data/locations.json "small_key")
+SMALL_KEYS = {"Tah Muhl": "000", "Kay Noh": "010", "Voo Lota": "012", "Toto Sah": "015", "Rok Uwog": "018",
+              "Shae Mo'sah": "026", "Rota Ooh": "027", "Kah Yah": "034", "Kah Okeo": "059", "Shoda Sah": "061",
+              "Sha Gehma": "062", "Qua Raym": "067", "Ruvo Korbah": "135"}
+for _s, _d in SMALL_KEYS.items():
+    ITEMS[f"Small Key ({_s} Shrine)"] = (IC.progression, [f"!set Dungeon{_d}_SmallKey00 1"], 0, 0)
 
 # The game's own banner (its centred message, as Waikuteru's randomizer shows them) for every item without an
 # item-get scene: "!msg <DEMOS + 1 + its place here>" goes first (tools/give_trigger.py reads this list for the words

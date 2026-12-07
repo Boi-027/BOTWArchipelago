@@ -37,6 +37,7 @@ VANILLA_RUNES = {"Ja Baij Shrine Terminal": "Progressive Remote Bomb", "Oman Au 
                  "Owa Daim Shrine Terminal": "Progressive Stasis", "Keh Namut Shrine Terminal": "Cryonis",
                  "The Isolated Plateau": "Paraglider"}
 RUNE_FREE = {"MapTower_07", "FirstTower_Finish"}  # (Great Plateau Tower; Follow the Sheikah Slate)
+ALL_RUNES = ["Progressive Remote Bomb", "Magnesis", "Progressive Stasis", "Cryonis"]
 SHRINE_DUNGEON = {l["name"]: l["dungeon"] for l in LOCATIONS if l["category"] == "Shrine"}
 from .needs import ALL_FREED, BEAST_FREED, CAMERA, needs  # noqa: E402  (tools/map_points.py reads it too)
 
@@ -77,7 +78,8 @@ class BotWWorld(World):
         return [l for l in LOCATIONS
                 if (o.dlc or not l["dlc"]) and (o.master_mode or not l.get("master_mode"))
                 and getattr(o, CATEGORY_OPTION.get(l["category"], ""), True)
-                and (o.randomize_small_keys or "small_key" not in l)]
+                and (o.randomize_small_keys or "small_key" not in l)
+                and (l["category"] != "Shop" or l["shop_type"] in o.shop_types.value)]
 
     def create_item(self, name: str) -> BotWItem:
         return BotWItem(name, ITEMS[name][0], ITEM_IDS[name], self.player)
@@ -148,6 +150,10 @@ class BotWWorld(World):
                 rule = loc.access_rule
                 loc.access_rule = lambda s, r=rule, n=need, a=alt: (s.has_all(n, p) and (not a or s.has_any(a, p))
                                                                     and r(s))
+            if (not l.get("plateau") and o.rune_logic == o.rune_logic.option_strict
+                    and l["category"] in ("Chest", "Korok")):  # (strict: all four runes, whatever the data says)
+                rule = loc.access_rule
+                loc.access_rule = lambda s, r=rule: s.has_all(ALL_RUNES, p) and r(s)
             if not l.get("plateau"):  # (off the Great Plateau: the paraglider first; tools/extract.py)
                 rule = loc.access_rule
                 loc.access_rule = lambda s, r=rule: s.has("Paraglider", p) and r(s)
@@ -226,6 +232,7 @@ class BotWWorld(World):
         return self.random.choices(list(FILLER), weights=list(FILLER.values()))[0]
 
     def fill_slot_data(self):
+        active = {l["name"] for l in self.active_locations()}
         # actions: what the game does for each of its items (Savage Wind's native client reads them from here)
         return {"required_champion_powers": self.options.required_champion_powers.value,
                 "goal": self.options.goal.value, "goal_shrines": self.options.goal_shrines.value,
@@ -247,4 +254,10 @@ class BotWWorld(World):
                 # (small keys not randomized: the client gives the key once its chest is open, until the door used it)
                 "key_chests": [] if self.options.randomize_small_keys else
                 [[l["flag"], l["small_key"]["key"], l["small_key"]["door"]] for l in LOCATIONS if "small_key" in l],
+                # (checks that aren't in this seed: a chest gives what it held - the client, when it's opened - and
+                # a shop slot sells its own good - the client turns its flag on)
+                "vanilla": {str(LOC_IDS[l["name"]]): l["vanilla"] for l in LOCATIONS
+                            if "vanilla" in l and l["name"] not in active},
+                "shops_off": [l["flag"] for l in LOCATIONS if l["category"] == "Shop" and l["name"] not in active],
+                "rune_logic": self.options.rune_logic.value,
                 "traps": {n: next(a for a in ITEMS[n][1] if a.startswith("!trap")).split()[1] for n in TRAPS}}

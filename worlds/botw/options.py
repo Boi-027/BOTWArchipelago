@@ -1,6 +1,6 @@
 from dataclasses import dataclass
 
-from Options import Choice, DefaultOnToggle, PerGameCommonOptions, Range, Toggle
+from Options import Choice, DefaultOnToggle, OptionSet, PerGameCommonOptions, Range, Toggle
 
 
 class Goal(Choice):
@@ -130,6 +130,26 @@ class ShopSanity(Toggle):
     display_name = "Shop Sanity"
 
 
+class ShopTypes(OptionSet):
+    """With Shop Sanity on, which shops' slots are checks: "Town Shops" (the stores of the villages, Gerudo Town, Kara
+    Kara Bazaar, Tarrey Town, Korok Forest), "Beedle" (at every stable), "Traveling Merchants" (the merchants on the
+    roads and at ruins and bridges: they come and go, so their slots can be hard to find), "Kilton and Tech Labs"
+    (Kilton, Purah, Robbie and the Ancient Oven). A slot that isn't a check sells its own good from the start."""
+    display_name = "Shop Types"
+    valid_keys = {"Town Shops", "Beedle", "Traveling Merchants", "Kilton and Tech Labs"}
+    default = frozenset({"Town Shops", "Beedle", "Kilton and Tech Labs"})
+
+
+class RuneLogic(Choice):
+    """How logic decides what overworld chests and Korok Seeds off the Great Plateau need. Strict: all four runes
+    (Remote Bombs, Magnesis, Stasis, Cryonis), as many need one the data doesn't know about. Precise: each one's own
+    needs from map data (more of them early, but some may need a rune logic doesn't expect)."""
+    display_name = "Rune Logic"
+    option_strict = 0
+    option_precise = 1
+    default = 0
+
+
 class MasterMode(Toggle):
     """You play Master Mode: its 117 chests that only exist there (on the overworld) are checks too."""
     display_name = "Master Mode"
@@ -184,6 +204,8 @@ class BotWOptions(PerGameCommonOptions):
     dlc: DLC
     master_mode: MasterMode
     shop_sanity: ShopSanity
+    shop_types: ShopTypes
+    rune_logic: RuneLogic
     region_lock: RegionLock
     randomize_small_keys: RandomizeSmallKeys
     randomize_runes_paraglider: RandomizeRunesParaglider

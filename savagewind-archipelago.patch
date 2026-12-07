@@ -1384,10 +1384,10 @@ index 693e4fd..8a875fe 100644
      bool health_regen;       // Link's hearts slowly refill over time after taking damage (rupees.c rt_hearts_tick)
 diff --git a/runtime/ui/ap_client.mm b/runtime/ui/ap_client.mm
 new file mode 100644
-index 0000000..a495727
+index 0000000..a4e0b6b
 --- /dev/null
 +++ b/runtime/ui/ap_client.mm
-@@ -0,0 +1,1524 @@
+@@ -0,0 +1,1586 @@
 +// Archipelago, natively: the multiworld client inside Savage Wind. Options > Archipelago (game_options.mm) holds the
 +// server, slot, password and links (settings.h ap_*); Connect starts this. One thread reads the websocket (WinHTTP:
 +// TLS for wss:// with nothing to ship), one does the game side twice a second while Link is in the world:
@@ -1578,7 +1578,29 @@ index 0000000..a495727
 +    CreateDirectoryA(dir.c_str(), nullptr);
 +    if (FILE *f = fopen(state_path().c_str(), "w")) fprintf(f, "%d %d %d\n", g_given, g_step, g_save_count), fclose(f);
 +}
++// chests that aren't checks in this seed, whose contents were given (slot data "vanilla"): <state>.vanilla, one id a
++// line. None yet (a new seed, or a save from before this): the chests open now count as given
++std::set<int64_t> g_vanilla_given;
++bool g_vanilla_baseline;
++void save_vanilla() {
++    if (FILE *f = fopen((state_path() + ".vanilla").c_str(), "w")) {
++        for (int64_t id : g_vanilla_given) fprintf(f, "%lld\n", (long long)id);
++        fclose(f);
++    }
++}
++void load_vanilla() {
++    g_vanilla_given.clear();
++    long long id;
++    FILE *f = fopen((state_path() + ".vanilla").c_str(), "r");
++    g_vanilla_baseline = !f;
++    if (f) {
++        while (fscanf(f, "%lld", &id) == 1) g_vanilla_given.insert(id);
++        fclose(f);
++    }
++}
++
 +void load_state() {
++    load_vanilla();
 +    g_given = g_step = 0, g_save_count = false;
 +    if (FILE *f = fopen(state_path().c_str(), "r")) {
 +        int counted = 0;
@@ -2099,6 +2121,38 @@ index 0000000..a495727
 +        for (int64_t id : found) g_missing.erase(id), g_checked.insert(id);
 +        set_status_connected();
 +    }
++    // checks that aren't in this seed: a chest opened gives what it held (its Archipelago Item gives nothing), a shop
++    // slot sells its own good (its flag on: tools/shop_items.py)
++    bool vanilla_changed = false;
++    json vanilla = g_slot_data.value("vanilla", json::object());  // (held: items() of a temporary dangles)
++    for (auto &kv : vanilla.items()) {
++        int64_t id = std::stoll(kv.key());
++        int32_t v = 0;
++        if (g_vanilla_given.count(id) || !gdt_get((uint32_t)(id - LOC_BASE), &v) || !v) continue;
++        if (!g_vanilla_baseline) {
++            bool queued = true;
++            for (auto &a : kv.value()) {
++                char w0[64] = "", w1[96] = "", w2[32] = "";
++                sscanf(a.get<std::string>().c_str(), "%63s %95s %31s", w0, w1, w2);
++                if (!strcmp(w0, "!add")) {
++                    gdt_change(crc(w1), atof(w2), false);
++                    if (!strcmp(w1, "CurrentRupee") && g_rupees_seen >= 0) g_rupees_seen += atoi(w2);
++                    keep(w1, false), g_env_sync = true;
++                } else if (items_give_actor(w0, atoi(w1)) == 0) {
++                    queued = false;  // (the queue is full: again next tick)
++                }
++            }
++            if (!queued) continue;
++        }
++        g_vanilla_given.insert(id), vanilla_changed = true;
++    }
++    if (g_vanilla_baseline) g_vanilla_baseline = false, vanilla_changed = true;
++    if (vanilla_changed) save_vanilla();
++    for (auto &f : g_slot_data.value("shops_off", json::array())) {
++        int32_t v = 1;
++        uint32_t h = crc(f.get<std::string>());
++        if (gdt_get(h, &v) && !v) gdt_change(h, 1, true);
++    }
 +    // small keys not randomized: [chest flag, key flag, door flag] - its chest holds an Archipelago Item, so the key
 +    // comes from here once the chest is open, while the shrine's locked door hasn't used it
 +    for (const json &k : g_slot_data.value("key_chests", json::array())) {
@@ -2162,6 +2216,9 @@ index 0000000..a495727
 +            char w0[64] = "", w1[96] = "", w2[32] = "";
 +            sscanf(s.c_str(), "%63s %95s %31s", w0, w1, w2);
 +            if ((!strcmp(w0, "!demo") || !strcmp(w0, "!msg")) && quiet && (w0[1] == 'm' || gives_after(g_step))) continue;
++            // (the Master Sword's scene put it in the pouch only with a weapon slot free, else nowhere: given directly
++            // instead - givekey Weapon_Sword_070 waits for room, runtime/items.c)
++            if (!strcmp(w0, "!demo") && !strcmp(w1, "7") && gives_after(g_step)) continue;
 +            if (!strcmp(w0, "!demo") || !strcmp(w0, "!msg")) {
 +                if (g_env_sync && !g_demo_raised) return;  // (a sync waits: it goes first, at the next tick)
 +                gdt_change(crc("AP_Want_Given"), g_given + 1, true);  // (the scene's event saves the count with it)
@@ -2433,6 +2490,7 @@ index 0000000..a495727
 +struct Logic {
 +    std::map<int64_t, int> n;
 +    bool lock, keys;  // (keys: randomize_small_keys - else the keys' bits ask for nothing)
++    bool strict;  // (rune_logic strict: overworld chests and Korok Seeds off the plateau need all four runes)
 +    int hearts;
 +    bool open[15];
 +    int freed;  // (the Divine Beasts freed, as bits: their "Cleared" checks done or in logic)
@@ -2446,6 +2504,9 @@ index 0000000..a495727
 +            (p.need & NEED_MARACAS && !has(LG_MARACAS)) || (p.freed & ~freed) ||
 +            (p.need & NEED_CAMERA && !has(LG_PARAGLIDER)) || (p.need & NEED_SENSOR2 && count(LG_SENSOR) < 2))
 +            return false;
++        if (strict && (p.kind == 1 || p.kind == 2) && p.need & NEED_GLIDER)
++            for (int i = 0; i < 4; i++)  // (LG_ITEMS: the four runes first)
++                if (!has(LG_ITEMS[i])) return false;
 +        for (int k = 0; keys && k < N_KEYS; k++)
 +            if (p.items >> (LG_KEYS_BIT + k) & 1 && !has(LG_KEYS[k])) return false;
 +        bool one = !p.any;
@@ -2468,6 +2529,7 @@ index 0000000..a495727
 +    g.lock = g_slot_data.value("region_lock", false);
 +    g.keys = g_slot_data.value("options", json::object()).value("randomize_small_keys", 0) != 0;
 +    g.hearts = g_slot_data.value("master_sword_hearts", 10);
++    g.strict = g_slot_data.value("rune_logic", 1) == 0;
 +    // the regions Link can reach: from the Great Plateau, a neighbour with its map (off the plateau, the paraglider)
 +    int todo[15], nt = 0;
 +    g.open[LG_PLATEAU] = true, todo[nt++] = LG_PLATEAU;

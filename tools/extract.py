@@ -58,6 +58,35 @@ seen = set()
 height = {}  # flag -> y, where a location has one (the plateau test)
 
 
+_drop_cache = {}
+
+
+def vanilla(params):
+    """what a chest held, as worlds/botw/items.py's give actions (the client gives it when that kind of check is off):
+    rupees into the wallet, an arrow bundle as its arrows, else the actor; None: nothing to give back (its small key,
+    the Hestu's maracas and Travel Medallion chests: items of their own)"""
+    a = (params or {}).get("DropActor")
+    if not a or a in ("KeySmall", "Obj_Maracas", "Obj_WarpDLC"):
+        return None
+    if a not in _drop_cache:
+        import oead
+        p = os.path.join(ROMFS, "Actor", "Pack", f"{a}.sbactorpack")
+        out = [f"{a} 1"]
+        if os.path.exists(p):
+            for f in oead.Sarc(oead.yaz0.decompress(rd(p))).get_files():
+                if f.name.endswith(".bgparamlist"):
+                    t = oead.aamp.ParameterIO.to_text(oead.aamp.ParameterIO.from_binary(bytes(f.data)))
+                    rupees = re.search(r"RupeeValue: (\d+)", t)
+                    arrows = re.search(r"ArrowNum: (\d+)", t)
+                    group = re.search(r"SameGroupActorName: !str64 (\w+)", t)
+                    if rupees:
+                        out = [f"!add CurrentRupee {rupees.group(1)}"]
+                    elif arrows and group:
+                        out = [f"{group.group(1)} {arrows.group(1)}"]
+        _drop_cache[a] = out
+    return _drop_cache[a]
+
+
 def add(name, cat, flag, x=None, z=None, dlc=False, **extra):
     if flag not in FLAGS or flag in seen:
         return
@@ -123,6 +152,8 @@ for tile in sorted(os.listdir(os.path.join(ROMFS, "Map", "MainField"))):
                 height[f"MainField_{u}_{o['HashId']}"] = y
                 # (only in Master Mode; only during the One-Hit Obliterator's trial, a Champions' Ballad quest)
                 extra = {"master_mode": True} if p.get("IsHardModeActor") else {"dlc": True} if p.get("IsIchigekiActor") else {}
+                if vanilla(p):
+                    extra["vanilla"] = vanilla(p)
                 chests.append((f"Chest - {near(x, z)}", "Chest", f"MainField_{u}_{o['HashId']}", x, z, extra))
 numbered(chests)
 
@@ -143,6 +174,8 @@ for d, nm in shrine_name.items():
                 if o["UnitConfigName"].startswith("TBox_"):
                     x, _, z = o["Translate"]
                     hard = {"master_mode": True} if (o.get("!Parameters") or {}).get("IsHardModeActor") else {}
+                    if vanilla(o.get("!Parameters")):
+                        hard["vanilla"] = vanilla(o.get("!Parameters"))
                     if (o.get("!Parameters") or {}).get("DropActor") == "KeySmall":  # (the key to its one locked door)
                         door = next(q for q in nin.byml(v)["Objs"] if q["UnitConfigName"] == "ShutterKey")
                         hard["small_key"] = {"key": f"{d}_SmallKey00", "door": f"CDungeon_ShutterKey_{door['HashId']}"}
@@ -186,6 +219,8 @@ for key, nm in BEASTS.items():
                 if o["UnitConfigName"].startswith("TBox_"):
                     x, _, z = o["Translate"]
                     hard = {"master_mode": True} if (o.get("!Parameters") or {}).get("IsHardModeActor") else {}
+                    if vanilla(o.get("!Parameters")):
+                        hard["vanilla"] = vanilla(o.get("!Parameters"))
                     items.append((f"{nm} Chest", "Divine Beast Chest", f"MainFieldDungeon_{o['UnitConfigName']}_{o['HashId']}", x, z, hard))
     numbered(items)
 
@@ -351,6 +386,10 @@ def item_alias(a):
     return None
 
 
+# (shop sanity's kinds, worlds/botw/options.py ShopTypes: a settlement's shops; the rest are merchants on the roads and
+# at ruins and bridges, who come and go)
+TOWNS = {"Kakariko Village", "Hateno Village", "Goron City", "Gerudo Town", "Kara Kara Bazaar", "Rito Village",
+         "Zora's Domain", "Lurelin Village", "Tarrey Town", "Korok Forest"}
 for s in shop_slots(EX):
     base = re.sub(r"_(\d|DLC2nd)$", "", s["npc"])  # (a second copy of a merchant, as Rhondson's in Tarrey Town)
     who = ("Beedle" if s["npc"].startswith("Npc_TripMaster") else "Ancient Oven" if s["npc"].startswith("TwnObj_AncientOven")
@@ -360,7 +399,10 @@ for s in shop_slots(EX):
     if what == s["item"] and ITEM_NAMES.get(item_alias(s["item"])):
         # (Isha's second set of the same jewels: kept apart from the first)
         what = ITEM_NAMES[item_alias(s["item"])] + (" #2" if s["item"].startswith("Obj_Head_") else "")
-    locs.append(dict(name=f"Shop - {who} ({where}) - {what}", category="Shop", flag=s["flag"],
+    kind = ("Beedle" if who == "Beedle" else
+            "Kilton and Tech Labs" if who in ("Kilton", "Ancient Oven", "Purah", "Robbie") else
+            "Town Shops" if where in TOWNS else "Traveling Merchants")
+    locs.append(dict(name=f"Shop - {who} ({where}) - {what}", category="Shop", flag=s["flag"], shop_type=kind,
                      hash=zlib.crc32(s["flag"].encode()), dlc=False, plateau=False,
                      pos=[round(s["pos"][0]), round(s["pos"][1])] if s["pos"] else None))
 

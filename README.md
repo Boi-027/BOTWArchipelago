@@ -232,7 +232,9 @@ The full guide is in [`worlds/botw/docs/setup_en.md`](worlds/botw/docs/setup_en.
 | `hestu` | on | Hestu's 35 pouch upgrades and his gift are checks (slots become items) |
 | `dlc` | off | Champions' Ballad checks, the champions' **+** and 4 Master Swords (needs DLC 2) |
 | `master_mode` | off | The 117 chests that only exist in Master Mode are checks |
-| `shop_sanity` | off | Every shop slot in Hyrule is a check (about 500) |
+| `shop_sanity` | off | Shop slots are checks: the kinds in `shop_types` |
+| `shop_types` | Town Shops, Beedle, Kilton and Tech Labs | Which shops count with `shop_sanity`: `Town Shops`, `Beedle`, `Traveling Merchants`, `Kilton and Tech Labs` |
+| `rune_logic` | strict | `strict`: overworld chests and Korok Seeds off the Great Plateau need all four runes; `precise`: each one's own needs from map data |
 | `compendium` | off | Each Hyrule Compendium photo is a check (388, 4 more with DLC); needs the Camera in logic |
 | `boss_sanity` | off | Each overworld Hinox, Stalnox, Talus and Molduga defeated is a check (84, 2 more with DLC) |
 | `location_sanity` | off | Discovering each named place on the map is a check (303, 16 more with DLC) |
@@ -240,6 +242,8 @@ The full guide is in [`worlds/botw/docs/setup_en.md`](worlds/botw/docs/setup_en.
 | `randomize_small_keys` | off | The small keys of the 13 shrines with a locked door are items; off: their chest gives the key |
 | `randomize_runes_paraglider` | on | The runes and the Paraglider are items; off: each plateau shrine gives its rune and the old man the Paraglider |
 | `trap_percentage` | 5 | Share of filler that is a trap |
+
+Checks you turn off still work as in the base game: a chest gives what it held and a shop sells its own goods.
 
 With the defaults a seed has **2,648** checks; with everything on, **4,136**.
 

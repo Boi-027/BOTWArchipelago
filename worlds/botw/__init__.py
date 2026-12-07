@@ -24,7 +24,8 @@ LOGIC = json.loads(pkgutil.get_data(__name__, "data/logic.json").decode("utf8"))
 CATEGORY_OPTION = {"Korok": "koroks", "Chest": "chests", "Shrine Chest": "shrine_chests",
                    "Divine Beast Chest": "divine_beast_chests", "Tower": "towers", "Memory": "memories",
                    "Main Quest": "quests", "Shrine Quest": "quests", "Side Quest": "quests", "Minigame": "minigames",
-                   "Hestu": "hestu", "Shop": "shop_sanity"}
+                   "Hestu": "hestu", "Shop": "shop_sanity", "Compendium": "compendium", "Boss": "boss_sanity",
+                   "Location": "location_sanity"}
 HESTU_SEEDS = 441  # (every trade: tools/extract.py has each one's)
 # the runes in logic: the Great Plateau's four shrines each need their own (their terminal gives nothing now); the
 # rest of Hyrule all four (puzzles, chests underwater or under rocks, Korok Seeds...). Free: the terminals, the tower
@@ -164,13 +165,21 @@ class BotWWorld(World):
         cam.access_rule = lambda s: s.has("Paraglider", p)
         cam.place_locked_item(BotWItem(CAMERA, IC.progression, None, p))
         home(lm).locations.append(cam)
-        goal = BotWLocation(p, "Defeat Calamity Ganon", None, goal_area)
+        ganon = o.goal == o.goal.option_calamity_ganon  # (else freeing the four beasts wins: from anywhere)
+        if not ganon:
+            goal_area = menu
+        goal = BotWLocation(p, "Defeat Calamity Ganon" if ganon else "Free the Four Divine Beasts", None, goal_area)
         need, sword = o.required_champion_powers.value, bool(o.goal_needs_master_sword)
-        beasts = bool(o.goal_needs_divine_beasts)  # (the "Freed" events: the beasts' Cleared checks, as hard to reach)
+        # (the "Freed" events: the beasts' Cleared checks, as hard to reach)
+        beasts = bool(o.goal_needs_divine_beasts) or not ganon
+        shrines = [self.get_location(l["name"]) for l in self.active_locations()
+                   if l["category"] == "Shrine" and not l["dlc"]]
+        n_shrines = o.goal_shrines.value
         goal.access_rule = lambda s: (s.has("Paraglider", p) and s.has_all(RUNES, p)
                                       and sum(s.has(c, p) for c in CHAMPION_POWERS) >= need
                                       and (not sword or s.has("Progressive Master Sword", p))
-                                      and (not beasts or s.has_all(ALL_FREED, p)))
+                                      and (not beasts or s.has_all(ALL_FREED, p))
+                                      and (not n_shrines or sum(x.can_reach(s) for x in shrines) >= n_shrines))
         goal.place_locked_item(BotWItem("Victory", IC.progression, None, p))
         goal_area.locations.append(goal)
         self.multiworld.completion_condition[p] = lambda s: s.has("Victory", p)
@@ -219,6 +228,7 @@ class BotWWorld(World):
     def fill_slot_data(self):
         # actions: what the game does for each of its items (Savage Wind's native client reads them from here)
         return {"required_champion_powers": self.options.required_champion_powers.value,
+                "goal": self.options.goal.value, "goal_shrines": self.options.goal_shrines.value,
                 "goal_needs_master_sword": bool(self.options.goal_needs_master_sword),
                 "goal_needs_divine_beasts": bool(self.options.goal_needs_divine_beasts),
                 "goal_flag": GOAL_FLAG,
@@ -229,7 +239,8 @@ class BotWWorld(World):
                 # (the options, for trackers: tools/poptracker.py)
                 "options": {k: getattr(self.options, k).value for k in (
                     "koroks", "chests", "shrine_chests", "divine_beast_chests", "towers", "memories", "quests",
-                    "minigames", "hestu", "dlc", "master_mode", "shop_sanity", "region_lock", "randomize_small_keys", "randomize_runes_paraglider")},
+                    "minigames", "hestu", "dlc", "master_mode", "shop_sanity", "region_lock", "randomize_small_keys", "randomize_runes_paraglider",
+                    "compendium", "boss_sanity", "location_sanity", "goal", "goal_shrines")},
                 # checks that are a count the game keeps reaching a number, not a flag going on: id -> [name, number]
                 "counters": {str(LOC_IDS[l["name"]]): [l["flag"], l["min"]] for l in LOCATIONS if "min" in l},
                 "master_sword": ITEM_IDS["Progressive Master Sword"],

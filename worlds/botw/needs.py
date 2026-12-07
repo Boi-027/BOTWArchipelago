@@ -39,8 +39,19 @@ NEEDS = {
 CAMERA = "Camera"  # (an event at Locked Mementos: Purah gives it back there, whatever that check holds)
 
 
+# Compendium photos found only inside a Divine Beast (its blight, Vah Rudania's Sentry): that beast, as its "Freed"
+COMPENDIUM_IN_BEAST = {"Enemy_SiteBoss_Spear": "Vah Ruta", "Enemy_SiteBoss_Bow": "Vah Medoh",
+                       "Enemy_SiteBoss_Lsword": "Vah Rudania", "Enemy_SiteBoss_Sword": "Vah Naboris",
+                       "RemainsFire_Drone_A_01": "Vah Rudania"}
+
+
 def needs(l):
     if l["category"] == "Memory":  # (each memory is one of the Camera's photos)
         return [CAMERA]
+    if l["category"] == "Compendium":
+        beast = COMPENDIUM_IN_BEAST.get(l.get("actor"))
+        return [CAMERA] + ([f"{beast} Freed"] if beast else [])
+    if "needs" in l:  # (bosses and places: the climate, tools/extract.py)
+        return l["needs"]
     name = l["name"].split(" Chest")[0] if l["category"] == "Shrine Chest" else l["name"]
     return next((v for k, v in NEEDS.items() if name == k or name.startswith(k + " ")), [])

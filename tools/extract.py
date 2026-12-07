@@ -243,6 +243,58 @@ for kind, costs in HESTU.items():
             korok_seeds=sum(costs[:n + 1]) + others)
 add("Hestu's Gift", "Hestu", "Npc_OldKorok_FullComp", korok_seeds=sum(sum(c) for c in HESTU.values()))
 
+# --- Hyrule Compendium: each entry's photo (IsRegisteredPictureBook_<actor> goes on when it's registered). Not: Calamity
+# Ganon and Dark Beast Ganon (the goal's fight) ---
+ACTOR_NAMES = {}
+for k, v in msg.items():
+    if k.startswith("ActorType/") and k.endswith(".msbt"):
+        for lab, txt in nin.msbt(v).items():
+            if lab.endswith("_Name"):
+                ACTOR_NAMES.setdefault(lab[:-5], txt)
+NO_PHOTO = {"Enemy_Ganon", "Enemy_GanonBeast"}
+# (the Champions' Ballad's: Molduking and the Igneo Talus Titan come with its EX quests; golden monsters only in Master
+# Mode)
+DLC_ACTORS = {"Enemy_Golem_Fire_R", "Enemy_SandwormR", "Priest_Boss_Normal", "Weapon_Sword_502"}
+for f in sorted(FLAGS):
+    a = f[24:]
+    if f.startswith("IsRegisteredPictureBook_") and a not in NO_PHOTO and ACTOR_NAMES.get(a):
+        add(f"Compendium - {ACTOR_NAMES[a]}", "Compendium", f, dlc=a in DLC_ACTORS, actor=a,
+            **({"master_mode": True} if a.endswith("_Gold") else {}))
+
+# --- boss sanity: every Hinox, Stalnox, Talus and Molduga of the overworld, each its own (MainField_IsDefeat_<unit>_
+# <HashId> goes on when it falls) ---
+from shops import field_units  # noqa: E402
+BOSS_KIND = {"Giant": "Hinox", "Golem": "Talus", "Sandworm": "Molduga"}
+bosses = []
+for _, _, _, raw in field_units(EX):
+    for o in nin.byml(raw).get("Objs", []):
+        flag = f"MainField_IsDefeat_{o['UnitConfigName']}_{o['HashId']}"
+        kind = next((v for k, v in BOSS_KIND.items() if o["UnitConfigName"].startswith(f"Enemy_{k}")), None)
+        if kind and flag in FLAGS:
+            x, y, z = o["Translate"]
+            height[flag] = y
+            nm = ACTOR_NAMES.get(re.sub(r"_AllDay$|_R$", "", o["UnitConfigName"]), kind)
+            bosses.append((f"Boss - {nm} - {near(x, z)}", "Boss", flag, x, z,
+                           {"dlc": o["UnitConfigName"] in DLC_ACTORS}))
+numbered(bosses)
+
+# --- location sanity: every named place found (Location_<marker> counts the visits: on at the first). Its map marker
+# is where it is ---
+places_found = []
+for m in field["LocationMarker"] + field["LocationPointer"]:
+    sf, mid = m.get("SaveFlag", ""), m.get("MessageID", "")
+    nm = LOC_NAMES.get(mid) or DUNGEON_NAMES.get(mid)
+    if sf.startswith("Location_") and nm:
+        dlc = bool(re.fullmatch(r"Dungeon1[2-3]\d", mid))  # (the Champions' Ballad's shrines)
+        places_found.append((f"Discover {nm}", "Location", sf, m["Translate"]["X"], m["Translate"]["Z"], {"dlc": dlc}))
+numbered(places_found)  # (the four Great Fairy Fountains: #1-#4, west to east)
+# (a boss or place in Death Mountain's burning areas: the Flamebreaker Set; worlds/botw/needs.py reads "needs")
+from climate import Climate  # noqa: E402
+climate = Climate(ROMFS)
+for l in locs:
+    if l["category"] in ("Boss", "Location") and l["pos"] and climate.burning(*l["pos"]):
+        l["needs"] = ["Flamebreaker Set"]
+
 # --- the Great Plateau: Link can't leave it without the paraglider. Its edge: the areas at the foot of its cliffs that
 # send him back, which the game deletes once he has it (LinkTags with SaveFlag IsGet_PlayerStole2, Delete links); their
 # centres, in order around the ring, outline it. A location inside is "plateau"; a shrine chest goes with its shrine ---

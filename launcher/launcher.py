@@ -19,7 +19,7 @@ import time
 import traceback
 import urllib.request
 
-VERSION = "0.7.0"
+VERSION = "0.8.0"
 REPO = "https://github.com/Boi-027/BOTWArchipelago"
 RELEASES_API = "https://api.github.com/repos/Boi-027/BOTWArchipelago/releases?per_page=30"
 

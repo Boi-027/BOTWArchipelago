@@ -215,6 +215,8 @@ The full guide is in [`worlds/botw/docs/setup_en.md`](worlds/botw/docs/setup_en.
 
 | Option | Default | What it does |
 |---|:---:|---|
+| `goal` | calamity_ganon | `calamity_ganon`: defeat Calamity Ganon; `divine_beasts`: freeing all four Divine Beasts wins |
+| `goal_shrines` | 0 | The goal also needs this many of the 120 shrines cleared |
 | `required_champion_powers` | 4 | Champion abilities needed for defeating Calamity Ganon to count as your goal |
 | `goal_needs_master_sword` | off | The goal also needs the Master Sword |
 | `goal_needs_divine_beasts` | off | The goal also needs all four Divine Beasts freed; the sanctum stays sealed until it's met |
@@ -231,12 +233,15 @@ The full guide is in [`worlds/botw/docs/setup_en.md`](worlds/botw/docs/setup_en.
 | `dlc` | off | Champions' Ballad checks, the champions' **+** and 4 Master Swords (needs DLC 2) |
 | `master_mode` | off | The 117 chests that only exist in Master Mode are checks |
 | `shop_sanity` | off | Every shop slot in Hyrule is a check (about 500) |
+| `compendium` | off | Each Hyrule Compendium photo is a check (388, 4 more with DLC); needs the Camera in logic |
+| `boss_sanity` | off | Each overworld Hinox, Stalnox, Talus and Molduga defeated is a check (84, 2 more with DLC) |
+| `location_sanity` | off | Discovering each named place on the map is a check (303, 16 more with DLC) |
 | `region_lock` | off | Hyrule opens region by region with 14 Map items |
 | `randomize_small_keys` | off | The small keys of the 13 shrines with a locked door are items; off: their chest gives the key |
 | `randomize_runes_paraglider` | on | The runes and the Paraglider are items; off: each plateau shrine gives its rune and the old man the Paraglider |
 | `trap_percentage` | 5 | Share of filler that is a trap |
 
-With the defaults a seed has **2,648** checks; with everything on, **3,339**.
+With the defaults a seed has **2,648** checks; with everything on, **4,136**.
 
 ```yaml
 name: Link

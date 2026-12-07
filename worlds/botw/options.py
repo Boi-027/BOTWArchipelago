@@ -1,6 +1,23 @@
 from dataclasses import dataclass
 
-from Options import DefaultOnToggle, PerGameCommonOptions, Range, Toggle
+from Options import Choice, DefaultOnToggle, PerGameCommonOptions, Range, Toggle
+
+
+class Goal(Choice):
+    """What wins: defeating Calamity Ganon, or freeing all four Divine Beasts (Ganon's fight then wins nothing more).
+    The requirements below count for either."""
+    display_name = "Goal"
+    option_calamity_ganon = 0
+    option_divine_beasts = 1
+    default = 0
+
+
+class GoalShrines(Range):
+    """The goal also needs this many of the 120 shrines cleared."""
+    display_name = "Goal Shrines"
+    range_start = 0
+    range_end = 120
+    default = 0
 
 
 class RequiredChampionPowers(Range):
@@ -63,6 +80,24 @@ class Memories(DefaultOnToggle):
 class Quests(DefaultOnToggle):
     """Main quests, shrine quests and side quests are checks."""
     display_name = "Quests"
+
+
+class Compendium(Toggle):
+    """Each Hyrule Compendium entry photographed is a check (388; 4 more with the Champions' Ballad). In logic they
+    need the Camera, from Purah at Locked Mementos."""
+    display_name = "Hyrule Compendium"
+
+
+class BossSanity(Toggle):
+    """Defeating each Hinox, Stalnox, Talus and Molduga of the overworld is a check (84; the Champions' Ballad's
+    Molduking and Igneo Talus Titan too)."""
+    display_name = "Boss Sanity"
+
+
+class LocationSanity(Toggle):
+    """Discovering each named place on the map (its name appearing on screen the first time) is a check (303; 16 more
+    with the Champions' Ballad)."""
+    display_name = "Location Sanity"
 
 
 class Minigames(Toggle):
@@ -128,6 +163,8 @@ class TrapPercentage(Range):
 
 @dataclass
 class BotWOptions(PerGameCommonOptions):
+    goal: Goal
+    goal_shrines: GoalShrines
     required_champion_powers: RequiredChampionPowers
     goal_needs_master_sword: GoalNeedsMasterSword
     goal_needs_divine_beasts: GoalNeedsDivineBeasts
@@ -140,6 +177,9 @@ class BotWOptions(PerGameCommonOptions):
     memories: Memories
     quests: Quests
     minigames: Minigames
+    compendium: Compendium
+    boss_sanity: BossSanity
+    location_sanity: LocationSanity
     hestu: Hestu
     dlc: DLC
     master_mode: MasterMode

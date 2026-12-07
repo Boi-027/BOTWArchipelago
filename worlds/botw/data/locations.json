@@ -30946,6 +30946,23 @@
 "region": 9
 },
 {
+"name": "Tah Muhl Shrine Chest #2",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Wood_3853713592",
+"hash": 3919438304,
+"dlc": false,
+"pos": [
+-20,
+-10
+],
+"small_key": {
+"key": "Dungeon000_SmallKey00",
+"door": "CDungeon_ShutterKey_1336221908"
+},
+"plateau": false,
+"region": 9
+},
+{
 "name": "Tah Muhl Shrine Chest #3",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Wood_1061208573",
@@ -30970,23 +30987,6 @@
 ],
 "plateau": false,
 "region": 9
-},
-{
-"name": "Tah Muhl Shrine Chest #2",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Wood_3853713592",
-"hash": 3919438304,
-"dlc": false,
-"pos": [
--20,
--10
-],
-"plateau": false,
-"region": 9,
-"small_key": {
-"key": "Dungeon000_SmallKey00",
-"door": "CDungeon_ShutterKey_1336221908"
-}
 },
 {
 "name": "Jee Noh Shrine Chest",
@@ -31193,12 +31193,12 @@
 2,
 59
 ],
-"plateau": false,
-"region": 3,
 "small_key": {
 "key": "Dungeon010_SmallKey00",
 "door": "CDungeon_ShutterKey_48098650"
-}
+},
+"plateau": false,
+"region": 3
 },
 {
 "name": "Monya Toma Shrine Chest",
@@ -31214,6 +31214,23 @@
 "region": 4
 },
 {
+"name": "Voo Lota Shrine Chest #1",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Stone_2875625519",
+"hash": 170265204,
+"dlc": false,
+"pos": [
+48,
+-64
+],
+"small_key": {
+"key": "Dungeon012_SmallKey00",
+"door": "CDungeon_ShutterKey_1627093465"
+},
+"plateau": false,
+"region": 1
+},
+{
 "name": "Voo Lota Shrine Chest #2",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Stone_2260374746",
@@ -31225,23 +31242,6 @@
 ],
 "plateau": false,
 "region": 1
-},
-{
-"name": "Voo Lota Shrine Chest #1",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Stone_2875625519",
-"hash": 170265204,
-"dlc": false,
-"pos": [
-48,
--64
-],
-"plateau": false,
-"region": 1,
-"small_key": {
-"key": "Dungeon012_SmallKey00",
-"door": "CDungeon_ShutterKey_1627093465"
-}
 },
 {
 "name": "Katosa Aug Shrine Chest",
@@ -31305,12 +31305,12 @@
 23,
 -47
 ],
-"plateau": false,
-"region": 7,
 "small_key": {
 "key": "Dungeon015_SmallKey00",
 "door": "CDungeon_ShutterKey_3727694420"
-}
+},
+"plateau": false,
+"region": 7
 },
 {
 "name": "Rucco Maag Shrine Chest #1",
@@ -31374,12 +31374,12 @@
 11,
 11
 ],
-"plateau": false,
-"region": 0,
 "small_key": {
 "key": "Dungeon018_SmallKey00",
 "door": "CDungeon_ShutterKey_1366654233"
-}
+},
+"plateau": false,
+"region": 0
 },
 {
 "name": "Dow Na'eh Shrine Chest #1",
@@ -31538,6 +31538,23 @@
 "region": 9
 },
 {
+"name": "Shae Mo'sah Shrine Chest #1",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Stone_1306359972",
+"hash": 952125791,
+"dlc": false,
+"pos": [
+-23,
+13
+],
+"small_key": {
+"key": "Dungeon026_SmallKey00",
+"door": "CDungeon_ShutterKey_3210151054"
+},
+"plateau": false,
+"region": 9
+},
+{
 "name": "Shae Mo'sah Shrine Chest #2",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Stone_1749408352",
@@ -31577,21 +31594,21 @@
 "region": 9
 },
 {
-"name": "Shae Mo'sah Shrine Chest #1",
+"name": "Rota Ooh Shrine Chest #1",
 "category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Stone_1306359972",
-"hash": 952125791,
+"flag": "CDungeon_TBox_Dungeon_Stone_3566506040",
+"hash": 90741812,
 "dlc": false,
 "pos": [
--23,
-13
+-10,
+-13
 ],
-"plateau": false,
-"region": 9,
 "small_key": {
-"key": "Dungeon026_SmallKey00",
-"door": "CDungeon_ShutterKey_3210151054"
-}
+"key": "Dungeon027_SmallKey00",
+"door": "CDungeon_ShutterKey_2648027468"
+},
+"plateau": false,
+"region": 5
 },
 {
 "name": "Rota Ooh Shrine Chest #2",
@@ -31605,23 +31622,6 @@
 ],
 "plateau": false,
 "region": 5
-},
-{
-"name": "Rota Ooh Shrine Chest #1",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Stone_3566506040",
-"hash": 90741812,
-"dlc": false,
-"pos": [
--10,
--13
-],
-"plateau": false,
-"region": 5,
-"small_key": {
-"key": "Dungeon027_SmallKey00",
-"door": "CDungeon_ShutterKey_2648027468"
-}
 },
 {
 "name": "Shora Hah Shrine Chest #1",
@@ -31845,6 +31845,23 @@
 "region": 11
 },
 {
+"name": "Kah Yah Shrine Chest #1",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Stone_1223731997",
+"hash": 2765726,
+"dlc": false,
+"pos": [
+-26,
+18
+],
+"small_key": {
+"key": "Dungeon034_SmallKey00",
+"door": "CDungeon_ShutterKey_4003336557"
+},
+"plateau": false,
+"region": 13
+},
+{
 "name": "Kah Yah Shrine Chest #2",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Stone_445242426",
@@ -31856,23 +31873,6 @@
 ],
 "plateau": false,
 "region": 13
-},
-{
-"name": "Kah Yah Shrine Chest #1",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Stone_1223731997",
-"hash": 2765726,
-"dlc": false,
-"pos": [
--26,
-18
-],
-"plateau": false,
-"region": 13,
-"small_key": {
-"key": "Dungeon034_SmallKey00",
-"door": "CDungeon_ShutterKey_4003336557"
-}
 },
 {
 "name": "Akh Va'quot Shrine Chest #1",
@@ -32447,6 +32447,23 @@
 "region": 14
 },
 {
+"name": "Kah Okeo Shrine Chest #1",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Stone_2150412173",
+"hash": 2426507731,
+"dlc": false,
+"pos": [
+-43,
+2
+],
+"small_key": {
+"key": "Dungeon059_SmallKey00",
+"door": "CDungeon_ShutterKey_476606135"
+},
+"plateau": false,
+"region": 1
+},
+{
 "name": "Kah Okeo Shrine Chest #2",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Stone_3055684308",
@@ -32512,23 +32529,6 @@
 "region": 1
 },
 {
-"name": "Kah Okeo Shrine Chest #1",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Stone_2150412173",
-"hash": 2426507731,
-"dlc": false,
-"pos": [
--43,
-2
-],
-"plateau": false,
-"region": 1,
-"small_key": {
-"key": "Dungeon059_SmallKey00",
-"door": "CDungeon_ShutterKey_476606135"
-}
-},
-{
 "name": "Daqo Chisay Shrine Chest",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Iron_32387787",
@@ -32542,6 +32542,23 @@
 "region": 3
 },
 {
+"name": "Shoda Sah Shrine Chest #1",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Wood_3647020470",
+"hash": 551935468,
+"dlc": false,
+"pos": [
+-27,
+-24
+],
+"small_key": {
+"key": "Dungeon061_SmallKey00",
+"door": "CDungeon_ShutterKey_968152827"
+},
+"plateau": false,
+"region": 13
+},
+{
 "name": "Shoda Sah Shrine Chest #2",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Wood_3299660229",
@@ -32553,23 +32570,6 @@
 ],
 "plateau": false,
 "region": 13
-},
-{
-"name": "Shoda Sah Shrine Chest #1",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Wood_3647020470",
-"hash": 551935468,
-"dlc": false,
-"pos": [
--27,
--24
-],
-"plateau": false,
-"region": 13,
-"small_key": {
-"key": "Dungeon061_SmallKey00",
-"door": "CDungeon_ShutterKey_968152827"
-}
 },
 {
 "name": "Sha Gehma Shrine Chest #1",
@@ -32594,12 +32594,12 @@
 0,
 0
 ],
-"plateau": false,
-"region": 0,
 "small_key": {
 "key": "Dungeon062_SmallKey00",
 "door": "CDungeon_ShutterKey_1183819034"
-}
+},
+"plateau": false,
+"region": 0
 },
 {
 "name": "Kema Zoos Shrine Chest",
@@ -32676,12 +32676,12 @@
 10,
 3
 ],
-"plateau": false,
-"region": 9,
 "small_key": {
 "key": "Dungeon067_SmallKey00",
 "door": "CDungeon_ShutterKey_2271520545"
-}
+},
+"plateau": false,
+"region": 9
 },
 {
 "name": "Ya Naga Shrine Chest",
@@ -33607,6 +33607,23 @@
 "region": 3
 },
 {
+"name": "Ruvo Korbah Shrine Chest #1",
+"category": "Shrine Chest",
+"flag": "CDungeon_TBox_Dungeon_Stone_2691561845",
+"hash": 2739834819,
+"dlc": true,
+"pos": [
+-24,
+10
+],
+"small_key": {
+"key": "Dungeon135_SmallKey00",
+"door": "CDungeon_ShutterKey_3935156699"
+},
+"plateau": true,
+"region": 6
+},
+{
 "name": "Ruvo Korbah Shrine Chest #2",
 "category": "Shrine Chest",
 "flag": "CDungeon_TBox_Dungeon_Stone_3155326400",
@@ -33631,23 +33648,6 @@
 ],
 "plateau": true,
 "region": 6
-},
-{
-"name": "Ruvo Korbah Shrine Chest #1",
-"category": "Shrine Chest",
-"flag": "CDungeon_TBox_Dungeon_Stone_2691561845",
-"hash": 2739834819,
-"dlc": true,
-"pos": [
--24,
-10
-],
-"plateau": true,
-"region": 6,
-"small_key": {
-"key": "Dungeon135_SmallKey00",
-"door": "CDungeon_ShutterKey_3935156699"
-}
 },
 {
 "name": "Owa Daim Shrine Terminal",
@@ -37767,6 +37767,9647 @@
 -2112
 ],
 "spot_at": "Korok Forest"
+},
+{
+"name": "Compendium - Ancient Arrow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_AncientArrow",
+"hash": 3851146417,
+"dlc": false,
+"pos": null,
+"actor": "AncientArrow",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Honeyvore Bear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Bear_A",
+"hash": 154536552,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Bear_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Grizzlemaw Bear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Bear_B",
+"hash": 2420071378,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Bear_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Woodland Boar",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Boar_A",
+"hash": 1132860105,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Boar_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Red-Tusked Boar",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Boar_B",
+"hash": 3666822003,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Boar_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Water Buffalo",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Bull_A",
+"hash": 2365901645,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Bull_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Eldin Ostrich",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Cassowary_A",
+"hash": 268175367,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Cassowary_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hateno Cow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Cow_A",
+"hash": 528433905,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Cow_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Mountain Crow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Crow_A",
+"hash": 4139657095,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Crow_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Mountain Buck",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Deer_A",
+"hash": 1343061538,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Deer_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Mountain Doe",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Doe_A",
+"hash": 3002984959,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Doe_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hylian Retriever",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Dog_A",
+"hash": 2977512849,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Dog_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Tabantha Moose",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Elk_A",
+"hash": 2545304235,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Elk_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Grassland Fox",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Fox_A",
+"hash": 3703802556,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Fox_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Snowcoat Fox",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Fox_B",
+"hash": 1170922246,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Fox_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - White Goat",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Goat_A",
+"hash": 398917576,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Goat_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Seagull",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Gull_A",
+"hash": 3720960766,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Gull_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Islander Hawk",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Hawk_A",
+"hash": 1000873842,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Hawk_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Blue-Winged Heron",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Heron_A",
+"hash": 1074973901,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Heron_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Pink Heron",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Heron_B",
+"hash": 3642465655,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Heron_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hot-Footed Frog",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_A",
+"hash": 1799283497,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Energetic Rhino Beetle",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_AA",
+"hash": 2432710660,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_AA",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Smotherwing Butterfly",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_AB",
+"hash": 134834622,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_AB",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Tireless Frog",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_B",
+"hash": 4063736467,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Cold Darner",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_C",
+"hash": 2234548741,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_C",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Sunset Firefly",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_E",
+"hash": 1817388848,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_E",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Fairy",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_F",
+"hash": 4116346506,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_F",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Bladed Rhino Beetle",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_G",
+"hash": 2187150876,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_G",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Restless Cricket",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_H",
+"hash": 316824461,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_H",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Electric Darner",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_I",
+"hash": 1709533979,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_I",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hearty Lizard",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_M",
+"hash": 1653124866,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_M",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Winterwing Butterfly",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_N",
+"hash": 4219600568,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_N",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Rugged Rhino Beetle",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_P",
+"hash": 26133467,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_P",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Summerwing Butterfly",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_Q",
+"hash": 1988752205,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_Q",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Thunderwing Butterfly",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_R",
+"hash": 4018184951,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_R",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hightail Lizard",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_S",
+"hash": 2559021665,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_S",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Warm Darner",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_T",
+"hash": 115541954,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_T",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Fireproof Lizard",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Insect_X",
+"hash": 257248233,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Insect_X",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Cucco",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Kokko_A",
+"hash": 858914213,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Kokko_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Common Sparrow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_LittleBird_A",
+"hash": 3235911172,
+"dlc": false,
+"pos": null,
+"actor": "Animal_LittleBird_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Red Sparrow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_LittleBird_B",
+"hash": 1508460478,
+"dlc": false,
+"pos": null,
+"actor": "Animal_LittleBird_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Blue Sparrow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_LittleBird_C",
+"hash": 787380008,
+"dlc": false,
+"pos": null,
+"actor": "Animal_LittleBird_C",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Rainbow Sparrow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_LittleBird_D",
+"hash": 2961891979,
+"dlc": false,
+"pos": null,
+"actor": "Animal_LittleBird_D",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Sand Sparrow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_LittleBird_E",
+"hash": 3347960349,
+"dlc": false,
+"pos": null,
+"actor": "Animal_LittleBird_E",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Golden Sparrow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_LittleBird_F",
+"hash": 1585742759,
+"dlc": false,
+"pos": null,
+"actor": "Animal_LittleBird_F",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Wood Pigeon",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Pigeon_A",
+"hash": 239939124,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Pigeon_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Rainbow Pigeon",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Pigeon_B",
+"hash": 2537848718,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Pigeon_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - White Pigeon",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Ptarmigan_A",
+"hash": 3442819310,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Ptarmigan_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hotfeather Pigeon",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Ptarmigan_B",
+"hash": 1413222740,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Ptarmigan_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Great-Horned Rhinoceros",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Rhino_A",
+"hash": 2439821138,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Rhino_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Blupee",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_RupeeRabbit_A",
+"hash": 785960891,
+"dlc": false,
+"pos": null,
+"actor": "Animal_RupeeRabbit_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Highland Sheep",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Sheep_A",
+"hash": 848310955,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Sheep_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Bushy-Tailed Squirrel",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Squirrel_A",
+"hash": 2862052335,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Squirrel_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Patricia",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_SunazarashiSP_C",
+"hash": 191274571,
+"dlc": false,
+"pos": null,
+"actor": "Animal_SunazarashiSP_C",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Sand Seal",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Sunazarashi_A",
+"hash": 1602133310,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Sunazarashi_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Bright-Chested Duck",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_WildDuck_A",
+"hash": 4133489093,
+"dlc": false,
+"pos": null,
+"actor": "Animal_WildDuck_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Mountain Goat",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_WildGoat_A",
+"hash": 3889682574,
+"dlc": false,
+"pos": null,
+"actor": "Animal_WildGoat_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Maraudo Wolf",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Wolf_A",
+"hash": 4191703696,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Wolf_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Wasteland Coyote",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Wolf_B",
+"hash": 1624310570,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Wolf_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Cold-Footed Wolf",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Animal_Wolf_C",
+"hash": 399913916,
+"dlc": false,
+"pos": null,
+"actor": "Animal_Wolf_C",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Courser Bee Honey",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_BeeHome",
+"hash": 4080895288,
+"dlc": false,
+"pos": null,
+"actor": "BeeHome",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Bomb Arrow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_BombArrow_A",
+"hash": 3371458926,
+"dlc": false,
+"pos": null,
+"actor": "BombArrow_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Shock Arrow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_ElectricArrow",
+"hash": 3746819094,
+"dlc": false,
+"pos": null,
+"actor": "ElectricArrow",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Sky Octorok",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_AirOctarock",
+"hash": 2376192668,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_AirOctarock",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Yiga Footsoldier",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Assassin_Junior",
+"hash": 2948510617,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Assassin_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Yiga Blademaster",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Assassin_Middle",
+"hash": 3627048081,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Assassin_Middle",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Master Kohga",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Assassin_Senior",
+"hash": 3951523656,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Assassin_Senior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Stalkoblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Bokoblin_Bone_Junior",
+"hash": 3824419373,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Bokoblin_Bone_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Silver Bokoblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Bokoblin_Dark",
+"hash": 2500157993,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Bokoblin_Dark",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Golden Bokoblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Bokoblin_Gold",
+"hash": 3385901699,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Bokoblin_Gold",
+"master_mode": true,
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Bokoblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Bokoblin_Junior",
+"hash": 1282151270,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Bokoblin_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Blue Bokoblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Bokoblin_Middle",
+"hash": 1004731502,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Bokoblin_Middle",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Black Bokoblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Bokoblin_Senior",
+"hash": 139843511,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Bokoblin_Senior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Electric Chuchu",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Chuchu_Electric_Junior",
+"hash": 4040623224,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Chuchu_Electric_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Fire Chuchu",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Chuchu_Fire_Junior",
+"hash": 3572148922,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Chuchu_Fire_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ice Chuchu",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Chuchu_Ice_Junior",
+"hash": 2279180849,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Chuchu_Ice_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Chuchu",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Chuchu_Junior",
+"hash": 2852767533,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Chuchu_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Farosh",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Dragon_Electric",
+"hash": 641193737,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Dragon_Electric",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Dinraal",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Dragon_Fire",
+"hash": 675238827,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Dragon_Fire",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Naydra",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Dragon_Ice",
+"hash": 1088515851,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Dragon_Ice",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Cursed Bokoblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_GanonGrudge",
+"hash": 325995986,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_GanonGrudge",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Cursed Moblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_GanonGrudge_01",
+"hash": 2011765260,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_GanonGrudge_01",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Cursed Lizalfos",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_GanonGrudge_02",
+"hash": 4007676854,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_GanonGrudge_02",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Stalnox",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Giant_Bone",
+"hash": 3465995588,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Giant_Bone",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hinox",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Giant_Junior",
+"hash": 2530989005,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Giant_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Blue Hinox",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Giant_Middle",
+"hash": 3780459717,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Giant_Middle",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Black Hinox",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Giant_Senior",
+"hash": 3538032412,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Giant_Senior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Igneo Talus",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Golem_Fire",
+"hash": 1842296846,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Golem_Fire",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Igneo Talus Titan",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Golem_Fire_R",
+"hash": 1327405923,
+"dlc": true,
+"pos": null,
+"actor": "Enemy_Golem_Fire_R",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Frost Talus",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Golem_Ice",
+"hash": 1876344614,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Golem_Ice",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Stone Talus",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Golem_Junior",
+"hash": 1781606115,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Golem_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Stone Pebblit",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Golem_Little",
+"hash": 2598170273,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Golem_Little",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Igneo Pebblit",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Golem_Little_Fire",
+"hash": 3507746819,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Golem_Little_Fire",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Frost Pebblit",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Golem_Little_Ice",
+"hash": 3583355031,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Golem_Little_Ice",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Stone Talus (Luminous)",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Golem_Middle",
+"hash": 499108331,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Golem_Middle",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Stone Talus (Rare)",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Golem_Senior",
+"hash": 772334130,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Golem_Senior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Stalker",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Guardian_A",
+"hash": 1085301922,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Guardian_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Decayed Guardian",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Guardian_A_Fixed_Moss",
+"hash": 2612496282,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Guardian_A_Fixed_Moss",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Turret",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Guardian_B",
+"hash": 3652793624,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Guardian_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Skywatcher",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Guardian_C",
+"hash": 2931688846,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Guardian_C",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Scout I",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Guardian_Mini_Baby",
+"hash": 3509687546,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Guardian_Mini_Baby",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Scout II",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Guardian_Mini_Junior",
+"hash": 725964091,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Guardian_Mini_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Scout III",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Guardian_Mini_Middle",
+"hash": 1556855347,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Guardian_Mini_Middle",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Scout IV",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Guardian_Mini_Senior",
+"hash": 1870434794,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Guardian_Mini_Senior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Keese",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Keese",
+"hash": 2505543752,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Keese",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Electric Keese",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Keese_Electric",
+"hash": 3533557179,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Keese_Electric",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Fire Keese",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Keese_Fire",
+"hash": 365912748,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Keese_Fire",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ice Keese",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Keese_Ice",
+"hash": 1749401454,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Keese_Ice",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Stalizalfos",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lizalfos_Bone_Junior",
+"hash": 2875283097,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lizalfos_Bone_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Silver Lizalfos",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lizalfos_Dark",
+"hash": 1962214372,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lizalfos_Dark",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Electric Lizalfos",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lizalfos_Electric",
+"hash": 349070514,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lizalfos_Electric",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Fire-Breath Lizalfos",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lizalfos_Fire",
+"hash": 928495568,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lizalfos_Fire",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Golden Lizalfos",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lizalfos_Gold",
+"hash": 673227598,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lizalfos_Gold",
+"master_mode": true,
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ice-Breath Lizalfos",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lizalfos_Ice",
+"hash": 4068899544,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lizalfos_Ice",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lizalfos",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lizalfos_Junior",
+"hash": 143460955,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lizalfos_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Blue Lizalfos",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lizalfos_Middle",
+"hash": 2130961747,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lizalfos_Middle",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Black Lizalfos",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lizalfos_Senior",
+"hash": 1286917770,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lizalfos_Senior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Silver Lynel",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lynel_Dark",
+"hash": 2150537454,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lynel_Dark",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Golden Lynel",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lynel_Gold",
+"hash": 3707451460,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lynel_Gold",
+"master_mode": true,
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lynel",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lynel_Junior",
+"hash": 2512346310,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lynel_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Blue-Maned Lynel",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lynel_Middle",
+"hash": 3794908110,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lynel_Middle",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - White-Maned Lynel",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Lynel_Senior",
+"hash": 3515258903,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Lynel_Senior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Stalmoblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Moriblin_Bone_Junior",
+"hash": 4009722353,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Moriblin_Bone_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Silver Moblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Moriblin_Dark",
+"hash": 1792032021,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Moriblin_Dark",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Golden Moblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Moriblin_Gold",
+"hash": 906337727,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Moriblin_Gold",
+"master_mode": true,
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Moblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Moriblin_Junior",
+"hash": 3293305129,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Moriblin_Junior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Blue Moblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Moriblin_Middle",
+"hash": 3016046113,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Moriblin_Middle",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Black Moblin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Moriblin_Senior",
+"hash": 2154962424,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Moriblin_Senior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Water Octorok",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Octarock",
+"hash": 709035553,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Octarock",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Treasure Octorok",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Octarock_Desert",
+"hash": 2673009273,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Octarock_Desert",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Forest Octorok",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Octarock_Forest",
+"hash": 965545463,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Octarock_Forest",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Snow Octorok",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Octarock_Snow",
+"hash": 266984527,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Octarock_Snow",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Rock Octorok",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Octarock_Stone",
+"hash": 2903691620,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Octarock_Stone",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Molduga",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Sandworm",
+"hash": 1895951350,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Sandworm",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Molduking",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_SandwormR",
+"hash": 63474071,
+"dlc": true,
+"pos": null,
+"actor": "Enemy_SandwormR",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Windblight Ganon",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_SiteBoss_Bow",
+"hash": 2433109784,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_SiteBoss_Bow",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Fireblight Ganon",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_SiteBoss_Lsword",
+"hash": 4172412015,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_SiteBoss_Lsword",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Waterblight Ganon",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_SiteBoss_Spear",
+"hash": 2903802802,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_SiteBoss_Spear",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Thunderblight Ganon",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_SiteBoss_Sword",
+"hash": 2825898526,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_SiteBoss_Sword",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Electric Wizzrobe",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Wizzrobe_Electric",
+"hash": 2918433287,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Wizzrobe_Electric",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Thunder Wizzrobe",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Wizzrobe_Electric_Senior",
+"hash": 2059057607,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Wizzrobe_Electric_Senior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Fire Wizzrobe",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Wizzrobe_Fire",
+"hash": 1958925880,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Wizzrobe_Fire",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Meteo Wizzrobe",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Wizzrobe_Fire_Senior",
+"hash": 2076920788,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Wizzrobe_Fire_Senior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ice Wizzrobe",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Wizzrobe_Ice",
+"hash": 235862192,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Wizzrobe_Ice",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Blizzrobe",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Enemy_Wizzrobe_Ice_Senior",
+"hash": 3589525029,
+"dlc": false,
+"pos": null,
+"actor": "Enemy_Wizzrobe_Ice_Senior",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Fire Arrow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_FireArrow",
+"hash": 2608474835,
+"dlc": false,
+"pos": null,
+"actor": "FireArrow",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Horse",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_GameRomHorse",
+"hash": 3602417045,
+"dlc": false,
+"pos": null,
+"actor": "GameRomHorse",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Giant Horse",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_GameRomHorse00L",
+"hash": 59779767,
+"dlc": false,
+"pos": null,
+"actor": "GameRomHorse00L",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Donkey",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_GameRomHorse00S",
+"hash": 2392336194,
+"dlc": false,
+"pos": null,
+"actor": "GameRomHorse00S",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Stalhorse",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_GameRomHorseBone",
+"hash": 3149433829,
+"dlc": false,
+"pos": null,
+"actor": "GameRomHorseBone",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lord of the Mountain",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_GameRomHorseNushi",
+"hash": 1840483481,
+"dlc": false,
+"pos": null,
+"actor": "GameRomHorseNushi",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - White Horse",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_GameRomHorseZelda",
+"hash": 501139767,
+"dlc": false,
+"pos": null,
+"actor": "GameRomHorseZelda",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ice Arrow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_IceArrow",
+"hash": 1222526609,
+"dlc": false,
+"pos": null,
+"actor": "IceArrow",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hyrule Bass",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_A",
+"hash": 3681135752,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hearty Bass",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_B",
+"hash": 1113652530,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Chillfin Trout",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_C",
+"hash": 895995300,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_C",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Voltfin Trout",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_D",
+"hash": 2869123079,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_D",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Mighty Carp",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_E",
+"hash": 3691276433,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_E",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Mighty Porgy",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_F",
+"hash": 1158494507,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_F",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Armored Porgy",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_G",
+"hash": 839518653,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_G",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Armored Carp",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_H",
+"hash": 2729776172,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_H",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hearty Salmon",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_I",
+"hash": 3585221818,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_I",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Sizzlefin Trout",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_J",
+"hash": 1287353600,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_J",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hearty Blueshell Snail",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_K",
+"hash": 1002194326,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_K",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Staminoka Bass",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_L",
+"hash": 2782449717,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_L",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Sneaky River Snail",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_M",
+"hash": 3537887395,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_M",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Stealthfin Trout",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_X",
+"hash": 3204580424,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_X",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Sanke Carp",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_FishGet_Z",
+"hash": 1359766884,
+"dlc": false,
+"pos": null,
+"actor": "Item_FishGet_Z",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Apple",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Fruit_A",
+"hash": 115528984,
+"dlc": false,
+"pos": null,
+"actor": "Item_Fruit_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Wildberry",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Fruit_B",
+"hash": 2683012258,
+"dlc": false,
+"pos": null,
+"actor": "Item_Fruit_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Voltfruit",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Fruit_C",
+"hash": 3907826740,
+"dlc": false,
+"pos": null,
+"actor": "Item_Fruit_C",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hearty Durian",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Fruit_D",
+"hash": 1988632983,
+"dlc": false,
+"pos": null,
+"actor": "Item_Fruit_D",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Fleet-Lotus Seeds",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Fruit_E",
+"hash": 26153217,
+"dlc": false,
+"pos": null,
+"actor": "Item_Fruit_E",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hydromelon",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Fruit_F",
+"hash": 2558935227,
+"dlc": false,
+"pos": null,
+"actor": "Item_Fruit_F",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Palm Fruit",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Fruit_G",
+"hash": 4018237485,
+"dlc": false,
+"pos": null,
+"actor": "Item_Fruit_G",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Mighty Bananas",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Fruit_H",
+"hash": 2134797756,
+"dlc": false,
+"pos": null,
+"actor": "Item_Fruit_H",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Spicy Pepper",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Fruit_I",
+"hash": 137977130,
+"dlc": false,
+"pos": null,
+"actor": "Item_Fruit_I",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Fortified Pumpkin",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Fruit_J",
+"hash": 2435845264,
+"dlc": false,
+"pos": null,
+"actor": "Item_Fruit_J",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Razorclaw Crab",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_InsectGet_K",
+"hash": 4078970530,
+"dlc": false,
+"pos": null,
+"actor": "Item_InsectGet_K",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ironshell Crab",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_InsectGet_O",
+"hash": 4098745019,
+"dlc": false,
+"pos": null,
+"actor": "Item_InsectGet_O",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Bright-Eyed Crab",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_InsectGet_Z",
+"hash": 2576352848,
+"dlc": false,
+"pos": null,
+"actor": "Item_InsectGet_Z",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Rushroom",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_MushroomGet_D",
+"hash": 3622903912,
+"dlc": false,
+"pos": null,
+"actor": "Item_MushroomGet_D",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Stamella Shroom",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Mushroom_A",
+"hash": 3905218215,
+"dlc": false,
+"pos": null,
+"actor": "Item_Mushroom_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Chillshroom",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Mushroom_B",
+"hash": 1909307165,
+"dlc": false,
+"pos": null,
+"actor": "Item_Mushroom_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Sunshroom",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Mushroom_C",
+"hash": 113936267,
+"dlc": false,
+"pos": null,
+"actor": "Item_Mushroom_C",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hylian Shroom",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Mushroom_E",
+"hash": 4020839102,
+"dlc": false,
+"pos": null,
+"actor": "Item_Mushroom_E",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hearty Truffle",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Mushroom_F",
+"hash": 1990226692,
+"dlc": false,
+"pos": null,
+"actor": "Item_Mushroom_F",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Zapshroom",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Mushroom_H",
+"hash": 2434293251,
+"dlc": false,
+"pos": null,
+"actor": "Item_Mushroom_H",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Silent Shroom",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Mushroom_J",
+"hash": 2132164399,
+"dlc": false,
+"pos": null,
+"actor": "Item_Mushroom_J",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Razorshroom",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Mushroom_L",
+"hash": 2524289562,
+"dlc": false,
+"pos": null,
+"actor": "Item_Mushroom_L",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ironshroom",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Mushroom_M",
+"hash": 3782388364,
+"dlc": false,
+"pos": null,
+"actor": "Item_Mushroom_M",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Big Hearty Truffle",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Mushroom_N",
+"hash": 2021391158,
+"dlc": false,
+"pos": null,
+"actor": "Item_Mushroom_N",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Endura Shroom",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_Mushroom_O",
+"hash": 259836832,
+"dlc": false,
+"pos": null,
+"actor": "Item_Mushroom_O",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hyrule Herb",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_PlantGet_A",
+"hash": 1008461050,
+"dlc": false,
+"pos": null,
+"actor": "Item_PlantGet_A",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hearty Radish",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_PlantGet_B",
+"hash": 2769466688,
+"dlc": false,
+"pos": null,
+"actor": "Item_PlantGet_B",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Big Hearty Radish",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_PlantGet_C",
+"hash": 3524625878,
+"dlc": false,
+"pos": null,
+"actor": "Item_PlantGet_C",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Cool Safflina",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_PlantGet_E",
+"hash": 997597411,
+"dlc": false,
+"pos": null,
+"actor": "Item_PlantGet_E",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Warm Safflina",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_PlantGet_F",
+"hash": 2726261081,
+"dlc": false,
+"pos": null,
+"actor": "Item_PlantGet_F",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Mighty Thistle",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_PlantGet_G",
+"hash": 3581428175,
+"dlc": false,
+"pos": null,
+"actor": "Item_PlantGet_G",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Armoranth",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_PlantGet_H",
+"hash": 1170693214,
+"dlc": false,
+"pos": null,
+"actor": "Item_PlantGet_H",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Blue Nightshade",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_PlantGet_I",
+"hash": 851471560,
+"dlc": false,
+"pos": null,
+"actor": "Item_PlantGet_I",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Silent Princess",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_PlantGet_J",
+"hash": 2882092402,
+"dlc": false,
+"pos": null,
+"actor": "Item_PlantGet_J",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Electric Safflina",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_PlantGet_L",
+"hash": 1118476359,
+"dlc": false,
+"pos": null,
+"actor": "Item_PlantGet_L",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Swift Carrot",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_PlantGet_M",
+"hash": 900573393,
+"dlc": false,
+"pos": null,
+"actor": "Item_PlantGet_M",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Swift Violet",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_PlantGet_O",
+"hash": 3684944381,
+"dlc": false,
+"pos": null,
+"actor": "Item_PlantGet_O",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Endura Carrot",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Item_PlantGet_Q",
+"hash": 564982942,
+"dlc": false,
+"pos": null,
+"actor": "Item_PlantGet_Q",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Arrow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_NormalArrow",
+"hash": 3423803975,
+"dlc": false,
+"pos": null,
+"actor": "NormalArrow",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ore Deposit",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Obj_Mineral_A_01",
+"hash": 1509172394,
+"dlc": false,
+"pos": null,
+"actor": "Obj_Mineral_A_01",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Rare Ore Deposit",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Obj_Mineral_B_01",
+"hash": 1262586692,
+"dlc": false,
+"pos": null,
+"actor": "Obj_Mineral_B_01",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Luminous Stone Deposit",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Obj_Mineral_C_01",
+"hash": 4093504545,
+"dlc": false,
+"pos": null,
+"actor": "Obj_Mineral_C_01",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Monk Maz Koshia",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Priest_Boss_Normal",
+"hash": 507624610,
+"dlc": true,
+"pos": null,
+"actor": "Priest_Boss_Normal",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Sentry",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_RemainsFire_Drone_A_01",
+"hash": 2091504336,
+"dlc": false,
+"pos": null,
+"actor": "RemainsFire_Drone_A_01",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Treasure Chest",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_TBox_Field_Iron",
+"hash": 3285051396,
+"dlc": false,
+"pos": null,
+"actor": "TBox_Field_Iron",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Traveler's Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_001",
+"hash": 2207837604,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_001",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Soldier’s Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_002",
+"hash": 445758494,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_002",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Spiked Boko Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_003",
+"hash": 1838582920,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_003",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Boko Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_004",
+"hash": 4092729643,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_004",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lizal Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_006",
+"hash": 503085063,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_006",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lynel Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_009",
+"hash": 2370004374,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_009",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Strengthened Lizal Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_011",
+"hash": 2592333029,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_011",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Forest Dweller's Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_013",
+"hash": 1955446217,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_013",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Silver Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_014",
+"hash": 3941148778,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_014",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Golden Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_015",
+"hash": 2649626876,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_015",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Swallow Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_016",
+"hash": 82266438,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_016",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Falcon Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_017",
+"hash": 1944091088,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_017",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ancient Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_023",
+"hash": 1604382218,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_023",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Mighty Lynel Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_026",
+"hash": 801774213,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_026",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Dragon Bone Boko Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_027",
+"hash": 1489840659,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_027",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Great Eagle Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_028",
+"hash": 3362928514,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_028",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Phrenic Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_029",
+"hash": 3212117780,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_029",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Steel Lizal Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_030",
+"hash": 3753021169,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_030",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Savage Lynel Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_032",
+"hash": 834465757,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_032",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Royal Guard's Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_033",
+"hash": 1186717515,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_033",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Knight's Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_035",
+"hash": 2950199934,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_035",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Royal Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_036",
+"hash": 919677892,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_036",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Wooden Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_038",
+"hash": 3513321155,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_038",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Duplex Bow",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_040",
+"hash": 2431850550,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_040",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Bow of Light",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Bow_071",
+"hash": 3436804963,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Bow_071",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Traveler's Claymore",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_001",
+"hash": 912461691,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_001",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Soldier's Claymore",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_002",
+"hash": 2942983873,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_002",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Knight's Claymore",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_003",
+"hash": 3631050327,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_003",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Boko Bat",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_004",
+"hash": 1175059444,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_004",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Spiked Boko Bat",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_005",
+"hash": 823053154,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_005",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Dragonbone Boko Bat",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_006",
+"hash": 2819070680,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_006",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Moblin Club",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_010",
+"hash": 1484721836,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_010",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Spiked Moblin Club",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_011",
+"hash": 796409402,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_011",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Dragonbone Moblin Club",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_012",
+"hash": 3060887424,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_012",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ancient Battle Axe",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_013",
+"hash": 3245760278,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_013",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ancient Battle Axe+",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_014",
+"hash": 1595067061,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_014",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ancient Battle Axe++",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_015",
+"hash": 672528931,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_015",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lynel Crusher",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_016",
+"hash": 2971446169,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_016",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Mighty Lynel Crusher",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_017",
+"hash": 3323697935,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_017",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Savage Lynel Crusher",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_018",
+"hash": 1453622942,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_018",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Moblin Arm",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_019",
+"hash": 564377096,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_019",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Rusty Claymore",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_020",
+"hash": 1934777711,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_020",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ancient Bladesaw",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_023",
+"hash": 3931835605,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_023",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Royal Claymore",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_024",
+"hash": 1950325110,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_024",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Silver Longsword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_027",
+"hash": 3979790540,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_027",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Golden Claymore",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_029",
+"hash": 177137099,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_029",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Double Axe",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_030",
+"hash": 1783196718,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_030",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Iron Sledgehammer",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_031",
+"hash": 491674808,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_031",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Woodcutter's Axe",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_032",
+"hash": 2219248898,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_032",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Great Flameblade",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_033",
+"hash": 4081073556,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_033",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Great Frostblade",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_034",
+"hash": 1831118903,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_034",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Great Thunderblade",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_035",
+"hash": 438540449,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_035",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Cobble Crusher",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_036",
+"hash": 2200619291,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_036",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Stone Smasher",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_037",
+"hash": 4096653709,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_037",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Boat Oar",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_038",
+"hash": 1687348252,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_038",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Eightfold Longblade",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_041",
+"hash": 1376766591,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_041",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Farming Hoe",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_045",
+"hash": 1432489574,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_045",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Royal Guard's Claymore",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_047",
+"hash": 3144445770,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_047",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Giant Boomerang",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_051",
+"hash": 1259666238,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_051",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Boulder Breaker",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_054",
+"hash": 998117297,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_054",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Edge of Duality",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_055",
+"hash": 1283014439,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_055",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Korok Leaf",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_056",
+"hash": 3580915357,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_056",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Windcleaver",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Lsword_074",
+"hash": 155741491,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Lsword_074",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Wooden Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_001",
+"hash": 986584590,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_001",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Soldier’s Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_002",
+"hash": 2747746228,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_002",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Knight's Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_003",
+"hash": 3569383202,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_003",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Boko Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_004",
+"hash": 1252319873,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_004",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Spiked Boko Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_005",
+"hash": 1034146327,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_005",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Dragonbone Boko Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_006",
+"hash": 2762638253,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_006",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lizal Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_007",
+"hash": 3551376187,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_007",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Reinforced Lizal Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_008",
+"hash": 1125297834,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_008",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Steel Lizal Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_009",
+"hash": 873831996,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_009",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_013",
+"hash": 3453699683,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_013",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Shield+",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_014",
+"hash": 1405080512,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_014",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Shield++",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_015",
+"hash": 616096598,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_015",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lynel Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_016",
+"hash": 3182539500,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_016",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Mighty Lynel Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_017",
+"hash": 3400958586,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_017",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Savage Lynel Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_018",
+"hash": 1510580203,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_018",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Rusty Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_021",
+"hash": 150500492,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_021",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Royal Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_022",
+"hash": 2448500022,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_022",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Forest Dweller's Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_023",
+"hash": 3874887072,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_023",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Silver Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_025",
+"hash": 261468309,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_025",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Gerudo Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_026",
+"hash": 2526863663,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_026",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hylian Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_030",
+"hash": 1726248283,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_030",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Hunter's Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_031",
+"hash": 300107213,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_031",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Fisherman's Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_032",
+"hash": 2297042039,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_032",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Royal Guard's Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_033",
+"hash": 4293731553,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_033",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Emblazoned Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_034",
+"hash": 1636413762,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_034",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Traveler's Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_035",
+"hash": 378438100,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_035",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Radiant Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_036",
+"hash": 2408042606,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_036",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Daybreaker",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_037",
+"hash": 4169195768,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_037",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ancient Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_038",
+"hash": 1749024105,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_038",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Pot Lid",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_040",
+"hash": 698737564,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_040",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Shield of the Mind's Eye",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_041",
+"hash": 1587729162,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_041",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Kite Shield",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Shield_042",
+"hash": 3349906096,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Shield_042",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Traveler's Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_001",
+"hash": 1261721666,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_001",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Soldier's Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_002",
+"hash": 3527215608,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_002",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Knight's Halberd",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_003",
+"hash": 2772056430,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_003",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Boko Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_004",
+"hash": 996060365,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_004",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Spiked Boko Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_005",
+"hash": 1280941147,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_005",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Dragonbone Boko Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_006",
+"hash": 3578842593,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_006",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lizal Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_007",
+"hash": 2723675511,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_007",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Enhanced Lizal Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_008",
+"hash": 854122726,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_008",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Forked Lizal Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_009",
+"hash": 1173344368,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_009",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Moblin Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_010",
+"hash": 623401365,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_010",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Spiked Moblin Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_011",
+"hash": 1378838787,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_011",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Dragonbone Moblin Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_012",
+"hash": 3408279737,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_012",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_013",
+"hash": 3156281391,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_013",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Spear+",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_014",
+"hash": 574987660,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_014",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Spear++",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_015",
+"hash": 1430433050,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_015",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lynel Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_016",
+"hash": 3427531936,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_016",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Mighty Lynel Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_017",
+"hash": 3142372406,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_017",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Savage Lynel Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_018",
+"hash": 737399207,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_018",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Rusty Halberd",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_021",
+"hash": 2030189248,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_021",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Farmer's Pitchfork",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_022",
+"hash": 3758844794,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_022",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ancient Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_023",
+"hash": 2534169580,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_023",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Royal Halberd",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_024",
+"hash": 157863503,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_024",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Forest Dweller's Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_025",
+"hash": 2121268953,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_025",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Zora Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_027",
+"hash": 2422317045,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_027",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Silverscale Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_028",
+"hash": 14582372,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_028",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Gerudo Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_029",
+"hash": 2010755826,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_029",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Throwing Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_030",
+"hash": 387857175,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_030",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Drillshaft",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_031",
+"hash": 1612254081,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_031",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Feathered Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_032",
+"hash": 4178598459,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_032",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Flamespear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_033",
+"hash": 2383899309,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_033",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Frostspear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_034",
+"hash": 276037390,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_034",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Thunderspear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_035",
+"hash": 1735708568,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_035",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Wooden Mop",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_036",
+"hash": 4269645346,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_036",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Serpentine Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_037",
+"hash": 2306518708,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_037",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Fishing Harpoon",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_038",
+"hash": 432386853,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_038",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Royal Guard's Spear",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_047",
+"hash": 3325769843,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_047",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ceremonial Trident",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_049",
+"hash": 562238836,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_049",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lightscale Trident",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Spear_050",
+"hash": 1095015569,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Spear_050",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Traveler's Sword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_001",
+"hash": 2405637122,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_001",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Soldier's Broadsword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_002",
+"hash": 376065464,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_002",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Knight's Broadsword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_003",
+"hash": 1634565422,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_003",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Boko Club",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_004",
+"hash": 4278839437,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_004",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Spiked Boko Club",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_005",
+"hash": 2282674203,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_005",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Dragonbone Boko Club",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_006",
+"hash": 285706657,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_006",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lizal Boomerang",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_007",
+"hash": 1711323447,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_007",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lizal Forked Boomerang",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_008",
+"hash": 4139754662,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_008",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lizal Tri-Boomerang",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_009",
+"hash": 2176357424,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_009",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Sword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_013",
+"hash": 2021018735,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_013",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Sword+",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_014",
+"hash": 3859995084,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_014",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Guardian Sword++",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_015",
+"hash": 2434132314,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_015",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lynel Sword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_016",
+"hash": 136100064,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_016",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Mighty Lynel Sword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_017",
+"hash": 2132510838,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_017",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Savage Lynel Sword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_018",
+"hash": 4020540903,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_018",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Bokoblin Arm",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_019",
+"hash": 2560861553,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_019",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lizalfos Arm",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_020",
+"hash": 3394391574,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_020",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Rusty Broadsword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_021",
+"hash": 3176496768,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_021",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Soup Ladle",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_022",
+"hash": 610021178,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_022",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ancient Short Sword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_023",
+"hash": 1398480812,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_023",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Royal Broadsword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_024",
+"hash": 3443493391,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_024",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Forest Dweller's Sword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_025",
+"hash": 3124279961,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_025",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Zora Sword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_027",
+"hash": 1412881333,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_027",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Gerudo Scimitar",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_029",
+"hash": 3012490930,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_029",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Moonlight Scimitar",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_030",
+"hash": 3544809303,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_030",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Feathered Edge",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_031",
+"hash": 2756595649,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_031",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Flameblade",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_033",
+"hash": 1245720301,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_033",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Frostblade",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_034",
+"hash": 3559177038,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_034",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Thunderblade",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_035",
+"hash": 2737015768,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_035",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Spring-Loaded Hammer",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_040",
+"hash": 2617829776,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_040",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Eightfold Blade",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_041",
+"hash": 3943684358,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_041",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Torch",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_043",
+"hash": 83998762,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_043",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Tree Branch",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_044",
+"hash": 2607099273,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_044",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Royal Guard's Sword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_047",
+"hash": 40664115,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_047",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Meteor Rod",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_048",
+"hash": 2463326626,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_048",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Blizzard Rod",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_049",
+"hash": 3855896884,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_049",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Thunderstorm Rod",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_050",
+"hash": 2232670417,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_050",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Boomerang",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_051",
+"hash": 4061456455,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_051",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Scimitar of the Seven",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_052",
+"hash": 1797110269,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_052",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Vicious Sickle",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_053",
+"hash": 471501163,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_053",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Fire Rod",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_060",
+"hash": 2923334418,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_060",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Ice Rod",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_061",
+"hash": 3644439428,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_061",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Lightning Rod",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_062",
+"hash": 1076947518,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_062",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Master Sword",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_070",
+"hash": 3072703059,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_070",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - Demon Carver",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_073",
+"hash": 774695913,
+"dlc": false,
+"pos": null,
+"actor": "Weapon_Sword_073",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Compendium - One-Hit Obliterator",
+"category": "Compendium",
+"flag": "IsRegisteredPictureBook_Weapon_Sword_502",
+"hash": 279023443,
+"dlc": true,
+"pos": null,
+"actor": "Weapon_Sword_502",
+"plateau": false,
+"region": -1
+},
+{
+"name": "Boss - Stalnox - Hebra Great Skeleton",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Bone_4237208898",
+"hash": 1918493637,
+"dlc": false,
+"pos": [
+-4260,
+-3777
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Boss - Black Hinox - Sturnida Secret Hot Spring",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Senior_2009832062",
+"hash": 1888931412,
+"dlc": false,
+"pos": [
+-4531,
+-2679
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Boss - Stone Talus (Luminous) - Yiga Clan Hideout",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Middle_3900382371",
+"hash": 4170676029,
+"dlc": false,
+"pos": [
+-4312,
+1447
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Boss - Molduga - Gerudo Great Skeleton #1",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Sandworm_3098676163",
+"hash": 2273583266,
+"dlc": false,
+"pos": [
+-4833,
+2800
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Boss - Molduga - Gerudo Great Skeleton #2",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Sandworm_3569739054",
+"hash": 1617999249,
+"dlc": false,
+"pos": [
+-4556,
+3256
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Boss - Molduga - Arbiter's Grounds #1",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Sandworm_3538536935",
+"hash": 3049303427,
+"dlc": false,
+"pos": [
+-4191,
+3797
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Boss - Molduga - Arbiter's Grounds #2",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Sandworm_494020159",
+"hash": 3968386466,
+"dlc": false,
+"pos": [
+-3799,
+3653
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Boss - Frost Talus - Selmie's Spot",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Ice_1684711544",
+"hash": 1340434094,
+"dlc": false,
+"pos": [
+-3074,
+-2918
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Boss - Frost Talus - Flight Range",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Ice_189892196",
+"hash": 520055523,
+"dlc": false,
+"pos": [
+-3710,
+-2347
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Boss - Stone Talus (Rare) - Gisa Crater",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Senior_464316212",
+"hash": 192047040,
+"dlc": false,
+"pos": [
+-3929,
+-1083
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Boss - Stone Talus (Rare) - Tanagar Canyon Course",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Senior_2530932938",
+"hash": 1567282470,
+"dlc": false,
+"pos": [
+-3248,
+-1078
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Boss - Black Hinox - Warbler's Nest",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Senior_2853871544",
+"hash": 494219540,
+"dlc": false,
+"pos": [
+-3794,
+-1557
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Boss - Stone Talus (Rare) - Tabantha Bridge Stable",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Senior_2763213354",
+"hash": 4032054244,
+"dlc": false,
+"pos": [
+-3138,
+73
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Boss - Stone Talus (Rare) - Yiga Clan Hideout",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Senior_2455625785",
+"hash": 410832101,
+"dlc": false,
+"pos": [
+-3805,
+1205
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Boss - Frost Talus - Yiga Clan Hideout #1",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Ice_4007690024",
+"hash": 735727396,
+"dlc": false,
+"pos": [
+-3559,
+1560
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Boss - Frost Talus - Yiga Clan Hideout #2",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Ice_648092042",
+"hash": 3558099935,
+"dlc": false,
+"pos": [
+-2920,
+1294
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Boss - Frost Talus - Snowfield Stable",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Ice_4087740554",
+"hash": 2188973993,
+"dlc": false,
+"pos": [
+-2145,
+-3083
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Boss - Stone Talus (Rare) - Rito Stable",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Senior_321907823",
+"hash": 3432751204,
+"dlc": false,
+"pos": [
+-2865,
+-1826
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Boss - Stone Talus (Luminous) - Tabantha Village Ruins",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Middle_3605751469",
+"hash": 372052468,
+"dlc": false,
+"pos": [
+-2177,
+-1585
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Boss - Blue Hinox - Thundra Plateau",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_3627901807",
+"hash": 2899735353,
+"dlc": false,
+"pos": [
+-2370,
+-420
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Boss - Stalnox - Sanidin Park Ruins",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Bone_1721655973",
+"hash": 3625309152,
+"dlc": false,
+"pos": [
+-2217,
+584
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Boss - Stone Talus (Luminous) - Wasteland Tower",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Middle_2827830463",
+"hash": 3270016514,
+"dlc": false,
+"pos": [
+-2278,
+1979
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Boss - Stone Talus (Luminous) - Gerudo Canyon Stable",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Middle_372172601",
+"hash": 3967872250,
+"dlc": false,
+"pos": [
+-2898,
+2211
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Boss - Molduking - Divine Beast Vah Naboris",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_SandwormR_1755179653",
+"hash": 1691760458,
+"dlc": true,
+"pos": [
+-2391,
+3733
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Boss - Stone Talus (Luminous) - Divine Beast Vah Naboris",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Middle_975119268",
+"hash": 3435634101,
+"dlc": false,
+"pos": [
+-2096,
+3038
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Boss - Stalnox - Forgotten Temple",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Bone_3201775889",
+"hash": 54615756,
+"dlc": false,
+"pos": [
+-1274,
+-2114
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Boss - Blue Hinox - Jeddo Bridge",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_2472409077",
+"hash": 1329786124,
+"dlc": false,
+"pos": [
+-1535,
+-172
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Boss - Black Hinox - Sage Temple Ruins",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Senior_851170738",
+"hash": 1040261666,
+"dlc": false,
+"pos": [
+-1177,
+119
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Boss - Stone Talus - Shrine of Resurrection",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Junior_3610208070",
+"hash": 2122103376,
+"dlc": false,
+"pos": [
+-1088,
+1663
+],
+"plateau": false,
+"region": 6
+},
+{
+"name": "Boss - Blue Hinox - Digdogg Suspension Bridge",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_1949698080",
+"hash": 942329650,
+"dlc": false,
+"pos": [
+-1704,
+1777
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Boss - Stone Talus (Luminous) - Gerudo Canyon Pass",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Middle_3273877672",
+"hash": 23395861,
+"dlc": false,
+"pos": [
+-1896,
+2045
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Boss - Stalnox - South Lomei Labyrinth",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Bone_2815854988",
+"hash": 78071696,
+"dlc": false,
+"pos": [
+-1062,
+3772
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Boss - Stone Talus (Luminous) - Mounted Archery Camp",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Middle_491623064",
+"hash": 3815210634,
+"dlc": false,
+"pos": [
+-971,
+3236
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Boss - Blue Hinox - Docks",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_3637193649",
+"hash": 2726075961,
+"dlc": false,
+"pos": [
+-481,
+-2040
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Boss - Blue Hinox - Lockup",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_4080554254",
+"hash": 140684444,
+"dlc": false,
+"pos": [
+-752,
+-1268
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Boss - Stalnox - Lockup",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Bone_AllDay_73882430",
+"hash": 85906988,
+"dlc": false,
+"pos": [
+-491,
+-1010
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Boss - Stone Talus (Rare) - East Passage",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Senior_1943962273",
+"hash": 1548743336,
+"dlc": false,
+"pos": [
+-137,
+-956
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Boss - Stone Talus (Rare) - Castle Town Prison",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Senior_3869714669",
+"hash": 4195548378,
+"dlc": false,
+"pos": [
+-769,
+-804
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Boss - Stone Talus (Luminous) - Outpost Ruins",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Middle_2367737901",
+"hash": 419049904,
+"dlc": false,
+"pos": [
+-177,
+1772
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Boss - Stone Talus (Luminous) - Kolomo Garrison Ruins",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Middle_3812413946",
+"hash": 2762867923,
+"dlc": false,
+"pos": [
+-515,
+1182
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Boss - Blue Hinox - Korok Forest",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_2530315670",
+"hash": 3149310269,
+"dlc": false,
+"pos": [
+342,
+-3116
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Boss - Stone Talus (Luminous) - Rauru Settlement Ruins",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Middle_853217538",
+"hash": 3829030124,
+"dlc": false,
+"pos": [
+772,
+-1014
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Boss - Stalnox - Hyrule Forest Park",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Bone_1287559097",
+"hash": 988782675,
+"dlc": false,
+"pos": [
+256,
+-914
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Boss - Blue Hinox - Orsedd Bridge",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_1266282060",
+"hash": 1507688503,
+"dlc": false,
+"pos": [
+626,
+-306
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Boss - Blue Hinox - Wetland Stable",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_3744176720",
+"hash": 679518904,
+"dlc": false,
+"pos": [
+421,
+330
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Boss - Stone Talus - Deya Village Ruins",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Junior_481698249",
+"hash": 1496937942,
+"dlc": false,
+"pos": [
+359,
+1904
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Boss - Stone Talus - Dueling Peaks Tower #1",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Junior_4234397911",
+"hash": 3347439190,
+"dlc": false,
+"pos": [
+705,
+1472
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Boss - Stone Talus - Dueling Peaks Tower #2",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Junior_1450825465",
+"hash": 2541521368,
+"dlc": false,
+"pos": [
+1187,
+1643
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Boss - Stalnox - Mounted Archery Camp",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Bone_2974080467",
+"hash": 4001440551,
+"dlc": false,
+"pos": [
+100,
+3371
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Boss - Igneo Talus - Abandoned North Mine",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Fire_2080410037",
+"hash": 3884551661,
+"dlc": false,
+"pos": [
+1336,
+-3043
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Boss - Igneo Talus - Southern Mine",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Fire_2112489205",
+"hash": 3466418390,
+"dlc": false,
+"pos": [
+1796,
+-1747
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Boss - Hinox - Lanayru Tower",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Junior_1602515170",
+"hash": 3609344324,
+"dlc": false,
+"pos": [
+1969,
+97
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Boss - Stone Talus - Kakariko Bridge",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Junior_2009332164",
+"hash": 1197685719,
+"dlc": false,
+"pos": [
+1466,
+1329
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Boss - Stone Talus - Spring of Courage",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Junior_3873221297",
+"hash": 1167196785,
+"dlc": false,
+"pos": [
+1257,
+2177
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Boss - Stalnox - Little Twin Bridge",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Bone_1698864303",
+"hash": 2153574898,
+"dlc": false,
+"pos": [
+1940,
+2396
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Boss - Hinox - Spring of Courage",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Junior_1903632265",
+"hash": 2757271489,
+"dlc": false,
+"pos": [
+1331,
+2624
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Boss - Blue Hinox - Guchini Plain Barrows",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_3272527560",
+"hash": 57503303,
+"dlc": false,
+"pos": [
+1031,
+3496
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Boss - Stone Talus - Lakeside Stable",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Junior_3817875409",
+"hash": 2740780632,
+"dlc": false,
+"pos": [
+1392,
+3728
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Boss - Stone Talus - Floria Bridge",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Junior_4097205930",
+"hash": 1613749198,
+"dlc": false,
+"pos": [
+1691,
+3336
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Boss - Hinox - Faron Tower",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Junior_4099815924",
+"hash": 2546906721,
+"dlc": false,
+"pos": [
+1493,
+3092
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Boss - Igneo Talus - Gut Check Rock",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Fire_R_667761767",
+"hash": 69842114,
+"dlc": true,
+"pos": [
+2160,
+-3190
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Boss - Black Hinox - Gut Check Rock",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Senior_3410381997",
+"hash": 1812663512,
+"dlc": false,
+"pos": [
+2917,
+-3561
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Boss - Igneo Talus - Divine Beast Vah Rudania",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Fire_4143112243",
+"hash": 717699507,
+"dlc": false,
+"pos": [
+2146,
+-3012
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Boss - Igneo Talus - Bridge of Eldin #1",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Fire_3180486693",
+"hash": 3460603676,
+"dlc": false,
+"pos": [
+2142,
+-2178
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Boss - Igneo Talus - Bridge of Eldin #2",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Fire_1372356658",
+"hash": 1946814127,
+"dlc": false,
+"pos": [
+2373,
+-1999
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Boss - Blue Hinox - Luto's Crossing",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_2083136285",
+"hash": 1223030688,
+"dlc": false,
+"pos": [
+2931,
+-298
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Boss - Black Hinox - Inogo Bridge",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Senior_3741497810",
+"hash": 3915384453,
+"dlc": false,
+"pos": [
+2485,
+-134
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Boss - Blue Hinox - Lanayru Road - East Gate",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_3572226454",
+"hash": 4013402558,
+"dlc": false,
+"pos": [
+2991,
+788
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Boss - Hinox - Lanayru Promenade",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Junior_1833514674",
+"hash": 2374392696,
+"dlc": false,
+"pos": [
+2415,
+1178
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Boss - Stone Talus - Fort Hateno",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Junior_3688513041",
+"hash": 4187099712,
+"dlc": false,
+"pos": [
+2528,
+1904
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Boss - Blue Hinox - Lurelin Village",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_936329231",
+"hash": 1268630106,
+"dlc": false,
+"pos": [
+2694,
+2968
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Boss - Hinox - Hateno Tower",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Junior_3337886442",
+"hash": 623159863,
+"dlc": false,
+"pos": [
+2768,
+2712
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Boss - Black Hinox - Hateno Tower",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Senior_3785639248",
+"hash": 3541827809,
+"dlc": false,
+"pos": [
+2421,
+2783
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Boss - Stalnox - Floria Bridge",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Bone_3700264996",
+"hash": 3000404406,
+"dlc": false,
+"pos": [
+2079,
+3451
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Boss - Black Hinox - Spring of Power",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Senior_1028264440",
+"hash": 3906085158,
+"dlc": false,
+"pos": [
+3489,
+-3336
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Boss - Blue Hinox - Akkala Parade Ground Ruins",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_1384742674",
+"hash": 1131766327,
+"dlc": false,
+"pos": [
+3289,
+-1256
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Boss - Stone Talus (Luminous) - Divine Beast Vah Ruta",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Middle_1063952470",
+"hash": 2349187973,
+"dlc": false,
+"pos": [
+3992,
+-159
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Boss - Blue Hinox - East Reservoir Lake #1",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_3831867213",
+"hash": 3120075864,
+"dlc": false,
+"pos": [
+3526,
+365
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Boss - Blue Hinox - East Reservoir Lake #2",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_3706280648",
+"hash": 1136214603,
+"dlc": false,
+"pos": [
+4442,
+351
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Boss - Stone Talus - Hateno Village",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Junior_139564765",
+"hash": 242406445,
+"dlc": false,
+"pos": [
+3199,
+1904
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Boss - Hinox - Lanayru Road - East Gate",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Junior_3350013125",
+"hash": 1048870366,
+"dlc": false,
+"pos": [
+3251,
+1332
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Boss - Hinox - Palmorae Ruins",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Junior_373348007",
+"hash": 1741794887,
+"dlc": false,
+"pos": [
+3210,
+2996
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Boss - Stone Talus - Palmorae Ruins",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Junior_3707687090",
+"hash": 218866700,
+"dlc": false,
+"pos": [
+3273,
+3410
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Boss - Stalnox - East Akkala Stable",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Bone_2519547405",
+"hash": 531839701,
+"dlc": false,
+"pos": [
+4147,
+-2225
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Boss - Stone Talus (Luminous) - Hateno Ancient Tech Lab",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Golem_Middle_3529818719",
+"hash": 2667328313,
+"dlc": false,
+"pos": [
+4558,
+2465
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Boss - Blue Hinox - Eventide Island",
+"category": "Boss",
+"flag": "MainField_IsDefeat_Enemy_Giant_Middle_1925665429",
+"hash": 3454343999,
+"dlc": false,
+"pos": [
+4537,
+3702
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover To Quomo Shrine",
+"category": "Location",
+"flag": "Location_Dungeon118",
+"hash": 2305241297,
+"dlc": false,
+"pos": [
+-4022,
+-3712
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Hia Miu Shrine",
+"category": "Location",
+"flag": "Location_Dungeon088",
+"hash": 1499980207,
+"dlc": false,
+"pos": [
+-4446,
+-3802
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Maka Rah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon051",
+"hash": 2501191494,
+"dlc": false,
+"pos": [
+-4059,
+-2508
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Voo Lota Shrine",
+"category": "Location",
+"flag": "Location_Dungeon012",
+"hash": 1752216568,
+"dlc": false,
+"pos": [
+-4015,
+-1722
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Kah Okeo Shrine",
+"category": "Location",
+"flag": "Location_Dungeon059",
+"hash": 2614013812,
+"dlc": false,
+"pos": [
+-4121,
+-414
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Kema Kosassa Shrine",
+"category": "Location",
+"flag": "Location_Dungeon085",
+"hash": 668376338,
+"dlc": false,
+"pos": [
+-4657,
+905
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Discover Kema Zoos Shrine",
+"category": "Location",
+"flag": "Location_Dungeon063",
+"hash": 1345721769,
+"dlc": false,
+"pos": [
+-4674,
+1969
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Takama Shiri Shrine",
+"category": "Location",
+"flag": "Location_Dungeon134",
+"hash": 3001491064,
+"dlc": true,
+"pos": [
+-4894,
+2156
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Tho Kayu Shrine",
+"category": "Location",
+"flag": "Location_Dungeon094",
+"hash": 1238015173,
+"dlc": false,
+"pos": [
+-4798,
+2800
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Hawa Koth Shrine",
+"category": "Location",
+"flag": "Location_Dungeon003",
+"hash": 107786799,
+"dlc": false,
+"pos": [
+-4847,
+3774
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Mozo Shenno Shrine",
+"category": "Location",
+"flag": "Location_Dungeon087",
+"hash": 3386440766,
+"dlc": false,
+"pos": [
+-3627,
+-3038
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Flight Range",
+"category": "Location",
+"flag": "Location_ValleyVillage",
+"hash": 525058204,
+"dlc": false,
+"pos": [
+-3852,
+-2289
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Sha Warvo Shrine",
+"category": "Location",
+"flag": "Location_Dungeon053",
+"hash": 2065385066,
+"dlc": false,
+"pos": [
+-3822,
+-2207
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Noe Rajee Shrine",
+"category": "Location",
+"flag": "Location_Dungeon127",
+"hash": 854949507,
+"dlc": true,
+"pos": [
+-3821,
+-2311
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Divine Beast Vah Medoh #1",
+"category": "Location",
+"flag": "Location_RemainsWind",
+"hash": 4076909179,
+"dlc": false,
+"pos": [
+-3620,
+-2110
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Rito Village",
+"category": "Location",
+"flag": "Location_Rito",
+"hash": 2724386324,
+"dlc": false,
+"pos": [
+-3618,
+-1808
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Rito Stable",
+"category": "Location",
+"flag": "Location_RitoHatago",
+"hash": 2034441432,
+"dlc": false,
+"pos": [
+-3256,
+-1758
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Akh Va'quot Shrine",
+"category": "Location",
+"flag": "Location_Dungeon035",
+"hash": 3290580185,
+"dlc": false,
+"pos": [
+-3656,
+-1758
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Bareeda Naag Shrine",
+"category": "Location",
+"flag": "Location_Dungeon008",
+"hash": 2445175719,
+"dlc": false,
+"pos": [
+-3609,
+-1516
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Tena Ko'sah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon083",
+"hash": 3467982887,
+"dlc": false,
+"pos": [
+-3466,
+-447
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Tabantha Tower",
+"category": "Location",
+"flag": "Location_MapTower02",
+"hash": 3657172818,
+"dlc": false,
+"pos": [
+-3614,
+-990
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Keeha Yoog Shrine",
+"category": "Location",
+"flag": "Location_Dungeon100",
+"hash": 2661779874,
+"dlc": false,
+"pos": [
+-3852,
+716
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Discover Kihiro Moh Shrine",
+"category": "Location",
+"flag": "Location_Dungeon121",
+"hash": 3684096950,
+"dlc": true,
+"pos": [
+-3392,
+1347
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Gerudo Tower",
+"category": "Location",
+"flag": "Location_MapTower03",
+"hash": 2935699396,
+"dlc": false,
+"pos": [
+-3666,
+1829
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Discover Kuh Takkar Shrine",
+"category": "Location",
+"flag": "Location_Dungeon043",
+"hash": 1644197675,
+"dlc": false,
+"pos": [
+-3084,
+1222
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Discover Sho Dantu Shrine",
+"category": "Location",
+"flag": "Location_Dungeon036",
+"hash": 1563104611,
+"dlc": false,
+"pos": [
+-3911,
+1653
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Discover Sasa Kai Shrine",
+"category": "Location",
+"flag": "Location_Dungeon076",
+"hash": 961007719,
+"dlc": false,
+"pos": [
+-3560,
+1954
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Discover Yiga Clan Hideout",
+"category": "Location",
+"flag": "Location_Assassin",
+"hash": 3129975788,
+"dlc": false,
+"pos": [
+-3592,
+1380
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Gerudo Town",
+"category": "Location",
+"flag": "Location_Gerudo",
+"hash": 2120926480,
+"dlc": false,
+"pos": [
+-3835,
+2915
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Kara Kara Bazaar",
+"category": "Location",
+"flag": "Location_Oasis",
+"hash": 262648703,
+"dlc": false,
+"pos": [
+-3238,
+2558
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Dako Tah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon032",
+"hash": 1514590586,
+"dlc": false,
+"pos": [
+-3317,
+2163
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Daqo Chisay Shrine",
+"category": "Location",
+"flag": "Location_Dungeon060",
+"hash": 3376366611,
+"dlc": false,
+"pos": [
+-3816,
+2819
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Raqa Zunzo Shrine",
+"category": "Location",
+"flag": "Location_Dungeon093",
+"hash": 3618507110,
+"dlc": false,
+"pos": [
+-3810,
+3127
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Shada Naw Shrine",
+"category": "Location",
+"flag": "Location_Dungeon046",
+"hash": 308970404,
+"dlc": false,
+"pos": [
+-2998,
+-3221
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Kiah Toza Shrine",
+"category": "Location",
+"flag": "Location_Dungeon128",
+"hash": 2722784018,
+"dlc": true,
+"pos": [
+-2156,
+-3188
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Rok Uwog Shrine",
+"category": "Location",
+"flag": "Location_Dungeon018",
+"hash": 2292538086,
+"dlc": false,
+"pos": [
+-2377,
+-3225
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Lanno Kooh Shrine",
+"category": "Location",
+"flag": "Location_Dungeon104",
+"hash": 2580172219,
+"dlc": false,
+"pos": [
+-2637,
+-2061
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Hebra Tower",
+"category": "Location",
+"flag": "Location_MapTower01",
+"hash": 1089820392,
+"dlc": false,
+"pos": [
+-2173,
+-2034
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Gee Ha'rah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon052",
+"hash": 203192060,
+"dlc": false,
+"pos": [
+-2380,
+-2255
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Goma Asaagh Shrine",
+"category": "Location",
+"flag": "Location_Dungeon086",
+"hash": 3202337960,
+"dlc": false,
+"pos": [
+-2793,
+-2882
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Dunba Taag Shrine",
+"category": "Location",
+"flag": "Location_Dungeon055",
+"hash": 2457396063,
+"dlc": false,
+"pos": [
+-2832,
+-1577
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Shira Gomar Shrine",
+"category": "Location",
+"flag": "Location_Dungeon129",
+"hash": 3578614660,
+"dlc": true,
+"pos": [
+-2377,
+-1384
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Tabantha Bridge Stable",
+"category": "Location",
+"flag": "Location_TabantaBridgeHatago",
+"hash": 1660942948,
+"dlc": false,
+"pos": [
+-2932,
+-548
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Shae Loya Shrine",
+"category": "Location",
+"flag": "Location_Dungeon037",
+"hash": 707536373,
+"dlc": false,
+"pos": [
+-2931,
+-433
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Toh Yahsa Shrine",
+"category": "Location",
+"flag": "Location_Dungeon021",
+"hash": 3662983553,
+"dlc": false,
+"pos": [
+-2269,
+-901
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Mogg Latan Shrine",
+"category": "Location",
+"flag": "Location_Dungeon058",
+"hash": 3972636642,
+"dlc": false,
+"pos": [
+-2298,
+462
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Mijah Rokee Shrine",
+"category": "Location",
+"flag": "Location_Dungeon078",
+"hash": 3741318496,
+"dlc": false,
+"pos": [
+-2744,
+226
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Joloo Nah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon030",
+"hash": 3024662614,
+"dlc": false,
+"pos": [
+-2004,
+1675
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Discover Gerudo Canyon Stable",
+"category": "Location",
+"flag": "Location_GerudoHatago",
+"hash": 2226476839,
+"dlc": false,
+"pos": [
+-2804,
+2226
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Wasteland Tower",
+"category": "Location",
+"flag": "Location_MapTower04",
+"hash": 815768167,
+"dlc": false,
+"pos": [
+-2307,
+2437
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Kay Noh Shrine",
+"category": "Location",
+"flag": "Location_Dungeon010",
+"hash": 2256458452,
+"dlc": false,
+"pos": [
+-2810,
+2300
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Divine Beast Vah Naboris #1",
+"category": "Location",
+"flag": "Location_RemainsElectric",
+"hash": 418983810,
+"dlc": false,
+"pos": [
+-2760,
+3751
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Korsh O'hu Shrine",
+"category": "Location",
+"flag": "Location_Dungeon110",
+"hash": 2277292259,
+"dlc": false,
+"pos": [
+-2689,
+2812
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Keive Tala Shrine",
+"category": "Location",
+"flag": "Location_Dungeon133",
+"hash": 746818523,
+"dlc": true,
+"pos": [
+-2340,
+3901
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Misae Suma Shrine",
+"category": "Location",
+"flag": "Location_Dungeon107",
+"hash": 12786689,
+"dlc": false,
+"pos": [
+-2970,
+3781
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Sha Gehma Shrine",
+"category": "Location",
+"flag": "Location_Dungeon062",
+"hash": 657532223,
+"dlc": false,
+"pos": [
+-1672,
+-3759
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Snowfield Stable",
+"category": "Location",
+"flag": "Location_TabantaHatago",
+"hash": 3977462269,
+"dlc": false,
+"pos": [
+-1655,
+-2572
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Rin Oyaa Shrine",
+"category": "Location",
+"flag": "Location_Dungeon042",
+"hash": 352798653,
+"dlc": false,
+"pos": [
+-1720,
+-2555
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Forgotten Temple",
+"category": "Location",
+"flag": "Location_KingValley",
+"hash": 505908581,
+"dlc": false,
+"pos": [
+-1389,
+-2308
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Rona Kachta Shrine",
+"category": "Location",
+"flag": "Location_Dungeon115",
+"hash": 4158016620,
+"dlc": false,
+"pos": [
+-1089,
+-2661
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Serenne Stable",
+"category": "Location",
+"flag": "Location_HyruleWestHatago",
+"hash": 3400678767,
+"dlc": false,
+"pos": [
+-1559,
+-1799
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Maag No'rah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon092",
+"hash": 2695444976,
+"dlc": false,
+"pos": [
+-1940,
+-1459
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Monya Toma Shrine",
+"category": "Location",
+"flag": "Location_Dungeon011",
+"hash": 4051296834,
+"dlc": false,
+"pos": [
+-1489,
+-1474
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Zalta Wa Shrine",
+"category": "Location",
+"flag": "Location_Dungeon004",
+"hash": 2550671244,
+"dlc": false,
+"pos": [
+-1433,
+-593
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Ridgeland Tower",
+"category": "Location",
+"flag": "Location_MapTower15",
+"hash": 1585685424,
+"dlc": false,
+"pos": [
+-1755,
+-774
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Sheem Dagoze Shrine",
+"category": "Location",
+"flag": "Location_Dungeon020",
+"hash": 2907930903,
+"dlc": false,
+"pos": [
+-1892,
+91
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Shrine of Resurrection",
+"category": "Location",
+"flag": "Location_StartPoint",
+"hash": 3288970722,
+"dlc": false,
+"pos": [
+-1102,
+1880
+],
+"plateau": true,
+"region": 6
+},
+{
+"name": "Discover Outskirt Stable",
+"category": "Location",
+"flag": "Location_HyruleDepthHatago",
+"hash": 819783480,
+"dlc": false,
+"pos": [
+-1449,
+1269
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Hyrule Kingdom",
+"category": "Location",
+"flag": "Location_HyruleGround",
+"hash": 694762709,
+"dlc": false,
+"pos": [
+-1388,
+1539
+],
+"plateau": true,
+"region": 6
+},
+{
+"name": "Discover Rota Ooh Shrine",
+"category": "Location",
+"flag": "Location_Dungeon027",
+"hash": 859247796,
+"dlc": false,
+"pos": [
+-1562,
+1310
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Dah Kaso Shrine",
+"category": "Location",
+"flag": "Location_Dungeon072",
+"hash": 1042945150,
+"dlc": false,
+"pos": [
+-1696,
+1701
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Keh Namut Shrine",
+"category": "Location",
+"flag": "Location_Dungeon065",
+"hash": 3109400732,
+"dlc": false,
+"pos": [
+-1435,
+1991
+],
+"plateau": true,
+"region": 6
+},
+{
+"name": "Discover Etsu Korima Shrine",
+"category": "Location",
+"flag": "Location_Dungeon122",
+"hash": 1117751820,
+"dlc": true,
+"pos": [
+-1216,
+2111
+],
+"plateau": true,
+"region": 6
+},
+{
+"name": "Discover Jee Noh Shrine",
+"category": "Location",
+"flag": "Location_Dungeon001",
+"hash": 3898790659,
+"dlc": false,
+"pos": [
+-1793,
+2422
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Suma Sahma Shrine",
+"category": "Location",
+"flag": "Location_Dungeon090",
+"hash": 1319590108,
+"dlc": false,
+"pos": [
+-1418,
+3449
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Dila Maag Shrine",
+"category": "Location",
+"flag": "Location_Dungeon103",
+"hash": 128899096,
+"dlc": false,
+"pos": [
+-1795,
+3464
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Qaza Tokki Shrine",
+"category": "Location",
+"flag": "Location_Dungeon116",
+"hash": 1860115926,
+"dlc": false,
+"pos": [
+-822,
+-3535
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Daag Chokah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon098",
+"hash": 1081921774,
+"dlc": false,
+"pos": [
+-26,
+-2458
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Saas Ko'sah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon089",
+"hash": 778096953,
+"dlc": false,
+"pos": [
+-148,
+-1159
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Noya Neha Shrine",
+"category": "Location",
+"flag": "Location_Dungeon074",
+"hash": 3611930955,
+"dlc": false,
+"pos": [
+-952,
+-624
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Katah Chuki Shrine",
+"category": "Location",
+"flag": "Location_Dungeon073",
+"hash": 1227695336,
+"dlc": false,
+"pos": [
+-636,
+-344
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Hyrule Castle",
+"category": "Location",
+"flag": "Location_HyruleCastle",
+"hash": 3414442901,
+"dlc": false,
+"pos": [
+-254,
+-611
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Kaam Ya'tak Shrine",
+"category": "Location",
+"flag": "Location_Dungeon040",
+"hash": 4211680913,
+"dlc": false,
+"pos": [
+-968,
+717
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Central Tower",
+"category": "Location",
+"flag": "Location_MapTower06",
+"hash": 3734094667,
+"dlc": false,
+"pos": [
+-789,
+442
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Ja Baij Shrine",
+"category": "Location",
+"flag": "Location_Dungeon041",
+"hash": 2349733383,
+"dlc": false,
+"pos": [
+-448,
+1990
+],
+"plateau": true,
+"region": 6
+},
+{
+"name": "Discover Oman Au Shrine",
+"category": "Location",
+"flag": "Location_Dungeon038",
+"hash": 3130210404,
+"dlc": false,
+"pos": [
+-672,
+1514
+],
+"plateau": true,
+"region": 6
+},
+{
+"name": "Discover Rohta Chigah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon123",
+"hash": 899201690,
+"dlc": true,
+"pos": [
+-518,
+1799
+],
+"plateau": true,
+"region": 6
+},
+{
+"name": "Discover Yowaka Ita Shrine",
+"category": "Location",
+"flag": "Location_Dungeon120",
+"hash": 2895244064,
+"dlc": true,
+"pos": [
+-942,
+1672
+],
+"plateau": true,
+"region": 6
+},
+{
+"name": "Discover Great Plateau Tower",
+"category": "Location",
+"flag": "Location_MapTower07",
+"hash": 2845242333,
+"dlc": false,
+"pos": [
+-560,
+1695
+],
+"plateau": true,
+"region": 6
+},
+{
+"name": "Discover Ruvo Korbah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon135",
+"hash": 3319803630,
+"dlc": true,
+"pos": [
+-834,
+2145
+],
+"plateau": true,
+"region": 6
+},
+{
+"name": "Discover Lake Tower",
+"category": "Location",
+"flag": "Location_MapTower09",
+"hash": 1311694554,
+"dlc": false,
+"pos": [
+-32,
+2962
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Owa Daim Shrine",
+"category": "Location",
+"flag": "Location_Dungeon009",
+"hash": 3870907185,
+"dlc": false,
+"pos": [
+-925,
+2320
+],
+"plateau": true,
+"region": 6
+},
+{
+"name": "Discover Ya Naga Shrine",
+"category": "Location",
+"flag": "Location_Dungeon068",
+"hash": 3353660449,
+"dlc": false,
+"pos": [
+-329,
+2600
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Ishto Soh Shrine",
+"category": "Location",
+"flag": "Location_Dungeon069",
+"hash": 2967731383,
+"dlc": false,
+"pos": [
+-986,
+3565
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Ketoh Wawai Shrine",
+"category": "Location",
+"flag": "Location_Dungeon108",
+"hash": 2424045968,
+"dlc": false,
+"pos": [
+284,
+-3120
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Korok Forest",
+"category": "Location",
+"flag": "Location_Cokiri",
+"hash": 1654508868,
+"dlc": false,
+"pos": [
+428,
+-2137
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Keo Ruug Shrine",
+"category": "Location",
+"flag": "Location_Dungeon022",
+"hash": 1130225723,
+"dlc": false,
+"pos": [
+471,
+-2168
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Maag Halan Shrine",
+"category": "Location",
+"flag": "Location_Dungeon106",
+"hash": 2009345175,
+"dlc": false,
+"pos": [
+837,
+-2419
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Woodland Tower",
+"category": "Location",
+"flag": "Location_MapTower05",
+"hash": 1201181425,
+"dlc": false,
+"pos": [
+884,
+-1606
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Kuhn Sidajj Shrine",
+"category": "Location",
+"flag": "Location_Dungeon095",
+"hash": 1053666387,
+"dlc": false,
+"pos": [
+18,
+-1944
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Namika Ozz Shrine",
+"category": "Location",
+"flag": "Location_Dungeon079",
+"hash": 2851655158,
+"dlc": false,
+"pos": [
+760,
+-821
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Wetland Stable",
+"category": "Location",
+"flag": "Location_NorthHatelHatago",
+"hash": 1552970068,
+"dlc": false,
+"pos": [
+888,
+174
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Kaya Wan Shrine",
+"category": "Location",
+"flag": "Location_Dungeon049",
+"hash": 2195037749,
+"dlc": false,
+"pos": [
+825,
+188
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Hila Rao Shrine",
+"category": "Location",
+"flag": "Location_Dungeon029",
+"hash": 3566156211,
+"dlc": false,
+"pos": [
+854,
+839
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Riverside Stable",
+"category": "Location",
+"flag": "Location_RiverSideHatago",
+"hash": 2735931486,
+"dlc": false,
+"pos": [
+339,
+1095
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Wahgo Katta Shrine",
+"category": "Location",
+"flag": "Location_Dungeon057",
+"hash": 2088141427,
+"dlc": false,
+"pos": [
+346,
+1008
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Bosh Kala Shrine",
+"category": "Location",
+"flag": "Location_Dungeon007",
+"hash": 16873014,
+"dlc": false,
+"pos": [
+87,
+1658
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Pumaag Nitae Shrine",
+"category": "Location",
+"flag": "Location_Dungeon071",
+"hash": 2804106692,
+"dlc": false,
+"pos": [
+559,
+2991
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Shae Katha Shrine",
+"category": "Location",
+"flag": "Location_Dungeon113",
+"hash": 515238233,
+"dlc": false,
+"pos": [
+870,
+2330
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Highland Stable",
+"category": "Location",
+"flag": "Location_FaronHatago002",
+"hash": 873399033,
+"dlc": false,
+"pos": [
+530,
+3451
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Ka'o Makagh Shrine",
+"category": "Location",
+"flag": "Location_Dungeon054",
+"hash": 3850359753,
+"dlc": false,
+"pos": [
+523,
+3525
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Shoqa Tatone Shrine",
+"category": "Location",
+"flag": "Location_Dungeon080",
+"hash": 1471965597,
+"dlc": false,
+"pos": [
+95,
+3841
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Shora Hah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon028",
+"hash": 2743601445,
+"dlc": false,
+"pos": [
+1536,
+-3117
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Goron City",
+"category": "Location",
+"flag": "Location_Goron",
+"hash": 3952488165,
+"dlc": false,
+"pos": [
+1685,
+-2467
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Shae Mo'sah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon026",
+"hash": 1144005666,
+"dlc": false,
+"pos": [
+1757,
+-2562
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Abandoned North Mine",
+"category": "Location",
+"flag": "Location_Mine",
+"hash": 4209017368,
+"dlc": false,
+"pos": [
+1644,
+-2797
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Woodland Stable",
+"category": "Location",
+"flag": "Location_ForestHatago",
+"hash": 1121513915,
+"dlc": false,
+"pos": [
+1066,
+-1142
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Southern Mine",
+"category": "Location",
+"flag": "Location_SouthMine",
+"hash": 3639712298,
+"dlc": false,
+"pos": [
+1658,
+-1974
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Mirro Shaz Shrine",
+"category": "Location",
+"flag": "Location_Dungeon056",
+"hash": 192000741,
+"dlc": false,
+"pos": [
+1231,
+-1213
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Qua Raym Shrine",
+"category": "Location",
+"flag": "Location_Dungeon067",
+"hash": 1465635248,
+"dlc": false,
+"pos": [
+1820,
+-1518
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Sheh Rata Shrine",
+"category": "Location",
+"flag": "Location_Dungeon023",
+"hash": 878366893,
+"dlc": false,
+"pos": [
+1509,
+-377
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Daka Tuss Shrine",
+"category": "Location",
+"flag": "Location_Dungeon033",
+"hash": 759292396,
+"dlc": false,
+"pos": [
+1602,
+463
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Ta'loh Naeg Shrine",
+"category": "Location",
+"flag": "Location_Dungeon099",
+"hash": 930865272,
+"dlc": false,
+"pos": [
+1841,
+891
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Kakariko Village",
+"category": "Location",
+"flag": "Location_Kakariko",
+"hash": 3635913186,
+"dlc": false,
+"pos": [
+1806,
+985
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Dueling Peaks Tower",
+"category": "Location",
+"flag": "Location_MapTower08",
+"hash": 959049292,
+"dlc": false,
+"pos": [
+1017,
+1714
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Shee Venath Shrine",
+"category": "Location",
+"flag": "Location_Dungeon044",
+"hash": 4234470024,
+"dlc": false,
+"pos": [
+1245,
+1850
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Shee Vaneer Shrine",
+"category": "Location",
+"flag": "Location_Dungeon017",
+"hash": 404375415,
+"dlc": false,
+"pos": [
+1266,
+1939
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Ha Dahamar Shrine",
+"category": "Location",
+"flag": "Location_Dungeon045",
+"hash": 2338574878,
+"dlc": false,
+"pos": [
+1663,
+1922
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Ree Dahee Shrine",
+"category": "Location",
+"flag": "Location_Dungeon047",
+"hash": 1701688114,
+"dlc": false,
+"pos": [
+1273,
+1844
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Dueling Peaks Stable",
+"category": "Location",
+"flag": "Location_FaronHatago000",
+"hash": 3657524181,
+"dlc": false,
+"pos": [
+1761,
+1926
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Toto Sah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon015",
+"hash": 4128515675,
+"dlc": false,
+"pos": [
+1847,
+2474
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Shoda Sah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon061",
+"hash": 3191370885,
+"dlc": false,
+"pos": [
+1790,
+2993
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Lakeside Stable",
+"category": "Location",
+"flag": "Location_FaronHatago001",
+"hash": 2902872899,
+"dlc": false,
+"pos": [
+1552,
+3538
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Shai Utoh Shrine",
+"category": "Location",
+"flag": "Location_Dungeon050",
+"hash": 3792836560,
+"dlc": false,
+"pos": [
+1586,
+3614
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Faron Tower",
+"category": "Location",
+"flag": "Location_MapTower14",
+"hash": 696554278,
+"dlc": false,
+"pos": [
+1331,
+3274
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Kamia Omuna Shrine",
+"category": "Location",
+"flag": "Location_Dungeon130",
+"hash": 3045775969,
+"dlc": true,
+"pos": [
+2129,
+-3229
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Gorae Torr Shrine",
+"category": "Location",
+"flag": "Location_Dungeon091",
+"hash": 966813770,
+"dlc": false,
+"pos": [
+2663,
+-3457
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Sharo Lun Shrine",
+"category": "Location",
+"flag": "Location_Dungeon132",
+"hash": 1535425357,
+"dlc": true,
+"pos": [
+2932,
+-2419
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Daqa Koh Shrine",
+"category": "Location",
+"flag": "Location_Dungeon064",
+"hash": 3461513226,
+"dlc": false,
+"pos": [
+2065,
+-2328
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Kayra Mah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon025",
+"hash": 3711530392,
+"dlc": false,
+"pos": [
+2076,
+-2040
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Divine Beast Vah Rudania #1",
+"category": "Location",
+"flag": "Location_RemainsFire",
+"hash": 2329276234,
+"dlc": false,
+"pos": [
+2454,
+-2561
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Rinu Honika Shrine",
+"category": "Location",
+"flag": "Location_Dungeon131",
+"hash": 3264080631,
+"dlc": true,
+"pos": [
+2242,
+-1996
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Foothill Stable",
+"category": "Location",
+"flag": "Location_DeathMountainHatago",
+"hash": 595217802,
+"dlc": false,
+"pos": [
+2613,
+-1144
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Eldin Tower",
+"category": "Location",
+"flag": "Location_MapTower10",
+"hash": 787044159,
+"dlc": false,
+"pos": [
+2174,
+-1557
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Mo'a Keet Shrine",
+"category": "Location",
+"flag": "Location_Dungeon031",
+"hash": 3276767424,
+"dlc": false,
+"pos": [
+2723,
+-1165
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Sah Dahaj Shrine",
+"category": "Location",
+"flag": "Location_Dungeon002",
+"hash": 1902871225,
+"dlc": false,
+"pos": [
+2666,
+-1580
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Tah Muhl Shrine",
+"category": "Location",
+"flag": "Location_Dungeon000",
+"hash": 2674254741,
+"dlc": false,
+"pos": [
+2301,
+-941
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Soh Kofi Shrine",
+"category": "Location",
+"flag": "Location_Dungeon070",
+"hash": 3492050258,
+"dlc": false,
+"pos": [
+2239,
+-292
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Lanayru Tower",
+"category": "Location",
+"flag": "Location_MapTower12",
+"hash": 3236378131,
+"dlc": false,
+"pos": [
+2258,
+-109
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Lakna Rokee Shrine",
+"category": "Location",
+"flag": "Location_Dungeon112",
+"hash": 1773328847,
+"dlc": false,
+"pos": [
+2040,
+972
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Mezza Lo Shrine",
+"category": "Location",
+"flag": "Location_Dungeon024",
+"hash": 2856207630,
+"dlc": false,
+"pos": [
+2622,
+379
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Divine Beast Vah Ruta #1",
+"category": "Location",
+"flag": "Location_RemainsWater",
+"hash": 1714645139,
+"dlc": false,
+"pos": [
+2971,
+233
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Dow Na'eh Shrine",
+"category": "Location",
+"flag": "Location_Dungeon019",
+"hash": 4288834160,
+"dlc": false,
+"pos": [
+2697,
+1333
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Kam Urog Shrine",
+"category": "Location",
+"flag": "Location_Dungeon014",
+"hash": 2165511885,
+"dlc": false,
+"pos": [
+2502,
+1496
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Hateno Tower",
+"category": "Location",
+"flag": "Location_MapTower13",
+"hash": 3084912261,
+"dlc": false,
+"pos": [
+2736,
+2134
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Tawa Jinn Shrine",
+"category": "Location",
+"flag": "Location_Dungeon111",
+"hash": 4038822005,
+"dlc": false,
+"pos": [
+2637,
+2834
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Yah Rin Shrine",
+"category": "Location",
+"flag": "Location_Dungeon006",
+"hash": 1980122784,
+"dlc": false,
+"pos": [
+2834,
+3312
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Qukah Nata Shrine",
+"category": "Location",
+"flag": "Location_Dungeon096",
+"hash": 2814705129,
+"dlc": false,
+"pos": [
+2008,
+3285
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Zuna Kai Shrine",
+"category": "Location",
+"flag": "Location_Dungeon102",
+"hash": 1890183310,
+"dlc": false,
+"pos": [
+3324,
+-3421
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Tutsuwa Nima Shrine",
+"category": "Location",
+"flag": "Location_Dungeon084",
+"hash": 1355918724,
+"dlc": false,
+"pos": [
+3777,
+-2704
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover South Akkala Stable",
+"category": "Location",
+"flag": "Location_TamourHatago2",
+"hash": 3826719934,
+"dlc": false,
+"pos": [
+3150,
+-1693
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Akkala Tower",
+"category": "Location",
+"flag": "Location_MapTower11",
+"hash": 1508796329,
+"dlc": false,
+"pos": [
+3308,
+-1500
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Dah Hesho Shrine",
+"category": "Location",
+"flag": "Location_Dungeon075",
+"hash": 2689499613,
+"dlc": false,
+"pos": [
+3900,
+-1304
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Ze Kasho Shrine",
+"category": "Location",
+"flag": "Location_Dungeon048",
+"hash": 4124225187,
+"dlc": false,
+"pos": [
+3028,
+-1668
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Tarrey Town",
+"category": "Location",
+"flag": "Location_UMiiVillage",
+"hash": 651882226,
+"dlc": false,
+"pos": [
+3965,
+-1615
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Zora's Domain",
+"category": "Location",
+"flag": "Location_WhiteZora",
+"hash": 4285496036,
+"dlc": false,
+"pos": [
+3272,
+-401
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Ne'ez Yohma Shrine",
+"category": "Location",
+"flag": "Location_Dungeon005",
+"hash": 4010743578,
+"dlc": false,
+"pos": [
+3323,
+-518
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Sato Koda Shrine",
+"category": "Location",
+"flag": "Location_Dungeon124",
+"hash": 2885431097,
+"dlc": true,
+"pos": [
+3104,
+-834
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Mah Eliya Shrine",
+"category": "Location",
+"flag": "Location_Dungeon126",
+"hash": 1173507605,
+"dlc": true,
+"pos": [
+3762,
+-646
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Dagah Keek Shrine",
+"category": "Location",
+"flag": "Location_Dungeon101",
+"hash": 3919624500,
+"dlc": false,
+"pos": [
+3149,
+-417
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Rucco Maag Shrine",
+"category": "Location",
+"flag": "Location_Dungeon016",
+"hash": 1864202209,
+"dlc": false,
+"pos": [
+3334,
+402
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Jitan Sa'mi Shrine",
+"category": "Location",
+"flag": "Location_Dungeon117",
+"hash": 433597760,
+"dlc": false,
+"pos": [
+3883,
+1315
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Hateno Village",
+"category": "Location",
+"flag": "Location_Hateno",
+"hash": 3105801507,
+"dlc": false,
+"pos": [
+3593,
+2122
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Hateno Ancient Tech Lab",
+"category": "Location",
+"flag": "Location_HatenoLabo",
+"hash": 1883933934,
+"dlc": false,
+"pos": [
+3779,
+2126
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Myahm Agana Shrine",
+"category": "Location",
+"flag": "Location_Dungeon039",
+"hash": 3449030898,
+"dlc": false,
+"pos": [
+3388,
+2215
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Lurelin Village",
+"category": "Location",
+"flag": "Location_Taura",
+"hash": 1184224140,
+"dlc": false,
+"pos": [
+3009,
+3478
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Muwo Jeem Shrine",
+"category": "Location",
+"flag": "Location_Dungeon081",
+"hash": 549148939,
+"dlc": false,
+"pos": [
+3657,
+3308
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Kah Yah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon034",
+"hash": 3005576271,
+"dlc": false,
+"pos": [
+3437,
+3317
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Akkala Ancient Tech Lab",
+"category": "Location",
+"flag": "Location_AncientLabo",
+"hash": 3762260647,
+"dlc": false,
+"pos": [
+4516,
+-3165
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Tu Ka'loh Shrine",
+"category": "Location",
+"flag": "Location_Dungeon105",
+"hash": 4006444333,
+"dlc": false,
+"pos": [
+4655,
+-3709
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover East Akkala Stable",
+"category": "Location",
+"flag": "Location_TamourHatago",
+"hash": 381273496,
+"dlc": false,
+"pos": [
+4228,
+-2748
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Katosa Aug Shrine",
+"category": "Location",
+"flag": "Location_Dungeon013",
+"hash": 527926126,
+"dlc": false,
+"pos": [
+4295,
+-2730
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Ritaag Zumo Shrine",
+"category": "Location",
+"flag": "Location_Dungeon109",
+"hash": 3883610374,
+"dlc": false,
+"pos": [
+4525,
+-2128
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Kah Mael Shrine",
+"category": "Location",
+"flag": "Location_Dungeon066",
+"hash": 542957862,
+"dlc": false,
+"pos": [
+4709,
+-1310
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Kee Dafunia Shrine",
+"category": "Location",
+"flag": "Location_Dungeon125",
+"hash": 3707445167,
+"dlc": true,
+"pos": [
+4934,
+-1002
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Ke'nai Shakah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon077",
+"hash": 1312874737,
+"dlc": false,
+"pos": [
+4195,
+-856
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Shai Yota Shrine",
+"category": "Location",
+"flag": "Location_Dungeon114",
+"hash": 2161212666,
+"dlc": false,
+"pos": [
+4245,
+254
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Tahno O'ah Shrine",
+"category": "Location",
+"flag": "Location_Dungeon119",
+"hash": 4267704391,
+"dlc": false,
+"pos": [
+4183,
+1687
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Chaas Qeta Shrine",
+"category": "Location",
+"flag": "Location_Dungeon082",
+"hash": 3115452593,
+"dlc": false,
+"pos": [
+4011,
+2990
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Korgu Chideh Shrine",
+"category": "Location",
+"flag": "Location_Dungeon097",
+"hash": 3502493055,
+"dlc": false,
+"pos": [
+4737,
+3772
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Hebra Great Skeleton",
+"category": "Location",
+"flag": "Location_HeburaFossil",
+"hash": 1000466125,
+"dlc": false,
+"pos": [
+-4017,
+-3684
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Sherfin's Secret Hot Spring",
+"category": "Location",
+"flag": "Location_KingfisherSpa",
+"hash": 3252209964,
+"dlc": false,
+"pos": [
+-4308,
+-3494
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Sturnida Secret Hot Spring",
+"category": "Location",
+"flag": "Location_KumSpa",
+"hash": 2497975584,
+"dlc": false,
+"pos": [
+-4090,
+-2753
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Dragon Bone Mire",
+"category": "Location",
+"flag": "Location_DragonMarsh",
+"hash": 507651319,
+"dlc": false,
+"pos": [
+-4174,
+-1715
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Statue of the Eighth Heroine",
+"category": "Location",
+"flag": "Location_SnowStatue",
+"hash": 2736410794,
+"dlc": false,
+"pos": [
+-4355,
+499
+],
+"plateau": false,
+"region": 2
+},
+{
+"name": "Discover Gerudo Great Skeleton",
+"category": "Location",
+"flag": "Location_GerudoFossil",
+"hash": 2221980581,
+"dlc": false,
+"pos": [
+-4824,
+3716
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Great Fairy Fountain #1",
+"category": "Location",
+"flag": "Location_WeaponCureSpring_04",
+"hash": 3236472523,
+"dlc": false,
+"pos": [
+-4870,
+3824
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Great Fairy Fountain #2",
+"category": "Location",
+"flag": "Location_WeaponCureSpring_03",
+"hash": 1586246504,
+"dlc": false,
+"pos": [
+-3540,
+-747
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Great Fairy Fountain #3",
+"category": "Location",
+"flag": "Location_WeaponCureSpring",
+"hash": 3218941954,
+"dlc": false,
+"pos": [
+1976,
+846
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Great Fairy Fountain #4",
+"category": "Location",
+"flag": "Location_WeaponCureSpring_02",
+"hash": 696976382,
+"dlc": false,
+"pos": [
+4112,
+-1378
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Arbiter's Grounds",
+"category": "Location",
+"flag": "Location_SouthGerudoLegacy",
+"hash": 3638693926,
+"dlc": false,
+"pos": [
+-4151,
+3818
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Goflam's Secret Hot Spring",
+"category": "Location",
+"flag": "Location_FlamingoSpa",
+"hash": 2374599353,
+"dlc": false,
+"pos": [
+-3444,
+-3574
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Hebra Trailhead Lodge",
+"category": "Location",
+"flag": "Location_HeburaLodge",
+"hash": 3027059520,
+"dlc": false,
+"pos": [
+-3572,
+-2276
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Gisa Crater",
+"category": "Location",
+"flag": "Location_TabantaCrater",
+"hash": 2358154241,
+"dlc": false,
+"pos": [
+-3931,
+-1090
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Warbler's Nest",
+"category": "Location",
+"flag": "Location_BrosRock",
+"hash": 2071209971,
+"dlc": false,
+"pos": [
+-3987,
+-1752
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Ancient Columns",
+"category": "Location",
+"flag": "Location_StonePillers",
+"hash": 266856107,
+"dlc": false,
+"pos": [
+-3573,
+-432
+],
+"plateau": false,
+"region": 1
+},
+{
+"name": "Discover Tabantha Great Bridge",
+"category": "Location",
+"flag": "Location_TabantaBridge",
+"hash": 799353726,
+"dlc": false,
+"pos": [
+-3116,
+-581
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Tanagar Canyon Course #1",
+"category": "Location",
+"flag": "Location_GameBitalockGolf",
+"hash": 3703523822,
+"dlc": false,
+"pos": [
+-3119,
+-628
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Northern Icehouse",
+"category": "Location",
+"flag": "Location_IceHouse",
+"hash": 777469858,
+"dlc": false,
+"pos": [
+-3749,
+2289
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Sand-Seal Rally",
+"category": "Location",
+"flag": "Location_GameZarashiRace",
+"hash": 2961175409,
+"dlc": false,
+"pos": [
+-3773,
+3198
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Selmie's Spot",
+"category": "Location",
+"flag": "Location_GameShiledSurf",
+"hash": 333382447,
+"dlc": false,
+"pos": [
+-2964,
+-3140
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Pondo's Lodge",
+"category": "Location",
+"flag": "Location_GameBalling",
+"hash": 3246359944,
+"dlc": false,
+"pos": [
+-2077,
+-2081
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Tabantha Village Ruins",
+"category": "Location",
+"flag": "Location_TabantaVillage",
+"hash": 2569498720,
+"dlc": false,
+"pos": [
+-2320,
+-1918
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Footrace Check-In",
+"category": "Location",
+"flag": "Location_GameMarathon",
+"hash": 3990952779,
+"dlc": false,
+"pos": [
+-2642,
+-1169
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Thundra Plateau",
+"category": "Location",
+"flag": "Location_LightningPlateau",
+"hash": 1703860556,
+"dlc": false,
+"pos": [
+-2229,
+-960
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Gerudo Desert Gateway",
+"category": "Location",
+"flag": "Location_GerudoDesert_Entrance",
+"hash": 1018195085,
+"dlc": false,
+"pos": [
+-2918,
+2322
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover East Gerudo Ruins",
+"category": "Location",
+"flag": "Location_EastGerudoRuins",
+"hash": 1323059506,
+"dlc": false,
+"pos": [
+-2691,
+2890
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Royal Ancient Lab Ruins",
+"category": "Location",
+"flag": "Location_HyruleLabo",
+"hash": 3248177252,
+"dlc": false,
+"pos": [
+-1265,
+-1030
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Maritta Exchange Ruins",
+"category": "Location",
+"flag": "Location_MarritaExchange",
+"hash": 2096616621,
+"dlc": false,
+"pos": [
+-1805,
+-1625
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Carok Bridge",
+"category": "Location",
+"flag": "Location_TotsugeBridge",
+"hash": 2338482506,
+"dlc": false,
+"pos": [
+-1088,
+-475
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Ancient Tree Stump",
+"category": "Location",
+"flag": "Location_BigTree",
+"hash": 2233665734,
+"dlc": false,
+"pos": [
+-1107,
+444
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Sage Temple Ruins",
+"category": "Location",
+"flag": "Location_KaturaCastle",
+"hash": 944751526,
+"dlc": false,
+"pos": [
+-1355,
+233
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Gleeok Bridge",
+"category": "Location",
+"flag": "Location_NishojiBridge",
+"hash": 2033833088,
+"dlc": false,
+"pos": [
+-1305,
+810
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Jeddo Bridge",
+"category": "Location",
+"flag": "Location_LeMarbeBridge",
+"hash": 3551310717,
+"dlc": false,
+"pos": [
+-1690,
+131
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Sanidin Park Ruins",
+"category": "Location",
+"flag": "Location_SojijiPark",
+"hash": 2330389975,
+"dlc": false,
+"pos": [
+-1630,
+688
+],
+"plateau": false,
+"region": 14
+},
+{
+"name": "Discover Aquame Bridge",
+"category": "Location",
+"flag": "Location_KunaiBridge",
+"hash": 3414134523,
+"dlc": false,
+"pos": [
+-1129,
+1017
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Coliseum Ruins",
+"category": "Location",
+"flag": "Location_Corosseo",
+"hash": 4144644213,
+"dlc": false,
+"pos": [
+-1151,
+1262
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Manhala Bridge",
+"category": "Location",
+"flag": "Location_SotonkaBridge",
+"hash": 1190585220,
+"dlc": false,
+"pos": [
+-1605,
+1040
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Digdogg Suspension Bridge",
+"category": "Location",
+"flag": "Location_XekuBridge",
+"hash": 752285057,
+"dlc": false,
+"pos": [
+-1665,
+1542
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Gerudo Canyon Pass",
+"category": "Location",
+"flag": "Location_GerudoCanyon_Entrance",
+"hash": 298455736,
+"dlc": false,
+"pos": [
+-1654,
+2017
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover Great Plateau #1",
+"category": "Location",
+"flag": "Location_HopesPlateau",
+"hash": 2766298647,
+"dlc": false,
+"pos": [
+-1120,
+2140
+],
+"plateau": true,
+"region": 6
+},
+{
+"name": "Discover South Lomei Labyrinth",
+"category": "Location",
+"flag": "Location_NantanCastle",
+"hash": 2204628981,
+"dlc": false,
+"pos": [
+-1795,
+3535
+],
+"plateau": false,
+"region": 3
+},
+{
+"name": "Discover North Lomei Labyrinth",
+"category": "Location",
+"flag": "Location_SaihokuCastle",
+"hash": 2163866886,
+"dlc": false,
+"pos": [
+-825,
+-3412
+],
+"plateau": false,
+"region": 0
+},
+{
+"name": "Discover Sanctum",
+"category": "Location",
+"flag": "Location_HyruleCastle_Hall_0",
+"hash": 4118398232,
+"dlc": false,
+"pos": [
+-254,
+-1063
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Docks",
+"category": "Location",
+"flag": "Location_HyruleCastle_Room_7",
+"hash": 1696008958,
+"dlc": false,
+"pos": [
+-255,
+-1189
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Lockup",
+"category": "Location",
+"flag": "Location_HyruleCastle_Room_5",
+"hash": 2333699026,
+"dlc": false,
+"pos": [
+-444,
+-1062
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Library",
+"category": "Location",
+"flag": "Location_HyruleCastle_Room_3",
+"hash": 1652215527,
+"dlc": false,
+"pos": [
+-158,
+-1067
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover King's Study",
+"category": "Location",
+"flag": "Location_HyruleCastle_Room_9",
+"hash": 2192517113,
+"dlc": false,
+"pos": [
+-172,
+-1121
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Hyrule Castle Town Ruins",
+"category": "Location",
+"flag": "Location_HyruleCastleTown",
+"hash": 1204751586,
+"dlc": false,
+"pos": [
+-255,
+-306
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Sacred Ground Ruins",
+"category": "Location",
+"flag": "Location_CelebrationPark",
+"hash": 1945958513,
+"dlc": false,
+"pos": [
+-254,
+-76
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Moat Bridge",
+"category": "Location",
+"flag": "Location_MasazuBridge",
+"hash": 2828811933,
+"dlc": false,
+"pos": [
+-614,
+-659
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Central Square",
+"category": "Location",
+"flag": "Location_HyruleCentralPlace",
+"hash": 4022625826,
+"dlc": false,
+"pos": [
+-254,
+-386
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Water Reservoir",
+"category": "Location",
+"flag": "Location_HyruleWater",
+"hash": 3546501191,
+"dlc": false,
+"pos": [
+-597,
+-517
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Castle Town Prison",
+"category": "Location",
+"flag": "Location_Execution",
+"hash": 2478980063,
+"dlc": false,
+"pos": [
+-682,
+-841
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Princess Zelda's Study",
+"category": "Location",
+"flag": "Location_HyruleCastle_Room_8",
+"hash": 4121433967,
+"dlc": false,
+"pos": [
+-384,
+-983
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Observation Room",
+"category": "Location",
+"flag": "Location_HyruleCastle_Room_0",
+"hash": 4218658653,
+"dlc": false,
+"pos": [
+-254,
+-769
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Princess Zelda's Room",
+"category": "Location",
+"flag": "Location_HyruleCastle_Room_6",
+"hash": 303053416,
+"dlc": false,
+"pos": [
+-320,
+-996
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Guards' Chamber",
+"category": "Location",
+"flag": "Location_HyruleCastle_Room_2",
+"hash": 360578673,
+"dlc": false,
+"pos": [
+-369,
+-847
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Dining Hall",
+"category": "Location",
+"flag": "Location_HyruleCastle_Room_1",
+"hash": 2356457419,
+"dlc": false,
+"pos": [
+-116,
+-837
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Second Gatehouse",
+"category": "Location",
+"flag": "Location_HyruleCastle_Hall_1",
+"hash": 2189358478,
+"dlc": false,
+"pos": [
+-170,
+-850
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover First Gatehouse",
+"category": "Location",
+"flag": "Location_HyruleCastle_Hall_2",
+"hash": 460825652,
+"dlc": false,
+"pos": [
+-363,
+-813
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover East Passage",
+"category": "Location",
+"flag": "Location_HyruleCastle_Room_10",
+"hash": 4175540406,
+"dlc": false,
+"pos": [
+-112,
+-978
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover West Passage",
+"category": "Location",
+"flag": "Location_HyruleCastle_Room_11",
+"hash": 2414247968,
+"dlc": false,
+"pos": [
+-470,
+-851
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Mabe Village Ruins",
+"category": "Location",
+"flag": "Location_RonronCity",
+"hash": 2399564419,
+"dlc": false,
+"pos": [
+-58,
+174
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Hyrule Garrison Ruins",
+"category": "Location",
+"flag": "Location_HyruleGarrison",
+"hash": 91654966,
+"dlc": false,
+"pos": [
+-588,
+574
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Exchange Ruins",
+"category": "Location",
+"flag": "Location_CentralExchange",
+"hash": 4105639798,
+"dlc": false,
+"pos": [
+-744,
+868
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Outpost Ruins",
+"category": "Location",
+"flag": "Location_PostTownRuin",
+"hash": 1667293999,
+"dlc": false,
+"pos": [
+-247,
+1675
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Kolomo Garrison Ruins",
+"category": "Location",
+"flag": "Location_GatakaraGarrison",
+"hash": 3352946759,
+"dlc": false,
+"pos": [
+-465,
+1272
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Gatepost Town Ruins",
+"category": "Location",
+"flag": "Location_FrontGatePosttown",
+"hash": 809931279,
+"dlc": false,
+"pos": [
+-545,
+1455
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Temple of Time",
+"category": "Location",
+"flag": "Location_TimesShrine",
+"hash": 156403894,
+"dlc": false,
+"pos": [
+-819,
+2005
+],
+"plateau": true,
+"region": 6
+},
+{
+"name": "Discover Bridge of Hylia",
+"category": "Location",
+"flag": "Location_HyralBridge",
+"hash": 1349359286,
+"dlc": false,
+"pos": [
+-40,
+2509
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Mounted Archery Camp",
+"category": "Location",
+"flag": "Location_GameYabusame",
+"hash": 3024400255,
+"dlc": false,
+"pos": [
+-163,
+3514
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Helmhead Bridge",
+"category": "Location",
+"flag": "Location_OsanjoBridge",
+"hash": 4056592807,
+"dlc": false,
+"pos": [
+398,
+-1168
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Rauru Settlement Ruins",
+"category": "Location",
+"flag": "Location_ShinyarkiVillage",
+"hash": 1074137441,
+"dlc": false,
+"pos": [
+704,
+-1256
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Military Training Camp",
+"category": "Location",
+"flag": "Location_HyrulePlace",
+"hash": 1548556112,
+"dlc": false,
+"pos": [
+824,
+-1474
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Lost Woods",
+"category": "Location",
+"flag": "Location_LostForest",
+"hash": 1605444492,
+"dlc": false,
+"pos": [
+742,
+-1912
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Hyrule Cathedral",
+"category": "Location",
+"flag": "Location_HyruleTemple",
+"hash": 2534956806,
+"dlc": false,
+"pos": [
+80,
+-620
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Castle Town Watchtower",
+"category": "Location",
+"flag": "Location_HyruleTower",
+"hash": 1985668093,
+"dlc": false,
+"pos": [
+81,
+-408
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Hyrule Forest Park",
+"category": "Location",
+"flag": "Location_HyrulePark",
+"hash": 2533064203,
+"dlc": false,
+"pos": [
+193,
+-932
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Orsedd Bridge",
+"category": "Location",
+"flag": "Location_ShijoBridge",
+"hash": 1472325000,
+"dlc": false,
+"pos": [
+531,
+-494
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Boneyard Bridge",
+"category": "Location",
+"flag": "Location_ToriaBridge",
+"hash": 1812155232,
+"dlc": false,
+"pos": [
+278,
+-714
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Horwell Bridge",
+"category": "Location",
+"flag": "Location_ShichijoBridge",
+"hash": 3777956606,
+"dlc": false,
+"pos": [
+681,
+977
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Rebonae Bridge",
+"category": "Location",
+"flag": "Location_JogoBridge",
+"hash": 245561349,
+"dlc": false,
+"pos": [
+823,
+34
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Floret Sandbar",
+"category": "Location",
+"flag": "Location_FlowerSandbank",
+"hash": 1530736668,
+"dlc": false,
+"pos": [
+864,
+880
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Eagus Bridge",
+"category": "Location",
+"flag": "Location_EzzuBridge",
+"hash": 1039025100,
+"dlc": false,
+"pos": [
+971,
+941
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover East Post Ruins",
+"category": "Location",
+"flag": "Location_EastPostTownRuin",
+"hash": 2431624464,
+"dlc": false,
+"pos": [
+31,
+1565
+],
+"plateau": false,
+"region": 5
+},
+{
+"name": "Discover Proxim Bridge",
+"category": "Location",
+"flag": "Location_JokuBridge",
+"hash": 2594385610,
+"dlc": false,
+"pos": [
+207,
+1604
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Owlan Bridge",
+"category": "Location",
+"flag": "Location_HachijoBridge",
+"hash": 1642919384,
+"dlc": false,
+"pos": [
+326,
+1273
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Deya Village Ruins",
+"category": "Location",
+"flag": "Location_AdeyaVillage",
+"hash": 3175296555,
+"dlc": false,
+"pos": [
+353,
+1953
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Spring of Courage",
+"category": "Location",
+"flag": "Location_BraveFountain",
+"hash": 408278108,
+"dlc": false,
+"pos": [
+877,
+2371
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Zonai Ruins",
+"category": "Location",
+"flag": "Location_ZonauLegacy",
+"hash": 1246131226,
+"dlc": false,
+"pos": [
+843,
+2965
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Faron Woods",
+"category": "Location",
+"flag": "Location_FironeForestEntrance",
+"hash": 942338926,
+"dlc": false,
+"pos": [
+395,
+3038
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Horse God Bridge",
+"category": "Location",
+"flag": "Location_TurasuBridge",
+"hash": 3616485036,
+"dlc": false,
+"pos": [
+590,
+3739
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Malanya Spring",
+"category": "Location",
+"flag": "Location_MaronSpring",
+"hash": 2500911877,
+"dlc": false,
+"pos": [
+801,
+3704
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Eldin Great Skeleton",
+"category": "Location",
+"flag": "Location_OrdinFossil",
+"hash": 3630550948,
+"dlc": false,
+"pos": [
+1547,
+-3697
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Stolock Bridge",
+"category": "Location",
+"flag": "Location_GoronBridge",
+"hash": 1798344900,
+"dlc": false,
+"pos": [
+1645,
+-2441
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Thims Bridge",
+"category": "Location",
+"flag": "Location_TaserakaBridge",
+"hash": 439135730,
+"dlc": false,
+"pos": [
+1286,
+-692
+],
+"plateau": false,
+"region": 4
+},
+{
+"name": "Discover Moor Garrison Ruins",
+"category": "Location",
+"flag": "Location_WetGarrison",
+"hash": 1060984222,
+"dlc": false,
+"pos": [
+1520,
+-170
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Goponga Village Ruins",
+"category": "Location",
+"flag": "Location_ChirakaVillage",
+"hash": 3644406989,
+"dlc": false,
+"pos": [
+1617,
+263
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Kakariko Bridge",
+"category": "Location",
+"flag": "Location_KochuBridge",
+"hash": 3045954844,
+"dlc": false,
+"pos": [
+1785,
+1533
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Big Twin Bridge",
+"category": "Location",
+"flag": "Location_BigBrotherBridge",
+"hash": 2875850637,
+"dlc": false,
+"pos": [
+1672,
+2034
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Little Twin Bridge",
+"category": "Location",
+"flag": "Location_LittleBrotherBridge",
+"hash": 2031910288,
+"dlc": false,
+"pos": [
+1716,
+2150
+],
+"plateau": false,
+"region": 7
+},
+{
+"name": "Discover Guchini Plain Barrows",
+"category": "Location",
+"flag": "Location_GutinizaPlainTomb",
+"hash": 4043701395,
+"dlc": false,
+"pos": [
+1065,
+3377
+],
+"plateau": false,
+"region": 8
+},
+{
+"name": "Discover Floria Bridge",
+"category": "Location",
+"flag": "Location_FloriaBridge",
+"hash": 3688908371,
+"dlc": false,
+"pos": [
+1738,
+3468
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Sarjon Bridge",
+"category": "Location",
+"flag": "Location_SarjonBridge",
+"hash": 1906311911,
+"dlc": false,
+"pos": [
+1026,
+3236
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Gut Check Rock",
+"category": "Location",
+"flag": "Location_GameGutsCriff",
+"hash": 936400081,
+"dlc": false,
+"pos": [
+2674,
+-3512
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Bridge of Eldin",
+"category": "Location",
+"flag": "Location_OrdinBridge",
+"hash": 437668261,
+"dlc": false,
+"pos": [
+2210,
+-2350
+],
+"needs": [
+"Flamebreaker Set"
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Maw of Death Mountain",
+"category": "Location",
+"flag": "Location_DeathMountain_Entrance",
+"hash": 3125991913,
+"dlc": false,
+"pos": [
+2403,
+-1320
+],
+"plateau": false,
+"region": 9
+},
+{
+"name": "Discover Inogo Bridge",
+"category": "Location",
+"flag": "Location_SusukadiBridge",
+"hash": 2497575260,
+"dlc": false,
+"pos": [
+2344,
+-248
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Oren Bridge",
+"category": "Location",
+"flag": "Location_RirikendoBridge",
+"hash": 3562108796,
+"dlc": false,
+"pos": [
+2876,
+32
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Lanayru Road - West Gate",
+"category": "Location",
+"flag": "Location_LanayruWestEntrance",
+"hash": 883911742,
+"dlc": false,
+"pos": [
+2305,
+707
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Fort Hateno",
+"category": "Location",
+"flag": "Location_HatenoGate",
+"hash": 1527142182,
+"dlc": false,
+"pos": [
+2324,
+1837
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Lanayru Promenade",
+"category": "Location",
+"flag": "Location_ShigonDam",
+"hash": 1316587570,
+"dlc": false,
+"pos": [
+2709,
+1164
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Spring of Power",
+"category": "Location",
+"flag": "Location_PowerFountain",
+"hash": 482488324,
+"dlc": false,
+"pos": [
+3754,
+-2672
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Shadow Hamlet Ruins",
+"category": "Location",
+"flag": "Location_GarakishiVillage",
+"hash": 2251783038,
+"dlc": false,
+"pos": [
+3054,
+-2299
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Akkala Citadel Ruins",
+"category": "Location",
+"flag": "Location_AkkareZhai",
+"hash": 3471586645,
+"dlc": false,
+"pos": [
+3336,
+-1453
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Akkala Bridge Ruins",
+"category": "Location",
+"flag": "Location_AkkareZhaiBridge",
+"hash": 1557062097,
+"dlc": false,
+"pos": [
+3150,
+-1389
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Akkala Span",
+"category": "Location",
+"flag": "Location_AkkareBigBridge",
+"hash": 1277840484,
+"dlc": false,
+"pos": [
+3008,
+-1243
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover East Sokkala Bridge",
+"category": "Location",
+"flag": "Location_MinakkareBridgeEast",
+"hash": 2303590839,
+"dlc": false,
+"pos": [
+3861,
+-1095
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Sokkala Bridge",
+"category": "Location",
+"flag": "Location_MinakkareBridge",
+"hash": 870243057,
+"dlc": false,
+"pos": [
+3687,
+-1004
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover West Sokkala Bridge",
+"category": "Location",
+"flag": "Location_MinakkareBridgeWest",
+"hash": 1951872639,
+"dlc": false,
+"pos": [
+3591,
+-1020
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Akkala Parade Ground Ruins",
+"category": "Location",
+"flag": "Location_AkkareGarrison",
+"hash": 3380786840,
+"dlc": false,
+"pos": [
+3309,
+-1202
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover East Reservoir Lake",
+"category": "Location",
+"flag": "Location_EastDam",
+"hash": 3553951309,
+"dlc": false,
+"pos": [
+3646,
+-120
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Luto's Crossing",
+"category": "Location",
+"flag": "Location_DodoraBridge",
+"hash": 713543009,
+"dlc": false,
+"pos": [
+3076,
+4
+],
+"plateau": false,
+"region": 11
+},
+{
+"name": "Discover Spring of Wisdom",
+"category": "Location",
+"flag": "Location_WisdomFountain",
+"hash": 3933111595,
+"dlc": false,
+"pos": [
+3946,
+1343
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Lanayru Road - East Gate",
+"category": "Location",
+"flag": "Location_LanayruEastEntrance",
+"hash": 1683320031,
+"dlc": false,
+"pos": [
+3189,
+1156
+],
+"plateau": false,
+"region": 12
+},
+{
+"name": "Discover Palmorae Ruins",
+"category": "Location",
+"flag": "Location_YashinoLegacy",
+"hash": 1550993095,
+"dlc": false,
+"pos": [
+3447,
+3339
+],
+"plateau": false,
+"region": 13
+},
+{
+"name": "Discover Lomei Labyrinth Island",
+"category": "Location",
+"flag": "Location_LomeiIslands",
+"hash": 2669671949,
+"dlc": false,
+"pos": [
+4654,
+-3650
+],
+"plateau": false,
+"region": 10
+},
+{
+"name": "Discover Eventide Island",
+"category": "Location",
+"flag": "Location_Cohorint",
+"hash": 2514169964,
+"dlc": false,
+"pos": [
+4605,
+3647
+],
+"plateau": false,
+"region": 13
 },
 {
 "name": "Shop - Granté (Tarrey Town) - Climber's Bandanna",

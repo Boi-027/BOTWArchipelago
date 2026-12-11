@@ -10,7 +10,7 @@
 ![Archipelago 0.6.8+](https://img.shields.io/badge/Archipelago-0.6.8%2B-6d8be8)
 ![Savage Wind 0.7.0-beta.1](https://img.shields.io/badge/Savage%20Wind-0.7.0--beta.1%2B-c9a227)
 ![Game version 1.9.0](https://img.shields.io/badge/BotW-1.9.0-3f8f5f)
-![Checks](https://img.shields.io/badge/checks-up%20to%203%2C339-b5523b)
+![Checks](https://img.shields.io/badge/checks-up%20to%204%2C136-b5523b)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
 </div>
@@ -39,7 +39,7 @@ sets everything up for you.
 
 ### Native item delivery
 Progression items play the game's own item-get scene the moment they arrive: in the field, in shrines, in Divine
-Beasts. Heart Containers play their gauge scene. Filler and useful items arrive quietly, told in the chat box. Every check gives the **Archipelago Item** instead of
+Beasts. Heart Containers play their gauge scene. Filler and useful items arrive quietly, in the game's pickup feed and the chat box. Every check gives the **Archipelago Item** instead of
 its normal reward, and it leaves the pouch on its own right after.
 
 <img src="docs/images/item-scenes.jpg" alt="Link in the field, then the Paraglider arriving with its item-get scene" width="100%">
@@ -51,7 +51,7 @@ talk to everyone, or ask for a hint with `!hint <item>`. **Esc** closes it.
 
 ### Map tracker
 Open the map while connected and every check you still have to get has an icon on it: shrines, Korok seeds, chests,
-shops, quests, towers and minigames. The ones in logic, that you can get now, are bright; the rest are dimmed under
+shops, quests, towers, minigames, bosses and named places. The ones in logic, that you can get now, are bright; the rest are dimmed under
 them and light up as the items they need come (the paraglider, the runes, a region's map with the region lock...).
 A check's icon goes away as soon as it is sent. Point at an icon, with the mouse or the controller's map cursor, to
 see the check and what it still needs ("Needs: Magnesis", "the Camera", "441 Korok Seeds (120 so far)"); click it to
@@ -65,7 +65,7 @@ logic show on the minimap too, around Link as you play.
 ### The multiworld in your Adventure Log
 Two quests of the game's own start once you connect, at **Multiworld: _your slot_**. **Archipelago Goal** (Main
 Quests) shows what your goal needs and how far along you are: champion powers ticked off as they arrive, the Master
-Sword if it's needed, and your checks. **Archipelago Hints** (Side Quests) lists every hint about your items and your
+Sword and the shrines cleared if they're needed, and your checks. **Archipelago Hints** (Side Quests) lists every hint about your items and your
 world, newest first, the moment it's found or bought.
 
 <img src="docs/images/quest-log.jpg" alt="The Archipelago Goal banner, the Goal page and the Hints page of the Adventure Log" width="100%">
@@ -246,9 +246,7 @@ The full guide is in [`worlds/botw/docs/setup_en.md`](worlds/botw/docs/setup_en.
 | `randomize_runes_paraglider` | on | The runes and the Paraglider are items; off: each plateau shrine gives its rune and the old man the Paraglider |
 | `trap_percentage` | 5 | Share of filler that is a trap |
 
-Checks you turn off still work as in the base game: a chest gives what it held and a shop sells its own goods.
-
-With the defaults a seed has **2,648** checks; with everything on, **4,136**.
+With the defaults a seed has **2,635** checks; with everything on, **4,136**.
 
 ```yaml
 name: Link
@@ -298,11 +296,10 @@ To build the launcher, put your patched `savagewind.exe` (with a `savagewind.exe
   you don't have yet.
 - A check you turn off works as in the base game: a chest gives what it held (rupees, weapons, ores, arrows) and a
   shop slot sells its own good.
-- The Master Sword arrives straight into the pouch, and waits for a free weapon slot like any other weapon.
 - The Camera comes back at Locked Mementos whatever that check holds; memories, photo quests and the shrines they
   raise (Kah Yah, Shoqa Tatone) wait on it. Vah Naboris needs the Thunder Helm.
 - Filler is spread over about 250 materials, weapons, rupees and arrows, so no one item piles up.
-- A weapon that arrives with a full pouch waits, and lands as soon as you free a slot.
+- A weapon that arrives with a full pouch waits, and lands as soon as you free a slot; the Master Sword too.
 - What waits on a Divine Beast in the game waits on it in logic too: the Champions' Ballad on all four, Dagah Keek and
   Zora's Domain's quests on Vah Ruta, Rito Village's on Vah Medoh, and so on. Zora Armor is needed for the waterfalls
   (Dagah Keek, Mah Eliya, Diving is Beauty!), and the Master Sword needs at least 10 Heart Containers, as in the game.

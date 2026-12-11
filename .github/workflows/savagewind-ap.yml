@@ -36,7 +36,7 @@ jobs:
         run: |
           v="$WANT"
           if [ -z "$v" ]; then
-            v=$(gh api repos/Revivedx/SavageWindRecomp/releases --jq '[.[] | select(.draft | not)][0].tag_name')
+            v=$(gh api repos/Revivedx/SavageWindRecomp/releases --jq '[.[] | select((.draft | not) and (.tag_name | test("^v[0-9]")))][0].tag_name')
             v="${v#v}"
           fi
           if gh release view "savagewind-$v" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null \

@@ -556,7 +556,7 @@ index 0000000..da34f52
 +    LOG("[ap] shop: talking to %s: %d bought slot(s), %d name(s) rewritten\n", actor, nt, hits);
 +}
 diff --git a/runtime/assists.c b/runtime/assists.c
-index ef6f314..4f2a0e3 100644
+index 8e83461..15d0a58 100644
 --- a/runtime/assists.c
 +++ b/runtime/assists.c
 @@ -1,10 +1,13 @@
@@ -778,10 +778,10 @@ index 0000000..9d2f61c
 +    if (dev) control_register(devc, 5);
 +}
 diff --git a/runtime/control_game.c b/runtime/control_game.c
-index 2464d4c..5db765d 100644
+index 83c8857..ea49e23 100644
 --- a/runtime/control_game.c
 +++ b/runtime/control_game.c
-@@ -492,6 +492,7 @@ void rupees_control_init(void);    // runtime/rupees.c (cheat)
+@@ -498,6 +498,7 @@ void rupees_control_init(void);    // runtime/rupees.c (cheat)
  void collectibles_control_init(void);  // runtime/collectibles.c (cheat)
  void weather_control_init(void);   // runtime/weather.c (cheat)
  void control_items_init(void);     // runtime/items.c
@@ -789,7 +789,7 @@ index 2464d4c..5db765d 100644
  
  void control_game_init(void) {
      static const ControlCmd player[] = {
-@@ -505,6 +506,7 @@ void control_game_init(void) {
+@@ -511,6 +512,7 @@ void control_game_init(void) {
      control_register(player, (int)(sizeof player / sizeof *player));
      control_settings_init();  // (get for everyone, set only in developer mode)
      bench_control_init();
@@ -798,10 +798,10 @@ index 2464d4c..5db765d 100644
      static const ControlCmd dev[] = {
          {"time", "[freeze | unfreeze | set <0-24> | <0-24>]", "Show or change the hour of the day", cmd_time, 0},
 diff --git a/runtime/control_input.c b/runtime/control_input.c
-index ea0d162..47fefc3 100644
+index 2b5f090..be40509 100644
 --- a/runtime/control_input.c
 +++ b/runtime/control_input.c
-@@ -253,6 +253,27 @@ void control_input_apply(uint64_t *b, int32_t *lx, int32_t *ly, int32_t *rx, int
+@@ -260,6 +260,27 @@ void control_input_apply(uint64_t *b, int32_t *lx, int32_t *ly, int32_t *rx, int
      }
      control_fly_input(b, lx, ly);
  }
@@ -829,7 +829,7 @@ index ea0d162..47fefc3 100644
  static void cmd_input(int argc, char **argv, ControlReply *r) {
      (void)argv;
      if (argc != 1) { control_fail(r, "Usage: input"); return; }
-@@ -275,6 +296,9 @@ void control_input_init(void) {
+@@ -282,6 +303,9 @@ void control_input_init(void) {
          {"stick", "<l|r> <x> <y> [frames]", "Move a stick (axes -1 to 1)", cmd_stick},
          {"look", "<yaw> <pitch> | status | stop", "Turn the camera to a yaw and pitch in degrees (either may be keep)", cmd_look},
          {"input", "", "Show the input currently applied", cmd_input},
@@ -1010,7 +1010,7 @@ index 0000000..5d68a46
 +    return n;
 +}
 diff --git a/runtime/hle/framepace.c b/runtime/hle/framepace.c
-index 1d8499c..7b9e48a 100644
+index 33ad59f..8a159bc 100644
 --- a/runtime/hle/framepace.c
 +++ b/runtime/hle/framepace.c
 @@ -108,6 +108,8 @@ static const char *event_name(void) {
@@ -1023,10 +1023,10 @@ index 1d8499c..7b9e48a 100644
  //   Master Kohga's entrance in the Yiga Clan hideout froze after "The strong! The burly!!" (#196, #455, #533): the picture
  //   went on, the cutscene never finished. The hideout's EventTag starts Electric_Relic<WaitStable>, which calls the demo
 diff --git a/runtime/hle/input.c b/runtime/hle/input.c
-index c93c733..4524a19 100644
+index fe3573e..488899e 100644
 --- a/runtime/hle/input.c
 +++ b/runtime/hle/input.c
-@@ -984,6 +984,20 @@ static void test_push(uint64_t frame, unsigned long start, unsigned long len, co
+@@ -1069,6 +1069,20 @@ static void test_push(uint64_t frame, unsigned long start, unsigned long len, co
      }
  }
  
@@ -1048,7 +1048,7 @@ index c93c733..4524a19 100644
      static const char *hspec, *bspec;
      static int init;
 diff --git a/runtime/items.c b/runtime/items.c
-index 8cdccca..ad01128 100644
+index 5bb0d9d..27f6d34 100644
 --- a/runtime/items.c
 +++ b/runtime/items.c
 @@ -101,6 +101,11 @@ static int g_nstack;
@@ -1063,10 +1063,10 @@ index 8cdccca..ad01128 100644
  static int str_cmp(const void *a, const void *b) {
      return strcmp(*(const char *const *)a, *(const char *const *)b);
  }
-@@ -178,13 +183,14 @@ static bool list_read(void) {
-              arrow = tag("Arrow");
-     uint32_t na = byml_count(&b, actors);
-     g_items = calloc(na ? na : 1, sizeof *g_items);
+@@ -183,13 +188,14 @@ static bool list_read(void) {
+     // get is told the world one. Stackable when that one is, for Cheats > Item pickup multiplier (#1278).
+     const char **world = calloc(na ? na : 1, sizeof *world), **group = calloc(na ? na : 1, sizeof *group);
+     int nworld = 0;
 +    g_keys = calloc(na ? na : 1, sizeof *g_keys);
 +    g_nkeys = 0;
      for (uint32_t i = 0; i < na; i++) {
@@ -1080,17 +1080,17 @@ index 8cdccca..ad01128 100644
              continue;
          // The One-Hit Obliterator belongs to one quest: outside it, Link can't put it away and it drains his hearts (#652)
          if (!strcmp(actor, "Weapon_Sword_502")) continue;
-@@ -195,7 +201,8 @@ static bool list_read(void) {
-         if (cat == ITEMCAT_MATERIAL && !strncmp(actor, "Obj_", 4) && strstr(actor, "Arrow")) cat = ITEMCAT_ARROW;  // (bundles: Obj_AncientArrow_C_01)
-         const char *name = msg_name(actor);
-         if (!name) continue;
+@@ -204,7 +210,8 @@ static bool list_read(void) {
+             if (g && *g && strcmp(g, actor) && world && group) world[nworld] = actor, group[nworld++] = g;
+             continue;
+         }
 -        GameItem *it = &g_items[g_nitems++];
 +        GameItem *it = has_tag(&b, a, important) ? (g_keys ? &g_keys[g_nkeys++] : NULL) : &g_items[g_nitems++];
 +        if (!it) continue;
          it->actor = copy(actor, strlen(actor)), it->name = name, it->cat = cat;
          char py[256];  // (the MSBT reader stops a name at 160 bytes: the readings always fit)
          if (pinyin_text(name, py, sizeof py)) it->pinyin = copy(py, strlen(py));
-@@ -226,7 +233,7 @@ static bool list_read(void) {
+@@ -242,7 +249,7 @@ static bool list_read(void) {
          if (!w || g_items[w - 1].cat != g_items[i].cat || strcmp(g_items[w - 1].name, g_items[i].name)) g_items[w++] = g_items[i];
      g_nitems = w;
      for (int i = 0; i < g_nitems; i++) ui_register_glyphs(g_items[i].name);
@@ -1099,7 +1099,7 @@ index 8cdccca..ad01128 100644
      free(d);
      return true;
  }
-@@ -294,7 +301,7 @@ bool items_available(void) {
+@@ -310,7 +317,7 @@ bool items_available(void) {
  }
  
  // ---- requests, carried out on the game thread
@@ -1108,7 +1108,7 @@ index 8cdccca..ad01128 100644
  static Request g_req[32];
  static int g_nreq;
  static atomic_int g_pending;
-@@ -345,7 +352,7 @@ static int pouch_entries(uint64_t pmdm) {
+@@ -361,7 +368,7 @@ static int pouch_entries(uint64_t pmdm) {
  bool items_request(int i, int count) { return items_request_seq(i, count) != 0; }
  
  // chest: 0 into the pouch; else in a chest in front of Link, the chest-th of those asked for at once (side by side)
@@ -1117,7 +1117,7 @@ index 8cdccca..ad01128 100644
      if (!it || count < 1) return 0;
      pthread_mutex_lock(&g_req_lock);
      bool ok = g_nreq < (int)(sizeof g_req / sizeof *g_req);
-@@ -358,7 +365,7 @@ static unsigned request(const GameItem *it, int i, int count, int chest, bool re
+@@ -374,7 +381,7 @@ static unsigned request(const GameItem *it, int i, int count, int chest, bool re
          r->asked = it->stack ? r->value : r->times;
          r->stack = it->stack;
          r->chest = chest;
@@ -1126,7 +1126,7 @@ index 8cdccca..ad01128 100644
          atomic_store(&g_pending, g_nreq);
      }
      unsigned seq = ok ? g_seq : 0;
-@@ -366,6 +373,70 @@ static unsigned request(const GameItem *it, int i, int count, int chest, bool re
+@@ -382,6 +389,70 @@ static unsigned request(const GameItem *it, int i, int count, int chest, bool re
      return seq;
  }
  
@@ -1197,7 +1197,7 @@ index 8cdccca..ad01128 100644
  unsigned items_request_seq(int i, int count) { return request(items_at(i), i, count, 0, false); }
  
  unsigned items_request_actor(const char *actor, int count) { return request(items_by_actor(actor), 0, count, 0, false); }
-@@ -489,6 +560,11 @@ static bool spawn_chest(Cpu *c, const Request *req, uint64_t sstr_vt) {
+@@ -556,6 +627,11 @@ static bool spawn_chest(Cpu *c, const Request *req, uint64_t sstr_vt) {
  // is; sstr_vt: sead::SafeString's vtable. The name and its SafeString go on the guest stack below sp.
  void rt_item_tick(Cpu *c, uint64_t get, uint64_t mgr, uint64_t sstr_vt) {
      { extern void rt_hearts_tick(Cpu *c); rt_hearts_tick(c); }
@@ -1209,7 +1209,7 @@ index 8cdccca..ad01128 100644
      if (!atomic_load_explicit(&g_pending, memory_order_relaxed)) return;
      Request req[32];
      pthread_mutex_lock(&g_req_lock);
-@@ -548,6 +624,7 @@ void rt_item_tick(Cpu *c, uint64_t get, uint64_t mgr, uint64_t sstr_vt) {
+@@ -615,6 +691,7 @@ void rt_item_tick(Cpu *c, uint64_t get, uint64_t mgr, uint64_t sstr_vt) {
              if (!stack) added++;
          }
          LOG("[items] %s: value %d, %d of %d\n", req[r].actor, req[r].value, added, req[r].asked);
@@ -1217,7 +1217,7 @@ index 8cdccca..ad01128 100644
          pthread_mutex_lock(&g_req_lock);
          g_result = g_results[req[r].seq % 64] = (ItemResult){req[r].seq, req[r].item, req[r].asked, added};
          pthread_mutex_unlock(&g_req_lock);
-@@ -582,6 +659,16 @@ static void cmd_give(int argc, char **argv, ControlReply *r) {
+@@ -649,6 +726,16 @@ static void cmd_give(int argc, char **argv, ControlReply *r) {
              if (!items_matches(k, argv[1])) continue;
              if (!found++) first = k;
          }
@@ -1234,8 +1234,8 @@ index 8cdccca..ad01128 100644
          if (!found) { control_fail(r, "No item has this in its name, actor or pinyin"); return; }
          if (found > 1) {
              // (the fields for scripts, the lines for the console, which prints them instead)
-@@ -628,10 +715,25 @@ static void cmd_take(int argc, char **argv, ControlReply *r) {
-     control_field_str(r, "queued", "attempt to remove one unequipped copy on the next frame in play");
+@@ -703,11 +790,26 @@ static void cmd_chest(int argc, char **argv, ControlReply *r) {
+     control_field_str(r, "applied", "next frame in play");
  }
  
 +// ---- givekey <actor> [count]: a key item (tagged Important) by its exact actor, as picking it up would add it
@@ -1256,18 +1256,19 @@ index 8cdccca..ad01128 100644
      static const ControlCmd cmds[] = {
          {"take", "<armor actor or exact name>", "Remove one unequipped piece of armor, in play", cmd_take},
          {"give", "<actor, part of a name or its pinyin> [count]", "Put an item in the pouch, in play (several matches: lists them)", cmd_give},
+         {"chest", "<actor>", "Put an item in a reward chest near Link, in play", cmd_chest},
 +        {"givekey", "<actor> [count]", "Put a key item (champion power, Master Sword, Spirit Orb...) in the pouch, in play", cmd_givekey},
      };
      control_register(cmds, (int)(sizeof cmds / sizeof *cmds));
  }
 diff --git a/runtime/nvn/vulkan/exec.c b/runtime/nvn/vulkan/exec.c
-index 0450f6a..15878b3 100644
+index 3f7cc63..34ead6e 100644
 --- a/runtime/nvn/vulkan/exec.c
 +++ b/runtime/nvn/vulkan/exec.c
-@@ -5283,6 +5283,32 @@ static bool map_capture_patch(const float *g, uint64_t size, float shape, VkDesc
-     return true;
- }
- 
+@@ -5436,6 +5436,31 @@ static bool map_capture_patch(const float *g, uint64_t size, float shape, VkDesc
+ static float bubble_anchor_x, marker_pane_x;
+ static bool marker_on_screen;  // (the pane is one of the markers layout's placed on the screen: ui_layout.c, the extra wheels)
+ static bool bubble_anchor_set;
 +void ap_map_tile(float scale, float x, float y);  // (runtime/ui/ap_client.mm)
 +void ap_minimap_tiles(float c, float s);
 +void ap_minimap_pane(float scale, float x, float y);
@@ -1293,11 +1294,10 @@ index 0450f6a..15878b3 100644
 +             !g[20] && !framepace_map_ui())
 +        ap_minimap_pane(g[16], g[19], g[23]);
 +}
-+
+ 
  static bool hud_patch(uint64_t addr, uint64_t size, VkDescriptorBufferInfo *out) {
      static int off = -1;
-     if (off < 0) off = getenv("SAVAGEWIND_NO_HUD_FIX") != NULL;
-@@ -5675,6 +5701,7 @@ static VkDescriptorBufferInfo cbuf_info(int stage, ShaderInfo *si, int k, uint32
+@@ -5917,6 +5942,7 @@ static VkDescriptorBufferInfo cbuf_info(int stage, ShaderInfo *si, int k, uint32
          return ubo_span(vk_transient_copy(zeros, size, 256), size);
      }
      VkDescriptorBufferInfo direct;
@@ -1306,10 +1306,10 @@ index 0450f6a..15878b3 100644
      if (gw_ubo_direct(r.addr, size, &direct)) return direct;  // (written by a storing shader: read in place, see gw_note)
      if (stage == 1 && drw.sdw_fix.s > 1 && sdw_patch(r.addr, size, &direct)) return direct;  // (texel size: see drw.sdw_fix)
 diff --git a/runtime/pc_cursor.c b/runtime/pc_cursor.c
-index 02457a1..f38e4ef 100644
+index a61a699..3e9ec87 100644
 --- a/runtime/pc_cursor.c
 +++ b/runtime/pc_cursor.c
-@@ -113,6 +113,8 @@ extern bool menu_cursor_free(void);
+@@ -112,6 +112,8 @@ extern bool menu_cursor_free(void);
  bool pc_cursor_active(void) { return enabled() && active && (focused || pointer_test()) && !menu_cursor_free(); }
  bool pc_cursor_preview_active(void) { return pc_cursor_active()&&preview_available; }
  bool pc_cursor_map_navigation(void) { return pc_cursor_active() && map_canvas_active && !pointer_gamepad_input; }
@@ -1319,10 +1319,10 @@ index 02457a1..f38e4ef 100644
  bool pc_cursor_hide_system(void) {
      return (pc_cursor_active()&&quick_wheel_only)||
 diff --git a/runtime/services/fs.c b/runtime/services/fs.c
-index 64e7d24..07ede28 100644
+index 03f9948..866c770 100644
 --- a/runtime/services/fs.c
 +++ b/runtime/services/fs.c
-@@ -1982,6 +1982,7 @@ uint64_t rt_title_version_text(uint64_t orig) {
+@@ -2167,6 +2167,7 @@ uint64_t rt_title_version_text(uint64_t orig) {
  }
  
  // Virtual RomFS image read: original bytes, with the patched file table and appended replacement files.
@@ -1330,22 +1330,22 @@ index 64e7d24..07ede28 100644
  static ssize_t romfs_read(RomImage *m, uint8_t *dst, uint64_t size, uint64_t off) {
      if (!m->ov_n && !m->npatches) return romfs_image_pread(m->img, dst, size, off);
      uint64_t done = 0;
-@@ -2000,6 +2001,7 @@ static ssize_t romfs_read(RomImage *m, uint8_t *dst, uint64_t size, uint64_t off
-             } else {
-                 if (m->ov[i].fd < 0) m->ov[i].fd = open(m->ov[i].path, O_RDONLY);
-                 r = in < m->ov[i].size ? pread(m->ov[i].fd, dst + done, n < m->ov[i].size - in ? n : m->ov[i].size - in, (off_t)in) : 0;
+@@ -2189,6 +2190,7 @@ static ssize_t romfs_read(RomImage *m, uint8_t *dst, uint64_t size, uint64_t off
+                 int fd = in < m->ov[i].size ? open(m->ov[i].path, O_RDONLY) : -1;
+                 r = fd >= 0 ? pread(fd, dst + done, n < m->ov[i].size - in ? n : m->ov[i].size - in, (off_t)in) : 0;
+                 if (fd >= 0) close(fd);
 +                if (r > 0) ap_shop_read(m->ov[i].path, in, dst + done, (uint64_t)r);  // (a bought shop slot: its good)
              }
              if (r < 0) r = 0;
              if ((uint64_t)r < n) memset(dst + done + r, 0, n - r);
 diff --git a/runtime/settings.c b/runtime/settings.c
-index e1f4168..ecb9eb6 100644
+index 117c469..dc8b203 100644
 --- a/runtime/settings.c
 +++ b/runtime/settings.c
-@@ -689,6 +689,12 @@ void settings_load(void) {
-         else if (!strcmp(key, "map_clear_rate")) g_settings.map_clear_rate = atoi(val) != 0;
-         else if (!strcmp(key, "improved_horse")) g_settings.improved_horse = atoi(val) != 0;
-         else if (!strcmp(key, "collectibles_map")) g_settings.collectibles_map = atoi(val) != 0;
+@@ -743,6 +743,12 @@ void settings_load(void) {
+         }
+         else if (!strcmp(key, "collectibles_map_koroks")) g_settings.collectibles_map_koroks = atoi(val) != 0;
+         else if (!strcmp(key, "collectibles_map_shrines")) g_settings.collectibles_map_shrines = atoi(val) != 0;
 +        else if (!strcmp(key, "ap_server")) snprintf(g_settings.ap_server, sizeof g_settings.ap_server, "%s", val);
 +        else if (!strcmp(key, "ap_slot")) snprintf(g_settings.ap_slot, sizeof g_settings.ap_slot, "%s", val);
 +        else if (!strcmp(key, "ap_password")) snprintf(g_settings.ap_password, sizeof g_settings.ap_password, "%s", val);
@@ -1355,10 +1355,10 @@ index e1f4168..ecb9eb6 100644
          else if (!strcmp(key, "weather")) {
              g_settings.weather = 0;
              for (int i = 0; i < WEATHER_COUNT; i++)
-@@ -1041,6 +1047,10 @@ bool settings_save_to(const char *path) {
-     fprintf(f, "map_clear_rate = %d\n", g_settings.map_clear_rate);
+@@ -1128,6 +1134,10 @@ bool settings_save_to(const char *path) {
      fprintf(f, "improved_horse = %d\n", g_settings.improved_horse);
-     fprintf(f, "collectibles_map = %d\n", g_settings.collectibles_map);
+     fprintf(f, "collectibles_map_koroks = %d\n", g_settings.collectibles_map_koroks);
+     fprintf(f, "collectibles_map_shrines = %d\n", g_settings.collectibles_map_shrines);
 +    fprintf(f, "ap_server = %s\nap_slot = %s\nap_password = %s\n", g_settings.ap_server, g_settings.ap_slot,
 +            g_settings.ap_password);
 +    fprintf(f, "ap_deathlink = %d\nap_traplink = %d\nap_ringlink = %d\n", g_settings.ap_deathlink,
@@ -1367,13 +1367,13 @@ index e1f4168..ecb9eb6 100644
      fprintf(f, "weather = %s\n", g_weather_keys[wx >= 0 && wx < WEATHER_COUNT ? wx : 0]);
      int cv = g_settings.colour_vision;
 diff --git a/runtime/settings.h b/runtime/settings.h
-index 693e4fd..8a875fe 100644
+index 653a0f8..4c0aeb5 100644
 --- a/runtime/settings.h
 +++ b/runtime/settings.h
-@@ -280,6 +280,11 @@ typedef struct {
-     bool collectibles_map;   // the Korok seeds and shrines not found yet on the game's map (runtime/collectibles_map.c)
+@@ -296,6 +296,11 @@ typedef struct {
      bool show_all_places;    // every shrine, tower, lab and stable on the map (runtime/place_display.c)
      bool map_clear_rate;     // the map's completion percentage before the game is cleared (runtime/assists.c)
+     bool cook_great_success;  // every dish cooked at a pot is a great success (assists.c rt_cook_great_success)
 +    // Options > Archipelago (runtime/control_ap.c): the multiworld the client (botw_ap) connects to, and its links
 +    char ap_server[128];     // "host:port"
 +    char ap_slot[64];        // the slot (player) name
@@ -6665,12 +6665,12 @@ index 0000000..c47822e
 +{0xdfa41182u, 4515, -3163, 3, 10, 1, 0, 0, 0, 0},
 +{0x1c7d67d8u, 4515, -3163, 3, 10, 1, 0, 0, 0, 0},
 diff --git a/runtime/ui/game_options.mm b/runtime/ui/game_options.mm
-index fa08985..777357f 100644
+index d777aec..8e2b831 100644
 --- a/runtime/ui/game_options.mm
 +++ b/runtime/ui/game_options.mm
-@@ -62,6 +62,11 @@ bool menu_size_list_up(void);
- bool renderer_gpu_rtx(void);                // vulkan/device.c, metal.m
+@@ -64,6 +64,11 @@ bool renderer_gpu_rtx(void);                // vulkan/device.c, metal.m
  const char *vk_hdr_icc_description(void);   // runtime/nvn/vulkan/device.c
+ const char *vk_hdr_output_name(void);       // "HDR10" or "SDR"
  bool vk_feedback_once(void);                // runtime/nvn/vulkan/exec.c (Scene copies; Vulkan only)
 +int menu_keyboard_run(const char *initial, int max_len, char *out, int cap);  // menu.mm
 +void ap_request_connect(void);              // runtime/control_ap.c
@@ -6680,7 +6680,7 @@ index fa08985..777357f 100644
  }
  
  namespace {
-@@ -106,9 +111,10 @@ static_assert(sizeof(Entry) == 0x30);
+@@ -108,9 +113,10 @@ static_assert(sizeof(Entry) == 0x30);
  enum { KIND_TOGGLE = 0, KIND_CHOICE = 1, KIND_BUTTON = 2 };
  
  enum Page { P_MAIN, P_GAMEPLAY, P_VIDEO, P_COLOUR, P_AUDIO, P_CONTROLS, P_BINDS, P_LANGUAGE, P_ACCESS, P_VIDEO_ADV, P_HDR,
@@ -6693,7 +6693,7 @@ index fa08985..777357f 100644
  static char g_report_dir[64];  // Problem report: the zip made this run (its row's description names it)
  
  struct Item {
-@@ -386,9 +392,42 @@ const char *bind_label(const Item &it, int) {
+@@ -406,9 +412,42 @@ const char *bind_label(const Item &it, int) {
      return buf;
  }
  
@@ -6736,7 +6736,7 @@ index fa08985..777357f 100644
      v.push_back(button(P_MAIN, "Gameplay", "Mini-map, HUD, jump button and more.", "Open", A_PAGE, P_GAMEPLAY));
      v.push_back(button(P_MAIN, "Video", "Screen, resolution and image quality.", "Open", A_PAGE, P_VIDEO));
  #ifndef SW_METAL
-@@ -413,6 +452,8 @@ void build_items(void) {
+@@ -433,6 +472,8 @@ void build_items(void) {
      v.push_back(button(P_MAIN, "Quit game", "To the desktop, or back to the Savage Wind start screen.", "Quit",
                         A_QUIT, 0));
  
@@ -6745,7 +6745,7 @@ index fa08985..777357f 100644
      // Video (fullscreen and the window size are applied by the window loop: menu.mm)
      // Graphics preset (settings.c k_gpreset): sets rows of the Advanced page; "Custom"
      // (settings matching no preset) is shown, never picked
-@@ -2696,6 +2737,21 @@ extern "C" int rt_opt_decide(uint64_t row) {
+@@ -2848,6 +2889,21 @@ extern "C" int rt_opt_decide(uint64_t row) {
      }
      case A_QUIT:
          return 3;
@@ -6767,7 +6767,7 @@ index fa08985..777357f 100644
      case A_REPORT: {  // (runtime/problem_report.c) made in the data folder; no file manager over the game
          snprintf(g_report_dir, sizeof g_report_dir, "%s", problem_report_make());
          return 2;
-@@ -2713,6 +2769,8 @@ extern "C" uint64_t rt_opt_tick(uint64_t screen) {
+@@ -2865,6 +2921,8 @@ extern "C" uint64_t rt_opt_tick(uint64_t screen) {
          quit_poll();
          if (g_quit_dialog) return 1;
      }
@@ -6777,10 +6777,10 @@ index fa08985..777357f 100644
      if (g_cap_row && bind_capture_active(&d, &s, &ms)) cap_slot_was = s;
      if (g_cap_row && !bind_capture_active(&d, &s, &ms)) {
 diff --git a/runtime/ui/menu.mm b/runtime/ui/menu.mm
-index 0d9c165..6c6e373 100644
+index 3598dd4..e4a51af 100644
 --- a/runtime/ui/menu.mm
 +++ b/runtime/ui/menu.mm
-@@ -210,7 +210,7 @@ static ImGuiKey key_from_pad(Uint8 b) {
+@@ -217,7 +217,7 @@ static ImGuiKey key_from_pad(Uint8 b) {
  // they last used a controller.
  static std::atomic<int> g_kbd{0};  // 1 open, 2 confirmed, 3 cancelled
  static std::atomic<bool> g_last_pad{false};
@@ -6789,7 +6789,7 @@ index 0d9c165..6c6e373 100644
  static int g_kbd_max = 8;
  // Window size's list over the game's Options screen (game_options.mm A_SIZE_LIST): up, and until when the press that
  // closed it is kept from the game
-@@ -223,7 +223,21 @@ extern "C" void menu_size_list_open(void) {
+@@ -230,7 +230,21 @@ extern "C" void menu_size_list_open(void) {
      input_reset();
      g_sizes = true;
  }
@@ -6812,7 +6812,7 @@ index 0d9c165..6c6e373 100644
  // The game gets no input while this is true (runtime/hle/input.c): menu or name entry up, or a binding capture begun
  // from the game's Options screen.
  extern "C" bool menu_input_captured(void) {
-@@ -335,7 +349,7 @@ bool menu_handle_event(const SDL_Event *e) {
+@@ -358,7 +372,7 @@ bool menu_handle_event(const SDL_Event *e) {
          return true;
      }
      // typing (a text field, the on-screen keyboard, the name entry): keys are text, not menu shortcuts
@@ -6821,7 +6821,7 @@ index 0d9c165..6c6e373 100644
      if (!g_open.load() && !console_is_open() && bench_active() &&
          ((e->type == SDL_EVENT_KEY_DOWN && !e->key.repeat && e->key.scancode == SDL_SCANCODE_ESCAPE) ||
           (e->type == SDL_EVENT_GAMEPAD_BUTTON_DOWN && e->gbutton.button == g_bind_pad[BIND_B]))) {
-@@ -364,6 +378,20 @@ bool menu_handle_event(const SDL_Event *e) {
+@@ -386,6 +400,20 @@ bool menu_handle_event(const SDL_Event *e) {
                  return true;
              }
          }
@@ -6842,7 +6842,7 @@ index 0d9c165..6c6e373 100644
          if (console_is_open()) {
              if (e->key.scancode == SDL_SCANCODE_ESCAPE) { if (!e->key.repeat) set_console(false); return true; }
              if (e->key.scancode == SDL_SCANCODE_V && (e->key.mod & (SDL_KMOD_CTRL | SDL_KMOD_GUI))) {
-@@ -476,6 +504,7 @@ bool menu_handle_event(const SDL_Event *e) {
+@@ -502,6 +530,7 @@ bool menu_handle_event(const SDL_Event *e) {
          return true;
      }
      case SDL_EVENT_MOUSE_MOTION:
@@ -6850,7 +6850,7 @@ index 0d9c165..6c6e373 100644
          if (!capturing() && !pc_gyro_scene_active()) return false;
          { QEvent q = {}; q.kind = QEvent::MOUSE_POS; q.x = e->motion.x * g_pixel_density; q.y = e->motion.y * g_pixel_density; push(q); }
          return capturing() || !input_tilt_active();  // the tilt binding needs the relative motion at an apparatus
-@@ -483,6 +512,9 @@ bool menu_handle_event(const SDL_Event *e) {
+@@ -509,6 +538,9 @@ bool menu_handle_event(const SDL_Event *e) {
          if (e->type == SDL_EVENT_MOUSE_BUTTON_UP && e->button.button == SDL_BUTTON_LEFT && g_sizes_eat_up.exchange(false) &&
              !capturing())
              return true;
@@ -6860,7 +6860,7 @@ index 0d9c165..6c6e373 100644
          if (!capturing() && !pc_gyro_scene_active()) return false;
          {
              QEvent q = {};
-@@ -506,7 +538,7 @@ void menu_apply_window_requests(void *win) {
+@@ -532,7 +564,7 @@ void menu_apply_window_requests(void *win) {
      g_pixel_density = SDL_GetWindowPixelDensity(w);
      static bool text_input;
      // (only while typing: text input brings up the Steam Deck's on-screen keyboard)
@@ -6869,27 +6869,27 @@ index 0d9c165..6c6e373 100644
      if (want_text != text_input) {
          if (want_text) SDL_StartTextInput(w);
          else SDL_StopTextInput(w);
-@@ -613,7 +645,8 @@ static void load_fonts(void) {
+@@ -639,7 +671,8 @@ static void load_fonts(void) {
      g_ach_game_fonts = ach_ui_game_fonts(io.Fonts);  // (their pixels: game_fonts_fill below, once the atlas is built)
      g_hint_font = g_hint_buttons = nullptr;
-     g_hint_font_attempted = g_romfs_dir && (g_settings.quick_sort || g_settings.quick_drop || g_settings.quick_replace ||
--                                            g_settings.collectibles_map);
-+                                            g_settings.collectibles_map ||
+     g_hint_font_attempted = g_romfs_dir && (g_settings.quick_sort || g_settings.quick_drop || settings_quick_replace() ||
+-                                            settings_collectibles_map());
++                                            settings_collectibles_map() ||
 +                                            g_settings.ap_server[0]);
      g_hint_names = collectibles_names_generation();  // (before the load: names that arrive during it make it again)
      if (g_hint_font_attempted) quick_hint_fonts_load(io.Fonts, &g_hint_font, &g_hint_buttons);
      game_fonts_fill(io.Fonts);
-@@ -624,7 +657,8 @@ static void load_fonts(void) {
- extern "C" void vk_imgui_fonts_changed(void);  // (runtime/nvn/vulkan/imgui_glue.cpp)
+@@ -651,7 +684,8 @@ extern "C" void vk_imgui_fonts_changed(void);  // (runtime/nvn/vulkan/imgui_glue
  extern "C" const char *vk_hdr_icc_description(void);  // (runtime/nvn/vulkan/device.c)
+ extern "C" const char *vk_hdr_output_name(void);
  static void fonts_follow_language(void) {
--    bool hint_fonts = g_settings.quick_sort || g_settings.quick_drop || g_settings.quick_replace || g_settings.collectibles_map;
-+    bool hint_fonts = g_settings.quick_sort || g_settings.quick_drop || g_settings.quick_replace || g_settings.collectibles_map ||
+-    bool hint_fonts = g_settings.quick_sort || g_settings.quick_drop || settings_quick_replace() || settings_collectibles_map();
++    bool hint_fonts = g_settings.quick_sort || g_settings.quick_drop || settings_quick_replace() || settings_collectibles_map() ||
 +                      g_settings.ap_server[0];
      bool need_hint_fonts = hint_fonts && g_romfs_dir && !g_hint_font_attempted;
      bool icons_changed = hint_fonts && g_hint_generation != glyphs_font_generation();
      // (Collectible hints on the map: the regions' names arrive from the game files after the fonts were made)
-@@ -1907,6 +1941,34 @@ static void tab_amiibo(void) {
+@@ -2028,6 +2062,34 @@ static void tab_amiibo(void) {
  
  extern "C" void rt_request_reboot(int kind);  // runtime/main.c (RT_REBOOT_GAME = 1, RT_REBOOT_TITLE = 2)
  
@@ -6924,7 +6924,7 @@ index 0d9c165..6c6e373 100644
  // Text and voice languages (runtime/language.c). The game reads both when it starts: in game they apply after
  // Quit > Start screen and Play.
  static void tab_language(bool in_game) {
-@@ -3011,6 +3073,7 @@ static const char *page_name(int id) {
+@@ -3176,6 +3238,7 @@ static const char *page_name(int id) {
      case 12: return "Mods";
      case 13: return "Achievements";
      case 15: return "Benchmark";
@@ -6932,7 +6932,7 @@ index 0d9c165..6c6e373 100644
      }
      return "";
  }
-@@ -3030,6 +3093,7 @@ int menu_settings_pages(UiNavPage *out, int max) {
+@@ -3195,6 +3258,7 @@ int menu_settings_pages(UiNavPage *out, int max) {
  // The in-game menu's pages: Mods (and the developer pages), the settings, Quit at the bottom
  static int game_pages(UiNavPage *out) {
      int n = 0;
@@ -6940,7 +6940,7 @@ index 0d9c165..6c6e373 100644
      out[n++] = {12, "Mods", ICON_PUZZLE, 0, true};
      out[n++] = {13, "Achievements", ICON_TROPHY, 0, true};  // (runtime/ui/achievements_ui.mm)
      out[n++] = {15, "Benchmark", ICON_SLIDERS, 0, true};    // (runtime/ui/benchmark_ui.mm)
-@@ -3061,6 +3125,7 @@ static void page_body(int id, float scale, bool in_game) {
+@@ -3227,6 +3291,7 @@ static void page_body(int id, float scale, bool in_game) {
      case 10: tab_cheats(); break;
      case 11: tab_teleport(); break;
      case 13: ach_ui_tab(); break;
@@ -6948,7 +6948,7 @@ index 0d9c165..6c6e373 100644
      case 15: {
          bool close = false;
          bench_ui_tab(&close);
-@@ -3308,6 +3373,8 @@ static void link_health_draw(ImGuiIO &io, float scale) {
+@@ -3474,6 +3539,8 @@ static void link_health_draw(ImGuiIO &io, float scale) {
      ImU32 col = ratio > 0.5f ? IM_COL32(130, 225, 120, 255) : ratio > 0.25f ? IM_COL32(235, 200, 75, 255) : IM_COL32(235, 95, 85, 255);
      dl->AddText(ImVec2(pos.x + pad_x, pos.y + pad_y), col, buf);
  }
@@ -6957,7 +6957,7 @@ index 0d9c165..6c6e373 100644
  
  static bool menu_draws(bool *pointer_hover = NULL, float *pointer_box = NULL, bool *gyro_show = NULL, GyroScene *gyro = NULL) {
      if (int page = g_page_open_request.exchange(-1); page >= 0) {
-@@ -3321,7 +3388,8 @@ static bool menu_draws(bool *pointer_hover = NULL, float *pointer_box = NULL, bo
+@@ -3487,7 +3554,8 @@ static bool menu_draws(bool *pointer_hover = NULL, float *pointer_box = NULL, bo
      bool gyro_on = pc_gyro_scene_view(gyro ? gyro : &gs);
      if (pointer_hover) *pointer_hover = hover;
      if (gyro_show) *gyro_show = gyro_on;
@@ -6967,9 +6967,9 @@ index 0d9c165..6c6e373 100644
             g_settings.perf_overlay != PERF_OFF || g_settings.show_health || act_log_enabled() || quick_inventory_sort_hint() || quick_drop_hint_state() ||
             collect_map_shown() || ach_ui_active() || bench_hud_visible() || SDL_GetTicks() < g_notice_until.load();
  }
-@@ -3413,6 +3481,7 @@ void menu_render(void *cmd, uint32_t target_w, uint32_t target_h) {
-     if (!open && !kbd && !sizes && !con && bench_hud_visible()) bench_ui_overlay(io.DisplaySize.x, io.DisplaySize.y, scale);
-     ach_ui_toasts(io.DisplaySize.x, io.DisplaySize.y, scale);
+@@ -3582,6 +3650,7 @@ void menu_render(void *cmd, uint32_t target_w, uint32_t target_h) {
+     rt_start_notice();
+ #endif
      notice_draw(io, scale);
 +    ap_overlay_draw(io, scale, g_hint_font);  // (Archipelago: runtime/ui/ap_client.mm; also starts its client)
      if (act_log_enabled()) act_overlay_draw(io, scale);

@@ -177,7 +177,7 @@ map icons) is read from your own dump when it opens.
 ## Install by hand
 
 1. **Savage Wind with the patch.** In a [Savage Wind](https://github.com/Revivedx/SavageWindRecomp) checkout at the
-   tag of the release you play (made against `v0.7.0-beta.1`; `--3way` carries it to newer ones), from an MSYS2
+   tag of the release you play (made against `v0.7.1-beta.1`; `--3way` carries it to newer ones), from an MSYS2
    UCRT64 shell (Savage Wind's own build tools, plus `pacman -S mingw-w64-ucrt-x86_64-nlohmann-json` for the client):
    ```sh
    git apply --3way savagewind-archipelago.patch

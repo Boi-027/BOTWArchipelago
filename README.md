@@ -15,8 +15,9 @@
 
 </div>
 
-Shrines, Korok Seeds, chests, towers, memories, quests, Divine Beasts and shops all become checks, and nothing you
-find is the game's own reward. What other players send you arrives **at once, with the game's own item-get scene**,
+Shrines, Korok Seeds, chests, towers, memories, quests, Divine Beasts and shops all become checks, and optionally the
+Hyrule Compendium, bosses and every named place too; nothing you find is the game's own reward (what you turn off
+stays as in the base game). What other players send you arrives **at once, with the game's own item-get scene**,
 wherever Link is. The whole Archipelago client is built into the game: no extra client window, and a launcher
 sets everything up for you.
 
@@ -79,7 +80,9 @@ terminals and Purah's upgrades are checks of their own.
 ### Shop sanity
 About 500 shop slots across Hyrule: town stores, armor shops, traveling merchants, Beedle at every stable, Kilton,
 the tech labs. Each slot sells an **Archipelago Item** at the price of what it replaces; buy it and its check goes
-out, and the shop sells its own good again.
+out, and the shop sells its own good again. Pick which kinds count with `shop_types` (town shops, Beedle, traveling
+merchants, Kilton and the tech labs); traveling merchants, who come and go, are off by default. A slot that isn't a
+check sells its own good from the start.
 
 <img src="docs/images/shop.jpg" alt="Archipelago Items for sale in Kakariko and from Giro, a traveling merchant" width="100%">
 
@@ -290,7 +293,12 @@ To build the launcher, put your patched `savagewind.exe` (with a `savagewind.exe
   really takes (a rune, bombs, the Flamebreaker Set on Death Mountain, the Gerudo Set to get into Gerudo Town...),
   from [EIdras's logic](https://github.com/EIdras/BOTW-Archipelago), [Zelda Dungeon](https://www.zeldadungeon.net)'s
   how-to for every Korok Seed and wiki page for every quest, [Zelda Maps](https://zeldamaps.com/?game=BotW) and the
-  game's own data (buried chests need Magnesis). Each plateau shrine needs its own rune.
+  game's own data (buried chests need Magnesis). Each plateau shrine needs its own rune. With `rune_logic: strict` (the
+  default) every overworld chest and Korok Seed off the plateau needs all four runes, so nothing in logic needs a rune
+  you don't have yet.
+- A check you turn off works as in the base game: a chest gives what it held (rupees, weapons, ores, arrows) and a
+  shop slot sells its own good.
+- The Master Sword arrives straight into the pouch, and waits for a free weapon slot like any other weapon.
 - The Camera comes back at Locked Mementos whatever that check holds; memories, photo quests and the shrines they
   raise (Kah Yah, Shoqa Tatone) wait on it. Vah Naboris needs the Thunder Helm.
 - Filler is spread over about 250 materials, weapons, rupees and arrows, so no one item piles up.

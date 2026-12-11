@@ -216,37 +216,38 @@ The full guide is in [`worlds/botw/docs/setup_en.md`](worlds/botw/docs/setup_en.
 
 ## Options
 
-| Option | Default | What it does |
-|---|:---:|---|
-| `goal` | calamity_ganon | `calamity_ganon`: defeat Calamity Ganon; `divine_beasts`: freeing all four Divine Beasts wins |
-| `goal_shrines` | 0 | The goal also needs this many of the 120 shrines cleared |
-| `required_champion_powers` | 4 | Champion abilities needed for defeating Calamity Ganon to count as your goal |
-| `goal_needs_master_sword` | off | The goal also needs the Master Sword |
-| `goal_needs_divine_beasts` | off | The goal also needs all four Divine Beasts freed; the sanctum stays sealed until it's met |
-| `master_sword_hearts` | 10 | Heart Containers logic expects before pulling the Master Sword |
-| `koroks` | on | The 900 Korok Seeds are checks |
-| `chests` | on | Overworld chests are checks |
-| `shrine_chests` | on | Chests inside shrines are checks |
-| `divine_beast_chests` | on | Chests inside the Divine Beasts are checks |
-| `towers` | on | Activating each Sheikah Tower is a check |
-| `memories` | on | Each captured memory is a check |
-| `quests` | on | Main, shrine and side quests are checks |
-| `minigames` | off | Races, archery, Snowling bowling... are checks |
-| `hestu` | on | Hestu's 35 pouch upgrades and his gift are checks (slots become items) |
-| `dlc` | off | Champions' Ballad checks, the champions' **+** and 4 Master Swords (needs DLC 2) |
-| `master_mode` | off | The 117 chests that only exist in Master Mode are checks |
-| `shop_sanity` | off | Shop slots are checks: the kinds in `shop_types` |
-| `shop_types` | Town Shops, Beedle, Kilton and Tech Labs | Which shops count with `shop_sanity`: `Town Shops`, `Beedle`, `Traveling Merchants`, `Kilton and Tech Labs` |
-| `rune_logic` | strict | `strict`: overworld chests and Korok Seeds off the Great Plateau need all four runes; `precise`: each one's own needs from map data |
-| `compendium` | off | Each Hyrule Compendium photo is a check (388, 4 more with DLC); needs the Camera in logic |
-| `boss_sanity` | off | Each overworld Hinox, Stalnox, Talus and Molduga defeated is a check (84, 2 more with DLC) |
-| `location_sanity` | off | Discovering each named place on the map is a check (303, 16 more with DLC) |
-| `region_lock` | off | Hyrule opens region by region with 14 Map items |
-| `randomize_small_keys` | off | The small keys of the 13 shrines with a locked door are items; off: their chest gives the key |
-| `randomize_runes_paraglider` | on | The runes and the Paraglider are items; off: each plateau shrine gives its rune and the old man the Paraglider |
-| `trap_percentage` | 5 | Share of filler that is a trap |
+| Option | Default | Checks it adds | What it does |
+|---|:---:|---|---|
+| `goal` | calamity_ganon | — | `calamity_ganon`: defeat Calamity Ganon; `divine_beasts`: freeing all four Divine Beasts wins |
+| `goal_shrines` | 0 | — | The goal also needs this many of the 120 shrines cleared |
+| `required_champion_powers` | 4 | — | Champion abilities needed for defeating Calamity Ganon to count as your goal |
+| `goal_needs_master_sword` | off | — | The goal also needs the Master Sword |
+| `goal_needs_divine_beasts` | off | — | The goal also needs all four Divine Beasts freed; the sanctum stays sealed until it's met |
+| `master_sword_hearts` | 10 | — | Heart Containers logic expects before pulling the Master Sword |
+| `koroks` | on | 900 | The 900 Korok Seeds are checks |
+| `chests` | on | 1,188 (+4 DLC, +117 Master Mode) | Overworld chests are checks |
+| `shrine_chests` | on | 174 (+18 DLC) | Chests inside shrines are checks |
+| `divine_beast_chests` | on | 35 | Chests inside the Divine Beasts are checks |
+| `towers` | on | 15 | Activating each Sheikah Tower is a check |
+| `memories` | on | 14 | Each captured memory is a check |
+| `quests` | on | 142 (+11 DLC) | Main, shrine and side quests are checks |
+| `minigames` | off | 17 (+1 DLC) | Races, archery, Snowling bowling... are checks |
+| `hestu` | on | 36 | Hestu's 35 pouch upgrades and his gift are checks (slots become items) |
+| `dlc` | off | +16 shrines, +18 shrine chests, +11 quests, +1 minigame, +4 chests (and more with the options below) | Champions' Ballad checks, the champions' **+** and 4 Master Swords (needs DLC 2) |
+| `master_mode` | off | +117 chests (+4 Compendium entries) | The 117 chests that only exist in Master Mode are checks |
+| `shop_sanity` | off | 380 with the default types (all four: 507) | Shop slots are checks: the kinds in `shop_types` |
+| `shop_types` | Town Shops, Beedle, Kilton and Tech Labs | Town Shops 241, Beedle 95, Traveling Merchants 127, Kilton and Tech Labs 44 | Which shops count with `shop_sanity`: `Town Shops`, `Beedle`, `Traveling Merchants`, `Kilton and Tech Labs` |
+| `rune_logic` | strict | — | `strict`: overworld chests and Korok Seeds off the Great Plateau need all four runes; `precise`: each one's own needs from map data |
+| `compendium` | off | 384 (+4 DLC, +4 Master Mode) | Each Hyrule Compendium photo is a check (384; 4 more with DLC, 4 with Master Mode); needs the Camera in logic |
+| `boss_sanity` | off | 84 (+2 DLC) | Each overworld Hinox, Stalnox, Talus and Molduga defeated is a check (84, 2 more with DLC) |
+| `location_sanity` | off | 303 (+16 DLC) | Discovering each named place on the map is a check (303, 16 more with DLC) |
+| `region_lock` | off | — | Hyrule opens region by region with 14 Map items |
+| `randomize_small_keys` | off | +13 (their chests; 1 is DLC) | The small keys of the 13 shrines with a locked door are items; off: their chest gives the key |
+| `randomize_runes_paraglider` | on | — | The runes and the Paraglider are items; off: each plateau shrine gives its rune and the old man the Paraglider |
+| `trap_percentage` | 5 | — | Share of filler that is a trap |
 
-With the defaults a seed has **2,635** checks; with everything on, **4,136**.
+Always checks: the 120 shrines, 4 rune terminals, 3 rune upgrades and 4 Divine Beasts (131). With the defaults a
+seed has **2,635** checks; with everything on, **4,136**.
 
 ```yaml
 name: Link

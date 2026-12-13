@@ -42,6 +42,13 @@ ITEMS = ["Obj_HeroSoul_Zora", "Obj_HeroSoul_Rito", "Obj_HeroSoul_Goron", "Obj_He
 # the runes the plateau's terminals and Purah download into the Slate (Demo003_0, Demo032_0): ItemType, IsPowerUp
 RUNE_DOWNLOAD = {"Obj_RemoteBomb": (0, False), "Obj_RemoteBombLv2": (0, True), "Obj_Magnetglove": (1, False),
                  "Obj_StopTimer": (2, False), "Obj_StopTimerLv2": (2, True), "Obj_IceMaker": (3, False)}
+# Demo003_0's CommonItemDownload camera (its C04-0.bcamanim goes into our pack: Camera/<flow>/)
+DOWNLOAD_CAMERA = {"CameraName": "", "DOFUse": False, "DOFStartFrame": 0.0, "FocalLength": 0.0, "Aperture": 0.0,
+                   "DOFEndFrame": 0.0, "FocalLengthEnd": 0.0, "ApertureEnd": 0.0, "BgCheck": False, "TargetActor": -1,
+                   "ActorName": "", "InterpolateCount": 0.0, "IsWaitFinish": False, "UniqueName": "",
+                   "TargetActorDirReferenceMode": 0, "SceneName": "C04-0", "DOFBlurStart": 2.0, "DOFBlurEnd": 2.0,
+                   "StartFrame": 0.0, "EndFrame": -1.0, "TargetActorPosReferenceMode": 1, "Accept1FrameDelay": False,
+                   "OverwriteAt": False, "OverwriteAtDist": 1.0}
 DEMOS = len(ITEMS)  # (worlds/botw/items.py: "!msg <n>" counts on from here)
 assert DEMOS == 32, "worlds/botw/items.py's DEMOS"
 
@@ -278,10 +285,15 @@ def dispatch_flow():
             asp = {"IsWaitFinish": False, "IsIgnoreSame": False, "IsEnabledAnimeDriven": -1, "TargetIndex": -1,
                    "SeqBank": 0}
             after = fl.action(pl, "Demo_PlayASAdapt", dict(asp, ASName="DemoWait", IsIgnoreSame=True), after)
-            give = fl.action(pl, "Demo_PlayASAdapt", dict(asp, ASName="SheikPadDownLoadReady"), fl.action(
-                esa, "Demo_FlagON", {"IsWaitFinish": True, "FlagName": "IsDownloadDemo"}, fl.action(
-                esa, "Demo_OpenItemDownloadDemo", {"IsWaitFinish": True, "ItemType": kind, "IsEquip": True,
-                                                   "IsPowerUp": plus, "IsPlayerClose": False},
+            # (as Demo003_0 has it: the download in a fork with its CommonItemDownload - a frame, Link's DemoWait, the
+            # camera's C04-0, copied into our pack - both joined, then the rune's flag. The download alone finished the
+            # first rune only: the next one's screen never closed - Cryonis after Magnesis, issue #3)
+            join = fl._add(JoinEvent())
+            join.data.nxt = make_index(fl.action(esa, "Demo_FlagON", {"IsWaitFinish": True, "FlagName": "IsGet_" + actor},
+                                                 after))
+            download = fl.action(esa, "Demo_OpenItemDownloadDemo", {"IsWaitFinish": True, "ItemType": kind,
+                                                                    "IsEquip": True, "IsPowerUp": plus,
+                                                                    "IsPlayerClose": False},
                 # (then a message, closed, as the game's own downloads have it: without one the item menu stayed open
                 # out in the world - a soft lock at Stasis +)
                 fl.action(esa, "Demo_WaitFrame", {"IsWaitFinish": True, "Frame": 70},
@@ -290,9 +302,17 @@ def dispatch_flow():
                               "IsOverWriteLabelActorName": False, "CloseDialogOption": 0, "MessageOpenDelayTime": 0,
                               "IsWaitAS": False, "IsBecomingSpeaker": False,
                               "MessageId": f"EventFlowMsg/{MSG_FILE}:RuneDownload"},
-                              fl.action(esa, "Demo_CloseItemMenu", {"IsWaitFinish": True},
-                                        fl.action(esa, "Demo_FlagON", {"IsWaitFinish": True, "FlagName": "IsGet_" + actor},
-                                                  after)))))))
+                              fl.action(esa, "Demo_CloseItemMenu", {"IsWaitFinish": True}))))
+            common = fl.action(esa, "Demo_WaitFrame", {"IsWaitFinish": True, "Frame": 1}, fl.action(
+                pl, "Demo_PlayASAdapt", {"IsWaitFinish": False, "IsIgnoreSame": True, "ASName": "DemoWait",
+                                         "TargetIndex": -1, "SeqBank": 0, "ClothWarpMode": 1,
+                                         "IsEnabledAnimeDriven": 0, "MorphingFrame": -1.0, "IsOneTimeEndKeep": True,
+                                         "NoErrorCheck": False}, fl.action(
+                "GameRomCamera", "Demo_CameraAnimFlow", dict(DOWNLOAD_CAMERA))))
+            fork = ForkEvent()
+            fork.forks, fork.join = [make_rindex(download), make_rindex(common)], make_rindex(join)
+            give = fl.action(pl, "Demo_PlayASAdapt", dict(asp, ASName="SheikPadDownLoadReady"), fl.action(
+                esa, "Demo_FlagON", {"IsWaitFinish": True, "FlagName": "IsDownloadDemo"}, fl._add(fork)))
         else:
             give = fl.subflow("GetDemo", "GetItemByName", {"CheckTargetActorName": actor, "IsInvalidOpenPouch": False},
                               after)
@@ -533,6 +553,8 @@ def main(ex, out):
     f = dispatch_flow()
     w = oead.SarcWriter(oead.Endianness.Little)
     w.files[f"EventFlow/{FLOW}.bfevfl"] = flow_bytes(f)
+    w.files[f"Camera/{FLOW}/C04-0.bcamanim"] = nin.sarc(open(os.path.join(romfs, "Event", "Demo003_0.sbeventpack"),
+                                                             "rb").read())["Camera/Demo003_0/C04-0.bcamanim"]
     pack = w.write()[1]
     align = struct.unpack_from(">I", open(os.path.join(romfs, "Event", "SignalFlowchart.sbeventpack"), "rb").read(), 8)[0]
     put(f"Event/{FLOW}.sbeventpack", oead.yaz0.compress(pack, data_alignment=align))

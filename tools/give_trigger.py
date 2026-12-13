@@ -173,6 +173,10 @@ class Flow:
             a.params = Container()
             a.params.data.update({"CreateMode": 0, "IsGrounding": False, "IsWorld": False, "PosX": 0.0, "PosY": 0.0,
                                   "PosZ": 0.0, "RotX": 0.0, "RotY": 0.0, "RotZ": 0.0})
+            if name == "GameROMPlayer":  # (Link: his gear settings as the game's events have them; without them it crashed)
+                a.params.data.update({"Weapon": "", "DisableWeapon": False, "Shield": "", "DisableShield": False,
+                                      "Bow": "", "DisableBow": False, "ArmorHead": "", "ArmorUpper": "",
+                                      "ArmorLower": "", "DisableSheikPad": False})
             self.fc.actors.append(a)
         for n in actions:
             if not any(str(x) == n for x in a.actions):
@@ -268,8 +272,15 @@ def dispatch_flow():
                               "PorchItemName": actor.replace("DLC_", "")}, off)
         if actor in RUNE_DOWNLOAD:  # (the item-get scene only sets a rune's flag: the Slate's download puts it in the pouch)
             kind, plus = RUNE_DOWNLOAD[actor]  # (as Demo003_0 has it: the download, a moment, the item menu it opened closed)
-            give = fl.action(esa, "Demo_FlagON", {"IsWaitFinish": True, "FlagName": "IsDownloadDemo"}, fl.action(
-                esa, "Demo_OpenItemDownloadDemo", {"IsWaitFinish": False, "ItemType": kind, "IsEquip": True,
+            # (Link as the terminals' Demo003_0 has him: the Slate held up; the download waited for -
+            # without these the download screen never opened and the rune wasn't given)
+            pl = "GameROMPlayer"
+            asp = {"IsWaitFinish": False, "IsIgnoreSame": False, "IsEnabledAnimeDriven": -1, "TargetIndex": -1,
+                   "SeqBank": 0}
+            after = fl.action(pl, "Demo_PlayASAdapt", dict(asp, ASName="DemoWait", IsIgnoreSame=True), after)
+            give = fl.action(pl, "Demo_PlayASAdapt", dict(asp, ASName="SheikPadDownLoadReady"), fl.action(
+                esa, "Demo_FlagON", {"IsWaitFinish": True, "FlagName": "IsDownloadDemo"}, fl.action(
+                esa, "Demo_OpenItemDownloadDemo", {"IsWaitFinish": True, "ItemType": kind, "IsEquip": True,
                                                    "IsPowerUp": plus, "IsPlayerClose": False},
                 # (then a message, closed, as the game's own downloads have it: without one the item menu stayed open
                 # out in the world - a soft lock at Stasis +)
@@ -281,7 +292,7 @@ def dispatch_flow():
                               "MessageId": f"EventFlowMsg/{MSG_FILE}:RuneDownload"},
                               fl.action(esa, "Demo_CloseItemMenu", {"IsWaitFinish": True},
                                         fl.action(esa, "Demo_FlagON", {"IsWaitFinish": True, "FlagName": "IsGet_" + actor},
-                                                  after))))))
+                                                  after)))))))
         else:
             give = fl.subflow("GetDemo", "GetItemByName", {"CheckTargetActorName": actor, "IsInvalidOpenPouch": False},
                               after)

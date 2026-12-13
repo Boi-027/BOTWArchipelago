@@ -7,6 +7,7 @@
   has the check; else the nearest Map Genie marker of the same kind's how-to (its words read for a rune, a bomb, a
   check underwater or buried: those need Magnesis). A shrine's chests have their shrine's; the Divine Beasts all four.
 Usage: python tools/logic_data.py <EIdras world data folder> <Map Genie map data .json> <extracted folder>
+Then tools/wall_cracks.py (chests and Korok Seeds behind a bombable wall).
 (Neither source is shipped: what is derived from them is only these item lists.)"""
 import csv
 import json

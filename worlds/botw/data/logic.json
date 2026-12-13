@@ -572,6 +572,12 @@
 ],
 "any": []
 },
+"Chest - Dueling Peaks Tower #14": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Chest - Dueling Peaks Tower #15": {
 "all": [
 "Cryonis"
@@ -716,6 +722,12 @@
 ],
 "any": []
 },
+"Chest - East Reservoir Lake #3": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Chest - East Reservoir Lake #4": {
 "all": [
 "Cryonis",
@@ -731,6 +743,12 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - East Reservoir Lake #7": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -1178,6 +1196,12 @@
 ],
 "any": []
 },
+"Chest - Floria Bridge #76": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Chest - Floria Bridge #77": {
 "all": [
 "Cryonis",
@@ -1340,6 +1364,12 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Gerudo Canyon Pass #3": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -1627,6 +1657,12 @@
 ],
 "any": []
 },
+"Chest - Great Fairy Fountain #14": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Chest - Great Fairy Fountain #4": {
 "all": [
 "Cryonis",
@@ -1645,6 +1681,12 @@
 "Chest - Great Plateau #15": {
 "all": [
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Great Plateau #18": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -1741,6 +1783,12 @@
 ],
 "any": []
 },
+"Chest - Hateno Tower #5": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Chest - Hateno Tower #9": {
 "all": [
 "Magnesis"
@@ -1798,9 +1846,21 @@
 ],
 "any": []
 },
+"Chest - Hebra Great Skeleton #5": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Chest - Hebra Great Skeleton #6": {
 "all": [
 "Magnesis"
+],
+"any": []
+},
+"Chest - Hebra Tower #1": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -1855,6 +1915,12 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Hebra Trailhead Lodge #9": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -2095,6 +2161,12 @@
 ],
 "any": []
 },
+"Chest - Kakariko Village #1": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Chest - Kakariko Village #2": {
 "all": [
 "Magnesis"
@@ -2311,6 +2383,12 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Little Twin Bridge #8": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -2675,12 +2753,24 @@
 ],
 "any": []
 },
+"Chest - Mounted Archery Camp #13": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Chest - Mounted Archery Camp #14": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Mounted Archery Camp #2": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -2720,6 +2810,12 @@
 ],
 "any": []
 },
+"Chest - North Lomei Labyrinth #3": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Chest - North Lomei Labyrinth #4": {
 "all": [
 "Cryonis",
@@ -2735,6 +2831,12 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - North Lomei Labyrinth #6": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -3134,6 +3236,18 @@
 ],
 "any": []
 },
+"Chest - Rito Stable #3": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
+"Chest - Rito Stable #7": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Chest - Rito Stable #9": {
 "all": [
 "Cryonis",
@@ -3216,12 +3330,24 @@
 ],
 "any": []
 },
+"Chest - Sanidin Park Ruins #5": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Chest - Sanidin Park Ruins #6": {
 "all": [
 "Cryonis",
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Sanidin Park Ruins #7": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -3279,9 +3405,21 @@
 ],
 "any": []
 },
+"Chest - Selmie's Spot #4": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Chest - Selmie's Spot #5": {
 "all": [
 "Magnesis"
+],
+"any": []
+},
+"Chest - Selmie's Spot #6": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -3312,6 +3450,12 @@
 "Chest - Sherfin's Secret Hot Spring #1": {
 "all": [
 "Magnesis"
+],
+"any": []
+},
+"Chest - Sherfin's Secret Hot Spring #3": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -3437,7 +3581,8 @@
 },
 "Chest - Southern Mine #2": {
 "all": [
-"Flamebreaker Set"
+"Flamebreaker Set",
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -3459,7 +3604,8 @@
 },
 "Chest - Southern Mine #5": {
 "all": [
-"Flamebreaker Set"
+"Flamebreaker Set",
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -3841,6 +3987,12 @@
 ],
 "any": []
 },
+"Chest - Sturnida Secret Hot Spring #2": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Chest - Sturnida Secret Hot Spring #3": {
 "all": [
 "Magnesis"
@@ -3850,6 +4002,12 @@
 "Chest - Sturnida Secret Hot Spring #4": {
 "all": [
 "Magnesis"
+],
+"any": []
+},
+"Chest - Sturnida Secret Hot Spring #7": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -3931,6 +4089,12 @@
 "Chest - Tabantha Village Ruins #10": {
 "all": [
 "Magnesis"
+],
+"any": []
+},
+"Chest - Tabantha Village Ruins #11": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -4672,6 +4836,12 @@
 "Magnesis",
 "Progressive Remote Bomb",
 "Progressive Stasis"
+],
+"any": []
+},
+"Chest - Zora's Domain #1": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -6563,6 +6733,12 @@
 ],
 "any": []
 },
+"Korok Seed - Snowfield Stable #5": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Korok Seed - Sokkala Bridge #2": {
 "all": [
 "Progressive Remote Bomb"
@@ -6788,6 +6964,12 @@
 ],
 "any": []
 },
+"Korok Seed - Sturnida Secret Hot Spring #6": {
+"all": [
+"Progressive Remote Bomb"
+],
+"any": []
+},
 "Korok Seed - Tabantha Great Bridge #2": {
 "all": [
 "Magnesis"
@@ -6809,6 +6991,12 @@
 "Korok Seed - Tabantha Village Ruins #11": {
 "all": [
 "Magnesis"
+],
+"any": []
+},
+"Korok Seed - Tabantha Village Ruins #12": {
+"all": [
+"Progressive Remote Bomb"
 ],
 "any": []
 },
@@ -7381,12 +7569,6 @@
 ],
 "any": []
 },
-"Shop - Aji (Goron City) - Baked Apple": {
-"all": [
-"Flamebreaker Set"
-],
-"any": []
-},
 "Shop - Aji (Goron City) - Roasted Bass": {
 "all": [
 "Flamebreaker Set"
@@ -7406,12 +7588,6 @@
 "any": []
 },
 "Shop - Ardin (Gerudo Town) - Apple": {
-"all": [
-"Gerudo Set"
-],
-"any": []
-},
-"Shop - Ardin (Gerudo Town) - Baked Apple": {
 "all": [
 "Gerudo Set"
 ],
@@ -7495,12 +7671,6 @@
 ],
 "any": []
 },
-"Shop - Estan (Gerudo Town) - Baked Apple": {
-"all": [
-"Gerudo Set"
-],
-"any": []
-},
 "Shop - Estan (Gerudo Town) - Seared Gourmet Steak": {
 "all": [
 "Gerudo Set"
@@ -7538,12 +7708,6 @@
 "any": []
 },
 "Shop - Greta (Gerudo Town) - Apple": {
-"all": [
-"Gerudo Set"
-],
-"any": []
-},
-"Shop - Greta (Gerudo Town) - Baked Apple": {
 "all": [
 "Gerudo Set"
 ],
@@ -7663,12 +7827,6 @@
 ],
 "any": []
 },
-"Shop - Lorn (Gerudo Town) - Baked Apple": {
-"all": [
-"Gerudo Set"
-],
-"any": []
-},
 "Shop - Lorn (Gerudo Town) - Hearty Durian": {
 "all": [
 "Gerudo Set"
@@ -7735,12 +7893,6 @@
 ],
 "any": []
 },
-"Shop - Saula (Gerudo Town) - Baked Apple": {
-"all": [
-"Gerudo Set"
-],
-"any": []
-},
 "Shop - Saula (Gerudo Town) - Gerudo Sirwal": {
 "all": [
 "Gerudo Set"
@@ -7765,12 +7917,6 @@
 ],
 "any": []
 },
-"Shop - Spera (Gerudo Town) - Baked Apple": {
-"all": [
-"Gerudo Set"
-],
-"any": []
-},
 "Shop - Spera (Gerudo Town) - Hylian Rice": {
 "all": [
 "Gerudo Set"
@@ -7786,12 +7932,6 @@
 "Shop - Spera (Gerudo Town) - Tabantha Wheat": {
 "all": [
 "Gerudo Set"
-],
-"any": []
-},
-"Shop - Tanko (Goron City) - Baked Apple": {
-"all": [
-"Flamebreaker Set"
 ],
 "any": []
 },

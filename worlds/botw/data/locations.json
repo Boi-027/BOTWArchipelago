@@ -52516,300 +52516,6 @@
 "region": 10
 },
 {
-"name": "Shop - Purah (Hateno Ancient Tech Lab) - Ancient Arrow",
-"category": "Shop",
-"flag": "AP_Shop_095617d4",
-"shop_type": "Kilton and Tech Labs",
-"hash": 441303532,
-"dlc": false,
-"plateau": false,
-"pos": [
-3775,
-2126
-],
-"region": 12
-},
-{
-"name": "Shop - Purah (Hateno Ancient Tech Lab) - Ancient Helm",
-"category": "Shop",
-"flag": "AP_Shop_20eb5ce1",
-"shop_type": "Kilton and Tech Labs",
-"hash": 2169189963,
-"dlc": false,
-"plateau": false,
-"pos": [
-3775,
-2126
-],
-"region": 12
-},
-{
-"name": "Shop - Purah (Hateno Ancient Tech Lab) - Ancient Greaves",
-"category": "Shop",
-"flag": "AP_Shop_20a96e08",
-"shop_type": "Kilton and Tech Labs",
-"hash": 4247865454,
-"dlc": false,
-"plateau": false,
-"pos": [
-3775,
-2126
-],
-"region": 12
-},
-{
-"name": "Shop - Purah (Hateno Ancient Tech Lab) - Ancient Cuirass",
-"category": "Shop",
-"flag": "AP_Shop_406ccab7",
-"shop_type": "Kilton and Tech Labs",
-"hash": 3147750343,
-"dlc": false,
-"plateau": false,
-"pos": [
-3775,
-2126
-],
-"region": 12
-},
-{
-"name": "Shop - Purah (Hateno Ancient Tech Lab) - Ancient Arrow x5",
-"category": "Shop",
-"flag": "AP_Shop_70c3fc65",
-"shop_type": "Kilton and Tech Labs",
-"hash": 1438799755,
-"dlc": false,
-"plateau": false,
-"pos": [
-3775,
-2126
-],
-"region": 12
-},
-{
-"name": "Shop - Purah (Hateno Ancient Tech Lab) - Ancient Arrow x3",
-"category": "Shop",
-"flag": "AP_Shop_c87f9b00",
-"shop_type": "Kilton and Tech Labs",
-"hash": 1680984128,
-"dlc": false,
-"plateau": false,
-"pos": [
-3775,
-2126
-],
-"region": 12
-},
-{
-"name": "Shop - Purah (Hateno Ancient Tech Lab) - Ancient Bow",
-"category": "Shop",
-"flag": "AP_Shop_45470e3f",
-"shop_type": "Kilton and Tech Labs",
-"hash": 142621063,
-"dlc": false,
-"plateau": false,
-"pos": [
-3775,
-2126
-],
-"region": 12
-},
-{
-"name": "Shop - Purah (Hateno Ancient Tech Lab) - Ancient Bladesaw",
-"category": "Shop",
-"flag": "AP_Shop_a8ebaf83",
-"shop_type": "Kilton and Tech Labs",
-"hash": 3400700962,
-"dlc": false,
-"plateau": false,
-"pos": [
-3775,
-2126
-],
-"region": 12
-},
-{
-"name": "Shop - Purah (Hateno Ancient Tech Lab) - Ancient Spear",
-"category": "Shop",
-"flag": "AP_Shop_953761c5",
-"shop_type": "Kilton and Tech Labs",
-"hash": 2290587716,
-"dlc": false,
-"plateau": false,
-"pos": [
-3775,
-2126
-],
-"region": 12
-},
-{
-"name": "Shop - Purah (Hateno Ancient Tech Lab) - Ancient Short Sword",
-"category": "Shop",
-"flag": "AP_Shop_51602585",
-"shop_type": "Kilton and Tech Labs",
-"hash": 414080943,
-"dlc": false,
-"plateau": false,
-"pos": [
-3775,
-2126
-],
-"region": 12
-},
-{
-"name": "Shop - Robbie (Akkala Ancient Tech Lab) - Ancient Helm",
-"category": "Shop",
-"flag": "AP_Shop_419264a8",
-"shop_type": "Kilton and Tech Labs",
-"hash": 3304773956,
-"dlc": false,
-"plateau": false,
-"pos": [
-4514,
--3159
-],
-"region": 10
-},
-{
-"name": "Shop - Robbie (Akkala Ancient Tech Lab) - Ancient Greaves",
-"category": "Shop",
-"flag": "AP_Shop_2fc8ee04",
-"shop_type": "Kilton and Tech Labs",
-"hash": 496169023,
-"dlc": false,
-"plateau": false,
-"pos": [
-4514,
--3159
-],
-"region": 10
-},
-{
-"name": "Shop - Robbie (Akkala Ancient Tech Lab) - Ancient Cuirass",
-"category": "Shop",
-"flag": "AP_Shop_4f0d4abb",
-"shop_type": "Kilton and Tech Labs",
-"hash": 3526994471,
-"dlc": false,
-"plateau": false,
-"pos": [
-4514,
--3159
-],
-"region": 10
-},
-{
-"name": "Shop - Robbie (Akkala Ancient Tech Lab) - Ancient Arrow",
-"category": "Shop",
-"flag": "AP_Shop_2c94f439",
-"shop_type": "Kilton and Tech Labs",
-"hash": 219733279,
-"dlc": false,
-"plateau": false,
-"pos": [
-4514,
--3159
-],
-"region": 10
-},
-{
-"name": "Shop - Robbie (Akkala Ancient Tech Lab) - Ancient Arrow x5",
-"category": "Shop",
-"flag": "AP_Shop_3e215bd7",
-"shop_type": "Kilton and Tech Labs",
-"hash": 2744026066,
-"dlc": false,
-"plateau": false,
-"pos": [
-4514,
--3159
-],
-"region": 10
-},
-{
-"name": "Shop - Robbie (Akkala Ancient Tech Lab) - Ancient Arrow x3",
-"category": "Shop",
-"flag": "AP_Shop_869d3cb2",
-"shop_type": "Kilton and Tech Labs",
-"hash": 1953806900,
-"dlc": false,
-"plateau": false,
-"pos": [
-4514,
--3159
-],
-"region": 10
-},
-{
-"name": "Shop - Robbie (Akkala Ancient Tech Lab) - Ancient Bow",
-"category": "Shop",
-"flag": "AP_Shop_243e3676",
-"shop_type": "Kilton and Tech Labs",
-"hash": 1141259344,
-"dlc": false,
-"plateau": false,
-"pos": [
-4514,
--3159
-],
-"region": 10
-},
-{
-"name": "Shop - Robbie (Akkala Ancient Tech Lab) - Ancient Bladesaw",
-"category": "Shop",
-"flag": "AP_Shop_e9e66cce",
-"shop_type": "Kilton and Tech Labs",
-"hash": 2924117449,
-"dlc": false,
-"plateau": false,
-"pos": [
-4514,
--3159
-],
-"region": 10
-},
-{
-"name": "Shop - Robbie (Akkala Ancient Tech Lab) - Ancient Shield",
-"category": "Shop",
-"flag": "AP_Shop_6b829d72",
-"shop_type": "Kilton and Tech Labs",
-"hash": 1733677980,
-"dlc": false,
-"plateau": false,
-"pos": [
-4514,
--3159
-],
-"region": 10
-},
-{
-"name": "Shop - Robbie (Akkala Ancient Tech Lab) - Ancient Spear",
-"category": "Shop",
-"flag": "AP_Shop_9c8e4c6e",
-"shop_type": "Kilton and Tech Labs",
-"hash": 2298536465,
-"dlc": false,
-"plateau": false,
-"pos": [
-4514,
--3159
-],
-"region": 10
-},
-{
-"name": "Shop - Robbie (Akkala Ancient Tech Lab) - Ancient Short Sword",
-"category": "Shop",
-"flag": "AP_Shop_58d9082e",
-"shop_type": "Kilton and Tech Labs",
-"hash": 4063572823,
-"dlc": false,
-"plateau": false,
-"pos": [
-4514,
--3159
-],
-"region": 10
-},
-{
 "name": "Shop - Traveler (Moor Garrison Ruins) - Mighty Bananas",
 "category": "Shop",
 "flag": "AP_Shop_0f07fc5b",
@@ -53496,20 +53202,6 @@
 "region": 9
 },
 {
-"name": "Shop - Aji (Goron City) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_1e38936a",
-"shop_type": "Town Shops",
-"hash": 181011795,
-"dlc": false,
-"plateau": false,
-"pos": [
-1668,
--2466
-],
-"region": 9
-},
-{
 "name": "Shop - Aji (Goron City) - Toasty Hylian Shroom",
 "category": "Shop",
 "flag": "AP_Shop_6e5267e5",
@@ -53613,20 +53305,6 @@
 "flag": "AP_Shop_bba01887",
 "shop_type": "Town Shops",
 "hash": 2962764676,
-"dlc": false,
-"plateau": false,
-"pos": [
-3356,
-2175
-],
-"region": 12
-},
-{
-"name": "Shop - Pruce (Hateno Village) - Hylian Shroom",
-"category": "Shop",
-"flag": "AP_Shop_7039e215",
-"shop_type": "Town Shops",
-"hash": 594950771,
 "dlc": false,
 "plateau": false,
 "pos": [
@@ -55303,20 +54981,6 @@
 "region": -1
 },
 {
-"name": "Shop - Shaillu (Kara Kara Bazaar) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_417fd9be",
-"shop_type": "Town Shops",
-"hash": 1682504655,
-"dlc": false,
-"plateau": false,
-"pos": [
--3262,
-2605
-],
-"region": 3
-},
-{
 "name": "Shop - Shaillu (Kara Kara Bazaar) - Arrow x5",
 "category": "Shop",
 "flag": "AP_Shop_ee96a396",
@@ -55471,20 +55135,6 @@
 "region": 3
 },
 {
-"name": "Shop - Maike (Kara Kara Bazaar) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_2670a4a8",
-"shop_type": "Town Shops",
-"hash": 3508726598,
-"dlc": false,
-"plateau": false,
-"pos": [
--3241,
-2526
-],
-"region": 3
-},
-{
 "name": "Shop - Emri (Kara Kara Bazaar) - Apple",
 "category": "Shop",
 "flag": "AP_Shop_104c3e06",
@@ -55532,20 +55182,6 @@
 "flag": "AP_Shop_699086a2",
 "shop_type": "Town Shops",
 "hash": 3430844797,
-"dlc": false,
-"plateau": false,
-"pos": [
--3278,
-2565
-],
-"region": 3
-},
-{
-"name": "Shop - Emri (Kara Kara Bazaar) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_fe6a2256",
-"shop_type": "Town Shops",
-"hash": 939964711,
 "dlc": false,
 "plateau": false,
 "pos": [
@@ -55681,20 +55317,6 @@
 "region": 7
 },
 {
-"name": "Shop - Beedle (Dueling Peaks Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_6327c998",
-"shop_type": "Beedle",
-"hash": 890112828,
-"dlc": false,
-"plateau": false,
-"pos": [
-1734,
-1931
-],
-"region": 7
-},
-{
 "name": "Shop - Beedle (Dueling Peaks Stable) - Arrow x5",
 "category": "Shop",
 "flag": "AP_Shop_43754e14",
@@ -55742,20 +55364,6 @@
 "flag": "AP_Shop_1dd31298",
 "shop_type": "Beedle",
 "hash": 2613031166,
-"dlc": false,
-"plateau": false,
-"pos": [
-2616,
--1109
-],
-"region": 9
-},
-{
-"name": "Shop - Beedle (Foothill Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_dadc1270",
-"shop_type": "Beedle",
-"hash": 2081032332,
 "dlc": false,
 "plateau": false,
 "pos": [
@@ -55835,20 +55443,6 @@
 "region": 3
 },
 {
-"name": "Shop - Beedle (Gerudo Canyon Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_cba17809",
-"shop_type": "Beedle",
-"hash": 1264116345,
-"dlc": false,
-"plateau": false,
-"pos": [
--2796,
-2245
-],
-"region": 3
-},
-{
 "name": "Shop - Beedle (Gerudo Canyon Stable) - Arrow x10",
 "category": "Shop",
 "flag": "AP_Shop_f42cd62e",
@@ -55910,20 +55504,6 @@
 "flag": "AP_Shop_cf62f597",
 "shop_type": "Beedle",
 "hash": 2754603311,
-"dlc": false,
-"plateau": false,
-"pos": [
-4275,
--2768
-],
-"region": 10
-},
-{
-"name": "Shop - Beedle (East Akkala Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_725aa3e1",
-"shop_type": "Beedle",
-"hash": 1036643684,
 "dlc": false,
 "plateau": false,
 "pos": [
@@ -56003,20 +55583,6 @@
 "region": 14
 },
 {
-"name": "Shop - Beedle (Tabantha Bridge Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_e95bacfb",
-"shop_type": "Beedle",
-"hash": 3667806920,
-"dlc": false,
-"plateau": false,
-"pos": [
--2939,
--578
-],
-"region": 14
-},
-{
 "name": "Shop - Beedle (Tabantha Bridge Stable) - Arrow x10",
 "category": "Shop",
 "flag": "AP_Shop_86dd8cae",
@@ -56078,20 +55644,6 @@
 "flag": "AP_Shop_0ab09d97",
 "shop_type": "Beedle",
 "hash": 2850972022,
-"dlc": false,
-"plateau": false,
-"pos": [
--1539,
--1785
-],
-"region": 4
-},
-{
-"name": "Shop - Beedle (Serenne Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_50a07713",
-"shop_type": "Beedle",
-"hash": 2745783924,
 "dlc": false,
 "plateau": false,
 "pos": [
@@ -56171,20 +55723,6 @@
 "region": 10
 },
 {
-"name": "Shop - Beedle (South Akkala Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_41dd1d6a",
-"shop_type": "Beedle",
-"hash": 3584019660,
-"dlc": false,
-"plateau": false,
-"pos": [
-3143,
--1672
-],
-"region": 10
-},
-{
 "name": "Shop - Beedle (South Akkala Stable) - Arrow x10",
 "category": "Shop",
 "flag": "AP_Shop_a88d452e",
@@ -56246,20 +55784,6 @@
 "flag": "AP_Shop_de8c0d50",
 "shop_type": "Beedle",
 "hash": 296924150,
-"dlc": false,
-"plateau": false,
-"pos": [
--3221,
--1792
-],
-"region": 1
-},
-{
-"name": "Shop - Beedle (Rito Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_f826c682",
-"shop_type": "Beedle",
-"hash": 2916948690,
 "dlc": false,
 "plateau": false,
 "pos": [
@@ -56339,20 +55863,6 @@
 "region": 5
 },
 {
-"name": "Shop - Beedle (Riverside Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_acae051f",
-"shop_type": "Beedle",
-"hash": 358175093,
-"dlc": false,
-"plateau": false,
-"pos": [
-325,
-1089
-],
-"region": 5
-},
-{
 "name": "Shop - Beedle (Riverside Stable) - Arrow x5",
 "category": "Shop",
 "flag": "AP_Shop_fa366814",
@@ -56414,20 +55924,6 @@
 "flag": "AP_Shop_01cc6065",
 "shop_type": "Beedle",
 "hash": 1687422374,
-"dlc": false,
-"plateau": false,
-"pos": [
-1576,
-3485
-],
-"region": 13
-},
-{
-"name": "Shop - Beedle (Lakeside Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_1555def7",
-"shop_type": "Beedle",
-"hash": 1848895392,
 "dlc": false,
 "plateau": false,
 "pos": [
@@ -56507,20 +56003,6 @@
 "region": 5
 },
 {
-"name": "Shop - Beedle (Outskirt Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_cd4f5809",
-"shop_type": "Beedle",
-"hash": 1425118551,
-"dlc": false,
-"plateau": false,
-"pos": [
--1422,
-1280
-],
-"region": 5
-},
-{
 "name": "Shop - Beedle (Outskirt Stable) - Arrow x5",
 "category": "Shop",
 "flag": "AP_Shop_d806a4c0",
@@ -56582,20 +56064,6 @@
 "flag": "AP_Shop_f281a479",
 "shop_type": "Beedle",
 "hash": 2748408648,
-"dlc": false,
-"plateau": false,
-"pos": [
-1031,
--1165
-],
-"region": 4
-},
-{
-"name": "Shop - Beedle (Woodland Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_74b483e1",
-"shop_type": "Beedle",
-"hash": 157606018,
 "dlc": false,
 "plateau": false,
 "pos": [
@@ -56675,20 +56143,6 @@
 "region": 11
 },
 {
-"name": "Shop - Beedle (Wetland Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_65c9e998",
-"shop_type": "Beedle",
-"hash": 190252265,
-"dlc": false,
-"plateau": false,
-"pos": [
-890,
-157
-],
-"region": 11
-},
-{
 "name": "Shop - Beedle (Wetland Stable) - Arrow x5",
 "category": "Shop",
 "flag": "AP_Shop_f6566d40",
@@ -56750,20 +56204,6 @@
 "flag": "AP_Shop_42d69c7e",
 "shop_type": "Beedle",
 "hash": 2015986120,
-"dlc": false,
-"plateau": false,
-"pos": [
--1651,
--2565
-],
-"region": 0
-},
-{
-"name": "Shop - Beedle (Snowfield Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_dc323270",
-"shop_type": "Beedle",
-"hash": 1432620826,
 "dlc": false,
 "plateau": false,
 "pos": [
@@ -56843,20 +56283,6 @@
 "region": 8
 },
 {
-"name": "Shop - Beedle (Highland Stable) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_47333d6a",
-"shop_type": "Beedle",
-"hash": 2281577193,
-"dlc": false,
-"plateau": false,
-"pos": [
-514,
-3448
-],
-"region": 8
-},
-{
 "name": "Shop - Beedle (Highland Stable) - Arrow x10",
 "category": "Shop",
 "flag": "AP_Shop_1dae667a",
@@ -56927,20 +56353,6 @@
 "region": 3
 },
 {
-"name": "Shop - Beedle (Kara Kara Bazaar) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_fec8e682",
-"shop_type": "Beedle",
-"hash": 2992023626,
-"dlc": false,
-"plateau": false,
-"pos": [
--3245,
-2581
-],
-"region": 3
-},
-{
 "name": "Shop - Beedle (Kara Kara Bazaar) - Arrow x10",
 "category": "Shop",
 "flag": "AP_Shop_0a8602ba",
@@ -56967,90 +56379,6 @@
 2581
 ],
 "region": 3
-},
-{
-"name": "Shop - Hagie (Tarrey Town) - Arrow x5",
-"category": "Shop",
-"flag": "AP_Shop_315d62e3",
-"shop_type": "Town Shops",
-"hash": 4187834995,
-"dlc": false,
-"plateau": false,
-"pos": [
-3973,
--1570
-],
-"region": 10
-},
-{
-"name": "Shop - Hagie (Tarrey Town) - Bomb Arrow x5",
-"category": "Shop",
-"flag": "AP_Shop_1e7a2b9f",
-"shop_type": "Town Shops",
-"hash": 131833877,
-"dlc": false,
-"plateau": false,
-"pos": [
-3973,
--1570
-],
-"region": 10
-},
-{
-"name": "Shop - Hagie (Tarrey Town) - Shock Arrow x5",
-"category": "Shop",
-"flag": "AP_Shop_1d4a2104",
-"shop_type": "Town Shops",
-"hash": 493208183,
-"dlc": false,
-"plateau": false,
-"pos": [
-3973,
--1570
-],
-"region": 10
-},
-{
-"name": "Shop - Hagie (Tarrey Town) - Fire Arrow x5",
-"category": "Shop",
-"flag": "AP_Shop_87832cc1",
-"shop_type": "Town Shops",
-"hash": 2881648224,
-"dlc": false,
-"plateau": false,
-"pos": [
-3973,
--1570
-],
-"region": 10
-},
-{
-"name": "Shop - Hagie (Tarrey Town) - Ice Arrow x5",
-"category": "Shop",
-"flag": "AP_Shop_5a4a411c",
-"shop_type": "Town Shops",
-"hash": 40389088,
-"dlc": false,
-"plateau": false,
-"pos": [
-3973,
--1570
-],
-"region": 10
-},
-{
-"name": "Shop - Ruli (Tarrey Town) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_cad15edc",
-"shop_type": "Town Shops",
-"hash": 2977512581,
-"dlc": false,
-"plateau": false,
-"pos": [
-3969,
--1590
-],
-"region": 10
 },
 {
 "name": "Shop - Teba (Flight Range) - Bomb Arrow",
@@ -57221,20 +56549,6 @@
 "region": 11
 },
 {
-"name": "Shop - Marot (Zora's Domain) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_fd174b4f",
-"shop_type": "Town Shops",
-"hash": 260090265,
-"dlc": false,
-"plateau": false,
-"pos": [
-3322,
--481
-],
-"region": 11
-},
-{
 "name": "Shop - Tanko (Goron City) - Cane Sugar",
 "category": "Shop",
 "flag": "AP_Shop_28bdfa68",
@@ -57268,20 +56582,6 @@
 "flag": "AP_Shop_49e72962",
 "shop_type": "Town Shops",
 "hash": 3593270870,
-"dlc": false,
-"plateau": false,
-"pos": [
-1688,
--2462
-],
-"region": 9
-},
-{
-"name": "Shop - Tanko (Goron City) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_0da60eb3",
-"shop_type": "Town Shops",
-"hash": 3505040612,
 "dlc": false,
 "plateau": false,
 "pos": [
@@ -57408,20 +56708,6 @@
 "flag": "AP_Shop_135052a0",
 "shop_type": "Town Shops",
 "hash": 241438332,
-"dlc": false,
-"plateau": false,
-"pos": [
-430,
--2180
-],
-"region": 4
-},
-{
-"name": "Shop - Daz (Korok Forest) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_7a0d282d",
-"shop_type": "Town Shops",
-"hash": 2362384840,
 "dlc": false,
 "plateau": false,
 "pos": [
@@ -57935,20 +57221,6 @@
 "region": 3
 },
 {
-"name": "Shop - Greta (Gerudo Town) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_d99888bf",
-"shop_type": "Town Shops",
-"hash": 2797133091,
-"dlc": false,
-"plateau": false,
-"pos": [
--3790,
-2922
-],
-"region": 3
-},
-{
 "name": "Shop - Saula (Gerudo Town) - Gerudo Veil",
 "category": "Shop",
 "flag": "AP_Shop_0fad52e5",
@@ -57996,20 +57268,6 @@
 "flag": "AP_Shop_595ca69f",
 "shop_type": "Town Shops",
 "hash": 3806460263,
-"dlc": false,
-"plateau": false,
-"pos": [
--3803,
-2905
-],
-"region": 3
-},
-{
-"name": "Shop - Saula (Gerudo Town) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_77f0192e",
-"shop_type": "Town Shops",
-"hash": 3221129963,
 "dlc": false,
 "plateau": false,
 "pos": [
@@ -58145,20 +57403,6 @@
 "region": 3
 },
 {
-"name": "Shop - Ardin (Gerudo Town) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_2f5310ca",
-"shop_type": "Town Shops",
-"hash": 337311110,
-"dlc": false,
-"plateau": false,
-"pos": [
--3820,
-2926
-],
-"region": 3
-},
-{
 "name": "Shop - Spera (Gerudo Town) - Apple",
 "category": "Shop",
 "flag": "AP_Shop_f7d4f962",
@@ -58206,20 +57450,6 @@
 "flag": "AP_Shop_1ab4a6fc",
 "shop_type": "Town Shops",
 "hash": 2690698957,
-"dlc": false,
-"plateau": false,
-"pos": [
--3823,
-2938
-],
-"region": 3
-},
-{
-"name": "Shop - Spera (Gerudo Town) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_b4521fd0",
-"shop_type": "Town Shops",
-"hash": 4077548233,
 "dlc": false,
 "plateau": false,
 "pos": [
@@ -58285,20 +57515,6 @@
 "region": 3
 },
 {
-"name": "Shop - Lorn (Gerudo Town) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_0da9c438",
-"shop_type": "Town Shops",
-"hash": 3524160099,
-"dlc": false,
-"plateau": false,
-"pos": [
--3824,
-2878
-],
-"region": 3
-},
-{
 "name": "Shop - Estan (Gerudo Town) - Apple",
 "category": "Shop",
 "flag": "AP_Shop_16ba3dcf",
@@ -58318,20 +57534,6 @@
 "flag": "AP_Shop_f2dacf6d",
 "shop_type": "Town Shops",
 "hash": 696142418,
-"dlc": false,
-"plateau": false,
-"pos": [
--3848,
-2903
-],
-"region": 3
-},
-{
-"name": "Shop - Estan (Gerudo Town) - Baked Apple",
-"category": "Shop",
-"flag": "AP_Shop_1cd4ae41",
-"shop_type": "Town Shops",
-"hash": 2192876318,
 "dlc": false,
 "plateau": false,
 "pos": [

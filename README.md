@@ -78,7 +78,7 @@ terminals and Purah's upgrades are checks of their own.
 <img src="docs/images/runes.jpg" alt="Remote Bomb, then Remote Bomb +, then Stasis + arriving" width="100%">
 
 ### Shop sanity
-About 500 shop slots across Hyrule: town stores, armor shops, traveling merchants, Beedle at every stable, Kilton,
+About 450 shop slots across Hyrule: town stores, armor shops, traveling merchants, Beedle at every stable, Kilton,
 the tech labs. Each slot sells an **Archipelago Item** at the price of what it replaces; buy it and its check goes
 out, and the shop sells its own good again. Pick which kinds count with `shop_types` (town shops, Beedle, traveling
 merchants, Kilton and the tech labs); traveling merchants, who come and go, are off by default. A slot that isn't a
@@ -235,9 +235,9 @@ The full guide is in [`worlds/botw/docs/setup_en.md`](worlds/botw/docs/setup_en.
 | `hestu` | on | 36 | Hestu's 35 pouch upgrades and his gift are checks (slots become items) |
 | `dlc` | off | +16 shrines, +18 shrine chests, +11 quests, +1 minigame, +4 chests (and more with the options below) | Champions' Ballad checks, the champions' **+** and 4 Master Swords (needs DLC 2) |
 | `master_mode` | off | +117 chests (+4 Compendium entries) | The 117 chests that only exist in Master Mode are checks |
-| `shop_sanity` | off | 380 with the default types (all four: 507) | Shop slots are checks: the kinds in `shop_types` |
-| `shop_types` | Town Shops, Beedle, Kilton and Tech Labs | Town Shops 241, Beedle 95, Traveling Merchants 127, Kilton and Tech Labs 44 | Which shops count with `shop_sanity`: `Town Shops`, `Beedle`, `Traveling Merchants`, `Kilton and Tech Labs` |
-| `rune_logic` | strict | — | `strict`: overworld chests and Korok Seeds off the Great Plateau need all four runes; `precise`: each one's own needs from map data |
+| `shop_sanity` | off | 323 with the default types (all four: 450) | Shop slots are checks: the kinds in `shop_types` |
+| `shop_types` | Town Shops, Beedle, Kilton and Tech Labs | Town Shops 221, Beedle 79, Traveling Merchants 127, Kilton and Tech Labs 23 | Which shops count with `shop_sanity`: `Town Shops`, `Beedle`, `Traveling Merchants`, `Kilton and Tech Labs` |
+| `rune_logic` | precise | — | `precise`: each overworld chest and Korok Seed needs what it really takes; `strict`: off the Great Plateau they all need all four runes |
 | `compendium` | off | 384 (+4 DLC, +4 Master Mode) | Each Hyrule Compendium photo is a check (384; 4 more with DLC, 4 with Master Mode); needs the Camera in logic |
 | `boss_sanity` | off | 84 (+2 DLC) | Each overworld Hinox, Stalnox, Talus and Molduga defeated is a check (84, 2 more with DLC) |
 | `location_sanity` | off | 303 (+16 DLC) | Discovering each named place on the map is a check (303, 16 more with DLC) |
@@ -292,9 +292,10 @@ To build the launcher, put your patched `savagewind.exe` (with a `savagewind.exe
   really takes (a rune, bombs, the Flamebreaker Set on Death Mountain, the Gerudo Set to get into Gerudo Town...),
   from [EIdras's logic](https://github.com/EIdras/BOTW-Archipelago), [Zelda Dungeon](https://www.zeldadungeon.net)'s
   how-to for every Korok Seed and wiki page for every quest, [Zelda Maps](https://zeldamaps.com/?game=BotW) and the
-  game's own data (buried chests need Magnesis). Each plateau shrine needs its own rune. With `rune_logic: strict` (the
-  default) every overworld chest and Korok Seed off the plateau needs all four runes, so nothing in logic needs a rune
-  you don't have yet.
+  game's own data (buried chests need Magnesis, chests and Korok Seeds behind a cracked wall need bombs), checked
+  against [IGN](https://www.ign.com/wikis/the-legend-of-zelda-breath-of-the-wild/Korok_Seed_Locations)'s Korok guide.
+  Each plateau shrine needs its own rune. With `rune_logic: strict` every overworld chest and Korok Seed off the plateau
+  needs all four runes instead.
 - A check you turn off works as in the base game: a chest gives what it held (rupees, weapons, ores, arrows) and a
   shop slot sells its own good.
 - The Camera comes back at Locked Mementos whatever that check holds; memories, photo quests and the shrines they

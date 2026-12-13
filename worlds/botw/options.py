@@ -124,8 +124,8 @@ class RegionLock(Toggle):
 
 
 class ShopSanity(Toggle):
-    """Every shop slot in Hyrule is a check (about 500): the first time you buy each thing a shopkeeper sells - town
-    stores, armor shops, traveling merchants, Beedle at every stable, Kilton, the ancient tech labs. You still get
+    """Every shop slot in Hyrule is a check (about 450): the first time you buy each thing a shopkeeper sells - town
+    stores, armor shops, traveling merchants, Beedle at every stable, Kilton, the Akkala lab's Ancient Oven. You still get
     what you bought."""
     display_name = "Shop Sanity"
 
@@ -134,20 +134,21 @@ class ShopTypes(OptionSet):
     """With Shop Sanity on, which shops' slots are checks: "Town Shops" (the stores of the villages, Gerudo Town, Kara
     Kara Bazaar, Tarrey Town, Korok Forest), "Beedle" (at every stable), "Traveling Merchants" (the merchants on the
     roads and at ruins and bridges: they come and go, so their slots can be hard to find), "Kilton and Tech Labs"
-    (Kilton, Purah, Robbie and the Ancient Oven). A slot that isn't a check sells its own good from the start."""
+    (Kilton and the Ancient Oven at the Akkala lab). A slot that isn't a check sells its own good from the start."""
     display_name = "Shop Types"
     valid_keys = {"Town Shops", "Beedle", "Traveling Merchants", "Kilton and Tech Labs"}
     default = frozenset({"Town Shops", "Beedle", "Kilton and Tech Labs"})
 
 
 class RuneLogic(Choice):
-    """How logic decides what overworld chests and Korok Seeds off the Great Plateau need. Strict: all four runes
-    (Remote Bombs, Magnesis, Stasis, Cryonis), as many need one the data doesn't know about. Precise: each one's own
-    needs from map data (more of them early, but some may need a rune logic doesn't expect)."""
+    """How logic decides what overworld chests and Korok Seeds off the Great Plateau need. Precise: each one's own
+    needs (map data, checked against IGN's Korok guide, and the game's own buried chests and bombable walls). Strict:
+    all four runes (Remote Bombs, Magnesis, Stasis, Cryonis) for every one, in case one needs a rune logic doesn't
+    expect."""
     display_name = "Rune Logic"
     option_strict = 0
     option_precise = 1
-    default = 0
+    default = 1
 
 
 class MasterMode(Toggle):

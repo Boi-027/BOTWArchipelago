@@ -23,11 +23,16 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nin  # noqa: E402
 
 NOT_SHOPS = re.compile(r"HorseAssociationCustum|^Self_HorseAssociationCustum$|^Npc_AncientAssistant001$|^Npc_DressFairy_"
-                       r"|^Npc_HatenoVillage001$")  # (stable styling, Symin's photos, Great Fairies, the dye shop)
+                       r"|^Npc_HatenoVillage001$"  # (stable styling, Symin's photos, Great Fairies, the dye shop)
+                       r"|^Npc_AncientDoctor(_Hateno)?$")  # (Purah's and Robbie's lists: only the Ancient Oven sells)
 
 
 def flag_name(npc, item):
     return f"AP_Shop_{zlib.crc32(f'{npc}/{item}'.encode()):08x}"
+
+
+# the game's filler for a list a shop never shows (its Cooking and Compound tables, a counter shop's list): no one sells it
+PLACEHOLDER = "Item_Roast_03"
 
 
 def bshop_items(data):
@@ -37,10 +42,12 @@ def bshop_items(data):
     h = io.objects["Header"].params
     out = []
     for t in range(h["TableNum"].v):
+        if str(h[f"Table{t + 1:02d}"].v) in ("Cooking", "Compound"):
+            continue  # (tables no shop shows)
         o = io.objects[str(h[f"Table{t + 1:02d}"].v)].params
         for i in range(o["ColumnNum"].v):
             n = str(o[f"ItemName{i + 1:03d}"].v)
-            if n not in out:
+            if n != PLACEHOLDER and n not in out:
                 out.append(n)
     return out
 
@@ -71,7 +78,10 @@ def shop_slots(ex):
         npc = os.path.basename(p)[:-len(".sbactorpack")]
         if NOT_SHOPS.search(npc):
             continue
-        for k, v in nin.sarc(open(p, "rb").read()).items():
+        files = nin.sarc(open(p, "rb").read())
+        if not any(k.startswith("Actor/AIProgram/") and b"BuyItem" in v for k, v in files.items()):
+            continue  # (an actor whose AI can't sell: its list is never shown)
+        for k, v in files.items():
             if k.endswith(".bshop"):
                 for item in bshop_items(v):
                     slots.setdefault((npc, item), "shop")

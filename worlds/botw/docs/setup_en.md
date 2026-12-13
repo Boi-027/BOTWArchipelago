@@ -61,7 +61,7 @@ It is your game's files: never share it.
   give them. In logic a plateau shrine needs its own rune, and everything off the plateau needs all four.
 - **Master Mode** (option, off): you play Master Mode, so its 117 chests that exist only there are checks. Three chests
   nobody can open are never checks (Hateno Village's in front of the inn, Rassla Lake's, Aris Beach's in the sea).
-- **Shop Sanity** (option, off): every shop slot is a check (about 500: town stores, armor shops, traveling
+- **Shop Sanity** (option, off): every shop slot is a check (about 450: town stores, armor shops, traveling
   merchants, Beedle at every stable, Kilton, the tech labs, Granté). Each one is sold as its own Archipelago Item, at
   the price of the good it stands in for: one ware on each pile of a store's counter, and the goods on a merchant's
   list. Buying it sends the check; then the shop sells its own good there again (on a counter at once, on a

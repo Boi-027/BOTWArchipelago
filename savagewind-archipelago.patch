@@ -1,9 +1,9 @@
 diff --git a/runtime/ap_event.c b/runtime/ap_event.c
 new file mode 100644
-index 0000000..aac3775
+index 0000000..0b3ee03
 --- /dev/null
 +++ b/runtime/ap_event.c
-@@ -0,0 +1,233 @@
+@@ -0,0 +1,266 @@
 +// Archipelago: received items handed to Link with the game's own item-get scene, at once, wherever he is
 +// (runtime/ui/ap_client.mm "!demo"). The overlay (botw_ap tools/give_trigger.py) has the event Archipelago<AP_Dispatch>:
 +// the scene for the item whose AP_Q<n> flag is on. This starts it the way the game starts its own scripted events
@@ -68,6 +68,39 @@ index 0000000..aac3775
 +}
 +
 +void ap_event_request(void) { atomic_store(&g_wanted, 1); }
++
++// The rune Link has out (0 round bomb, 1 cube, 2 Magnesis, 3 Stasis, 4 Cryonis; -1 none: the rune menu stays shut).
++// The game's rune manager has the wanted one at +0x240 and the current one at +0x248, and changes over (the saved
++// PlayerEquipItemType too) on its next frame in play when they differ (1.9.0 0x7000b34224). Its reset (0x7000b33f34) is
++// found by its stores, once in main's code, and the manager by that reset's one call: adrp, ldr, ldr x0, bl.
++static uint64_t g_runes;  // (the pointer to the manager)
++static pthread_once_t g_runes_once = PTHREAD_ONCE_INIT;
++static void find_runes(void) {
++    static const uint32_t RESET[] = {0xf900481f, 0x3903601f, 0x3904801f, 0x3905a01f, 0x3906c01f, 0x3907e01f, 0x2a1f03e0};
++    if (!g_site.main_end || strcmp(g_game_version, "1.9.0")) return;
++    uint64_t fn = 0, at = 0;
++    int fns = 0, calls = 0;
++    for (uint64_t a = MAIN_BASE + 0x14; a + sizeof RESET <= g_site.main_end; a += 4)
++        if (!memcmp((const void *)(uintptr_t)a, RESET, sizeof RESET)) fn = a - 0x14, fns++;
++    for (uint64_t a = MAIN_BASE + 12; fns == 1 && a + 4 <= g_site.main_end; a += 4) {
++        const uint32_t *w = (const uint32_t *)(uintptr_t)a;
++        if (w[0] >> 26 == 0x25 && a + (int64_t)((int32_t)(w[0] << 6) >> 6) * 4 == fn && w[-1] == 0xf9400100 &&
++            (w[-2] & 0xffc003ff) == 0xf9400108 && (w[-3] & 0x9f00001f) == 0x90000008) at = a - 12, calls++;
++    }
++    if (calls == 1) {
++        uint32_t ldr = *(const uint32_t *)(uintptr_t)(at + 4);
++        g_runes = LD64((adrp_add(at) & ~0xfffull) + ((ldr >> 10) & 0xfff) * 8);
++    }
++    LOG("[ap] runes: %s\n", g_runes ? "found" : "not in this game version");
++}
++
++bool ap_rune_equip(int rune) {
++    pthread_once(&g_runes_once, find_runes);
++    uint64_t mgr = g_runes ? LD64(g_runes) : 0;
++    if (mgr < GUEST_LO || mgr + 0x250 > GUEST_HI) return false;
++    *(volatile int32_t *)(uintptr_t)(mgr + 0x240) = rune;
++    return true;
++}
 +
 +// (game thread; c at a function's entry: its stack below sp is free) sstr_vt: sead::SafeString's vtable
 +void rt_ap_event_tick(Cpu *c, uint64_t sstr_vt) {
@@ -1398,10 +1431,10 @@ index cd022ac..975f6db 100644
      bool health_regen;       // Link's hearts slowly refill over time after taking damage (rupees.c rt_hearts_tick)
 diff --git a/runtime/ui/ap_client.mm b/runtime/ui/ap_client.mm
 new file mode 100644
-index 0000000..a4e0b6b
+index 0000000..2c9686c
 --- /dev/null
 +++ b/runtime/ui/ap_client.mm
-@@ -0,0 +1,1586 @@
+@@ -0,0 +1,1596 @@
 +// Archipelago, natively: the multiworld client inside Savage Wind. Options > Archipelago (game_options.mm) holds the
 +// server, slot, password and links (settings.h ap_*); Connect starts this. One thread reads the websocket (WinHTTP:
 +// TLS for wss:// with nothing to ship), one does the game side twice a second while Link is in the world:
@@ -1461,6 +1494,7 @@ index 0000000..a4e0b6b
 +unsigned ap_connects(void);                             // runtime/control_ap.c
 +void ap_set_status(const char *text);
 +bool ap_event_available(void);                          // runtime/ap_event.c
++bool ap_rune_equip(int rune);                           // runtime/ap_event.c
 +void ap_event_request(void);
 +bool framepace_in_event(void);                          // runtime/hle/framepace.c
 +bool framepace_menu_ui(void);
@@ -2194,6 +2228,15 @@ index 0000000..a4e0b6b
 +            notify({{"Goal complete!", GOLD}});
 +        }
 +    }
++    // the first rune: the game's terminals equip it, and with none equipped its rune menu never opens
++    static const struct { const char *flag; int rune; } RUNES[] = {{"IsGet_Obj_RemoteBomb", 0}, {"IsGet_Obj_Magnetglove", 2},
++                                                                   {"IsGet_Obj_StopTimer", 3}, {"IsGet_Obj_IceMaker", 4}};
++    int32_t worn = 0;
++    if (gdt_get(crc("PlayerEquipItemType"), &worn) && worn == -1)
++        for (auto &r : RUNES) {
++            int32_t have = 0;
++            if (gdt_get(crc(r.flag), &have) && have) { ap_rune_equip(r.rune); break; }
++        }
 +    // items (count_check: where to carry on from, after a load)
 +    json actions = g_slot_data.value("actions", json::object());
 +    while (g_given < (int)g_items.size()) {

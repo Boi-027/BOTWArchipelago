@@ -8,7 +8,7 @@
 <img src="docs/images/title.jpg" alt="The title screen, with ARCHIPELAGO under the logo" width="720">
 
 ![Archipelago 0.6.8+](https://img.shields.io/badge/Archipelago-0.6.8%2B-6d8be8)
-![Savage Wind 0.7.0-beta.1](https://img.shields.io/badge/Savage%20Wind-0.7.0--beta.1%2B-c9a227)
+![Savage Wind 0.7.2-beta.1](https://img.shields.io/badge/Savage%20Wind-0.7.2--beta.1-c9a227)
 ![Game version 1.9.0](https://img.shields.io/badge/BotW-1.9.0-3f8f5f)
 ![Checks](https://img.shields.io/badge/checks-up%20to%204%2C136-b5523b)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
@@ -177,7 +177,7 @@ map icons) is read from your own dump when it opens.
 ## Install by hand
 
 1. **Savage Wind with the patch.** In a [Savage Wind](https://github.com/Revivedx/SavageWindRecomp) checkout at the
-   tag of the release you play (made against `v0.7.1-beta.1`; `--3way` carries it to newer ones), from an MSYS2
+   tag of the release you play (made against `v0.7.2-beta.1`; `--3way` carries it to newer ones), from an MSYS2
    UCRT64 shell (Savage Wind's own build tools, plus `pacman -S mingw-w64-ucrt-x86_64-nlohmann-json` for the client):
    ```sh
    git apply --3way savagewind-archipelago.patch

@@ -1431,7 +1431,7 @@ index cd022ac..975f6db 100644
      bool health_regen;       // Link's hearts slowly refill over time after taking damage (rupees.c rt_hearts_tick)
 diff --git a/runtime/ui/ap_client.mm b/runtime/ui/ap_client.mm
 new file mode 100644
-index 0000000..2c9686c
+index 0000000..790b6f7
 --- /dev/null
 +++ b/runtime/ui/ap_client.mm
 @@ -0,0 +1,1596 @@
@@ -2114,6 +2114,7 @@ index 0000000..2c9686c
 +// The goal's requirements (the slot's options): the champion powers, the Master Sword, the four Divine Beasts freed
 +// (the game's own flag for each: the "Cleared" check's, ap_map_logic.inc LG_CLEARED)
 +bool goal_met() {
++    g_shrines_cleared = shrines_cleared();  // (first: goal_text shows it while the rest is unmet)
 +    std::set<int64_t> powers;  // (each champion power once: the second copy of one is its "+")
 +    bool sword = false;
 +    json want = g_slot_data.value("champion_powers", json::array());
@@ -2129,7 +2130,6 @@ index 0000000..2c9686c
 +            int32_t v = 0;
 +            if (!gdt_get(h, &v) || !v) return false;
 +        }
-+    g_shrines_cleared = shrines_cleared();
 +    return g_shrines_cleared >= g_slot_data.value("goal_shrines", 0);
 +}
 +
